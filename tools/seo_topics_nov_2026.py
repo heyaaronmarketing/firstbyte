@@ -101,6 +101,12 @@ HUBS = [
      r".*"),
 ]
 HUB_BY_SLUG = {h[0]: h for h in HUBS}
+HUB_NOUN = {"houston-local-guides": "Houston local", "healthcare-marketing": "healthcare marketing",
+            "fitness-beauty-studios": "fitness & beauty", "restaurants-hospitality-events": "restaurant & event",
+            "retail-ecommerce-auto": "retail & eCommerce", "professional-services-b2b": "professional services",
+            "home-services-marketing": "home service", "google-ads": "Google Ads", "seo-local-search": "SEO & local search",
+            "social-media-influencer": "social media", "websites-branding": "website & branding",
+            "marketing-strategy-budgets": "strategy & budget"}
 
 
 def hub_for(slug):
@@ -206,7 +212,8 @@ TOPIC_CSS = ('<style id="fb-topics">.hub-cats a{font-size:13px;font-weight:600;p
              '.hub-cats a b{color:var(--cyan);margin-left:6px}.hub-cats a:hover,.hub-cats a:focus-visible{border-color:var(--cyan);color:#fff}'
              '.hub-cats a.on{background:var(--cyan);border-color:var(--cyan);color:#021615}.hub-cats a.on b{color:#021615}'
              '.topic-links{margin-top:18px;font-size:14px;color:var(--soft)}.topic-links a{color:var(--cyan);margin-right:14px}'
-             'a.pill-cat{text-decoration:none}</style>')
+             'a.pill-cat{text-decoration:none}.bp-more-all{margin:18px 0 0;font-size:14px;font-weight:600}'
+             '.bp-more-all a{color:var(--cyan);text-decoration:none}.bp-more-all a:hover{text-decoration:underline}</style>')
 
 
 def main():
@@ -226,6 +233,7 @@ def main():
         orig = s
         s = re.sub(r'<(span|a) class="pill-cat"[^>]*>.*?</\1>',
                    f'<a class="pill-cat" href="/topics/{h[0]}/">{esc(h[1])}</a>', s, count=1, flags=re.S)
+        s = re.sub(r'<style id="fb-topics">.*?</style>', lambda _: TOPIC_CSS, s, flags=re.S)
         if 'id="fb-topics"' not in s:
             s = s.replace("</head>", TOPIC_CSS + "\n</head>", 1)
         d = DESCS.get(f"/blog/{slug}/")
@@ -297,6 +305,7 @@ def main():
             f'<a href="/topics/{h[0]}/"{" class=\"on\" aria-current=\"page\"" if h[0] == active else ""}>{esc(h[1])}<b>{counts.get(h[0], 0)}</b></a>'
             for h in sorted(HUBS, key=lambda h: -counts.get(h[0], 0)) if counts.get(h[0])) + "</div>"
     idx = re.sub(r'<div class="hub-cats">.*?</div>', lambda _: chips(), idx, count=1, flags=re.S)
+    idx = re.sub(r'<style id="fb-topics">.*?</style>', lambda _: TOPIC_CSS, idx, flags=re.S)
     if 'id="fb-topics"' not in idx:
         idx = idx.replace("</head>", TOPIC_CSS + "\n</head>", 1)
 
@@ -320,6 +329,18 @@ def main():
     new = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     idx = idx.replace(m.group(0), m.group(1) + "\n" + new + "\n" + m.group(3), 1)
     write(idx_path, idx)
+
+    # ---- "More guides" box on each post ends with a link to the post's topic hub -------------------
+    for sl in order:
+        p = f"{SITE}/blog/{sl}/index.html"
+        s0 = read(p)
+        h = hub_for(sl)
+        link = (f'<p class="bp-more-all"><a href="/topics/{h[0]}/">All {counts.get(h[0], 0)} '
+                f'{esc(HUB_NOUN.get(h[0], h[1]))} guides <span aria-hidden="true">→</span></a></p>')
+        s1 = re.sub(r'<p class="bp-more-all">.*?</p>', "", s0)
+        s1 = s1.replace("</ul></div><!--/bp-more-->", "</ul>" + link + "</div><!--/bp-more-->", 1)
+        if s1 != s0:
+            write(p, s1)
 
     # ---- topic hub pages --------------------------------------------------------------------------
     cards = {m.group(1): m.group(0) for m in card_re.finditer(idx)}
