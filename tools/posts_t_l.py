@@ -290,7 +290,7 @@ POSTS = [
 <ul>
 <li><b>Headline:</b> [Service] in [area], [the one thing you do better]. “AC repair in The Woodlands and Spring, usually same day.”</li>
 <li><b>Subhead:</b> who it’s for and the proof. “Family-owned since 2009. 900+ five-star Google reviews.”</li>
-<li><b>Button:</b> the action, in their words. “Book a repair” or “Call (xxx) xxx-xxxx” with a tap-to-call link. “Submit” and “Learn more” are not actions anyone wants to take.</li>
+<li><b>Button:</b> the action, in their words. “Book a repair” or “Call [your number]” with a tap-to-call link. “Submit” and “Learn more” are not actions anyone wants to take.</li>
 <li><b>Three to six service tiles</b> with plain names that match what people search (“water heater repair,” not “hydro-thermal services”).</li>
 <li><b>Proof strip:</b> review rating, license number where it applies, years in business, service area.</li>
 </ul>
@@ -328,7 +328,7 @@ POSTS = [
 <ul>
 <li><b>Buttons say what happens.</b> “Get my estimate,” “Book a cleaning,” “Check Thursday availability.” A button that says “Submit” makes the visitor do the translating.</li>
 <li><b>Say what the form costs them.</b> “Takes 30 seconds. We call back within an hour, 7 a.m. to 7 p.m.” Uncertainty about what happens after the click stops more forms than the number of fields does.</li>
-<li><b>Write the phone line like a person.</b> “Call or text (xxx) xxx-xxxx. A real person in Spring answers.” If that’s true, it’s one of the most persuasive lines you can write.</li>
+<li><b>Write the phone line like a person.</b> “Call or text [your number]. A real person in Spring answers.” If that’s true, it’s one of the most persuasive lines you can write.</li>
 <li><b>Handle the after-hours case.</b> Houston customers with a dead AC at 10 p.m. in July want to know if you answer. Say yes, say no, or say “Leave a message and we’ll call by 8 a.m.” Silence reads as no.</li>
 </ul>
 <p>Language matters here too. Per {SRC['census']}, 45.0% of Harris County residents age 5 and up speak a language other than English at home. If you serve Spanish-speaking customers and can answer the phone in Spanish, say so near the number, and give your Spanish pages their own copy written by a fluent writer, not a translated copy of the English. Our post on {L('/blog/hispanic-marketing-houston-spanish-ads-seo/', 'Spanish-language marketing in Houston')} covers how to set that up.</p>"""),
@@ -505,7 +505,7 @@ POSTS = [
             ("Website, domain and search: don’t make customers relearn how to find you", f"""<p>If the domain changes, every old link, bookmark and Google result needs to land on the right new page.</p>
 <ul>
 <li><b>Map every old URL to its new equivalent</b> and set up 301 redirects, page to page, not everything to the homepage.</li>
-<li><b>Use the Change of Address tool.</b> {SRC['coa']} requires you to own both properties in Search Console, redirect the old homepage first, and keep redirects in place at least 180 days, longer if Google still sends traffic to the old URLs. Google also suggests keeping the old domain registered for at least a year. We keep old domains registered and redirecting indefinitely; renewal costs less than one lost customer.</li>
+<li><b>Use the Change of Address tool.</b> {SRC['coa']} requires you to own both properties in Search Console, redirect the old homepage first, and keep redirects in place at least 180 days, longer if Google still sends traffic to the old URLs. Google also suggests keeping the old domain registered for at least a year. Our advice is to keep the old domain registered and redirecting indefinitely; renewal costs less than one lost customer.</li>
 <li><b>Keep the old name findable.</b> Put “formerly [old name]” on the homepage and About page for a year or more. People will keep searching the old name, and you want those searches to land on you.</li>
 <li><b>Own your domain yourself.</b> If a former web designer registered it, fix that before the rebrand. Here’s {L('/blog/get-website-domain-back-from-web-designer/', 'how to get your domain back')}.</li>
 </ul>
