@@ -59,6 +59,7 @@ SRC = {
     "keyev": A("https://support.google.com/analytics/answer/13965727?hl=en", "Google’s key events documentation"),
     "funnel": A("https://support.google.com/analytics/answer/9327974?hl=en", "funnel exploration"),
     "calls": A("https://support.google.com/google-ads/answer/6095883?hl=en", "Google forwarding numbers"),
+    "offline": A("https://support.google.com/google-ads/answer/2998031?hl=en", "offline conversion imports"),
     "abc13": A("https://abc13.com/post/houston-area-tops-latest-us-census-growth-estimates-despite-slowing-population-data-shows/18791745/", "ABC13 reported"),
 }
 
@@ -92,9 +93,9 @@ POSTS = [
             ("What is a landing page for ads, and do you need one?", f"""<p><b>Short answer:</b> a landing page is a single page built for one ad campaign and one action, like calling, booking or asking for a quote. If you pay for Google Ads or Facebook ads, you want one for each distinct service or offer you advertise. Pages that match the ad convert more of your clicks, and on Google they can lower what each click costs.</p>
 <p>Technically, any page an ad points to is “the landing page.” Google uses the term that way in its Quality Score reports. What we mean here is narrower: a page made on purpose for paid traffic, with the main menu stripped out and one job to do.</p>
 <p>This is a different animal from a city or service-area page. Those are built to rank in organic search for things like “AC repair Conroe,” and we cover them in our {L('/blog/power-of-local-landing-pages/', 'local landing pages guide')}. An ad landing page doesn’t need to rank at all. Its visitor already clicked. The page has a few seconds to confirm they’re in the right place and make the next step obvious.</p>
-<p>Sometimes one page can do both jobs. Often it can’t, and the next section is about telling the difference.</p>"""),
+<p>Sometimes one page can do both jobs. Often it can’t.</p>"""),
 
-            ("Homepage, service page, city page or dedicated landing page: where should your ad go?", f"""<p>Owners ask this one a lot, usually right after they find out their ads have been pointing at the homepage for two years. The honest answer depends on budget and on how well your existing pages are built.</p>
+            ("Homepage, service page, city page or dedicated landing page: where should your ad go?", f"""<p>It depends on budget and on how well your existing pages are built.</p>
 <div class="bp-tbl"><table>
 <thead><tr><th>Destination</th><th>What it’s good at</th><th>Where it falls short for ads</th><th>Send ad traffic here when</th></tr></thead>
 <tbody>
@@ -123,7 +124,7 @@ POSTS = [
 <tr><td>Primary button</td><td>Call now: a person answers</td></tr>
 <tr><td>Secondary button</td><td>Text us a photo of your unit</td></tr>
 </tbody></table></div>
-<p>Notice what isn’t there. No “Welcome.” No “Your comfort is our priority.” No paragraph about founding year. All of that can live lower on the page for the people who scroll.</p>"""),
+<p>Notice what isn’t there: no “Welcome,” no founding year. That can live lower on the page.</p>"""),
 
             ("Message match: one ad group, one page", f"""<p>Message match means the words someone searched, the words in your ad and the words at the top of your page all line up. It’s the single biggest reason dedicated pages beat homepages.</p>
 <!--fig:match-->
@@ -133,7 +134,7 @@ POSTS = [
 
             ("How fast does an ad landing page need to load on a phone?", f"""<p>Fast enough that nobody notices it loading. More concretely, Google’s {SRC['cwv']} call a page “good” when the largest element shows up within 2.5 seconds, the page responds to a tap within 200 milliseconds, and the layout doesn’t jump around (a shift score of 0.1 or less), measured at the 75th percentile of visits.</p>
 <!--fig:mobile-->
-<p>About 83% of the visits in {SRC['ub']} came from phones, and desktop still converted 8% better on average. Read that as a warning. Most pages are designed on a 27-inch monitor in an air-conditioned office and then used on a cracked phone screen in a hot driveway. In August in Katy, someone whose AC just died isn’t going to wait for your drone footage to buffer.</p>
+<p>About 83% of the visits in {SRC['ub']} came from phones, and desktop still converted 8% better on average. Most pages are designed on a 27-inch monitor in an air-conditioned office and then used on a cracked phone screen in a hot driveway. In August in Katy, someone whose AC just died isn’t going to wait for your drone footage to buffer.</p>
 <p>The usual culprits on small-business pages:</p>
 <ul>
 <li>A hero image exported at 4,000 pixels wide. Resize and compress it.</li>
@@ -142,7 +143,7 @@ POSTS = [
 <li>Fonts loaded from four places.</li>
 <li>Popups that cover the button on mobile (Google’s policy also frowns on pages that are needlessly hard to use).</li>
 </ul>
-<p>Run the page through PageSpeed Insights on mobile before you spend a dollar sending traffic to it. Our {L('/blog/how-fast-should-your-website-load/', 'site speed post')} walks through the fixes.</p>
+<p>Run the page through PageSpeed Insights on mobile before launch. Our {L('/blog/how-fast-should-your-website-load/', 'site speed post')} walks through the fixes.</p>
 <p>One more check that costs nothing. In Meta Ads Manager, compare link clicks with landing page views for the same ad. A big gap usually means people tapped and gave up before the page loaded.</p>"""),
 
             ("What Google requires from the page you send ads to", f"""<p>Google won’t run ads to a page it can’t use. Its {SRC['dest']} lists the ways a page gets an ad disapproved. The ones that catch small businesses:</p>
@@ -157,14 +158,14 @@ POSTS = [
 
             ("Landing pages for Facebook and Instagram ads (and when an instant form wins)", f"""<p>Meta traffic behaves differently. Nobody on Instagram searched for you. They saw a video between a cousin’s wedding photos and a meme, got curious, and tapped. So your page has to pick up exactly where the ad left off: same offer, same image or a frame from the video, same wording in the headline.</p>
 <p>That visitor is earlier in the decision than a Google searcher. The page usually needs a bit more persuasion (a short video, a few reviews, what makes you different) and a softer ask, like “get a price range” instead of “book now.”</p>
-<p>Then there’s the option of skipping the page entirely. Meta’s instant forms open inside the app with the person’s name and phone filled in. They produce more leads at a lower cost per lead, and a bigger share of those people forget they filled anything in. If you go that route, add a qualifying question or two and call fast. Our {L('/blog/facebook-lead-ads-bad-leads-fix-quality/', 'guide to fixing bad Facebook leads')} covers the settings.</p>
+<p>Or skip the page. Meta’s instant forms open inside the app with name and phone filled in. They produce cheaper leads, and more of those people forget they filled anything in. If you go that route, add a qualifying question or two and call fast. Our {L('/blog/facebook-lead-ads-bad-leads-fix-quality/', 'guide to fixing bad Facebook leads')} covers the settings.</p>
 <p>Our default for most local service businesses: instant forms when the phone gets answered within minutes, a landing page when it doesn’t, and a landing page for anything high-ticket like remodels, pools or medical procedures, where the visitor needs to read before they’ll talk.</p>"""),
 
             ("How long should a landing page be, and how many form fields?", f"""<p>Shorter than you’d write, in plainer words than you’d use. {SRC['ub']} found that pages written at a 5th to 7th grade reading level converted at 11.1%, more than double the 5.3% for pages written at a professional level. Long words, reading time and total word count all moved opposite to conversion rate in their data.</p>
 <!--fig:reading-->
 <p>That doesn’t make every page a postcard. Length should follow the price and the urgency. A drain-cleaning page can be one screen and a phone button. A $60,000 outdoor kitchen page needs photos, process, warranty, financing and real answers, because nobody spends that much after reading 80 words. What matters is that every section answers a question the visitor actually has.</p>
 <p>For forms, ask for what you need to call back and route the lead. Usually that’s name, phone, ZIP code or neighborhood, and a short “what do you need?” field. Each extra field costs some submissions. Sometimes that’s worth it. A remodeler asking for a budget range on purpose gets fewer leads and better ones, and that can be the right trade.</p>
-<p>Put the phone number in a button that dials when tapped. It sounds obvious. We still find plenty of pages where the number is part of an image.</p>"""),
+<p>And make the phone number a button that dials when tapped. We still find pages where it’s part of an image.</p>"""),
 
             ("Where should you build a landing page: your website, a page builder or a landing page tool?", f"""<p>There are three common routes, and none is wrong.</p>
 <div class="bp-tbl"><table>
@@ -180,13 +181,13 @@ POSTS = [
 <p>For ads, geography belongs in your campaign’s location targeting. A plumbing company in The Woodlands that serves Spring, Conroe, Tomball and Magnolia doesn’t need four copies of its water heater page that differ only by the town name. It needs a strong water heater page, a drain page, an emergency page and maybe a Spanish version. Organic city pages are a separate project with a separate goal.</p>
 <!--fig:pagecount-->
 <p>The exception is when the offer itself changes by area. Different service fees north of the Grand Parkway, a second office in Katy with its own phone number, or a service you only offer in Montgomery County. Then a separate page is honest and useful.</p>
-<p>A typical starting set for a local service business is three to six ad landing pages. Add more as your account shows you which searches bring the money.</p>"""),
+<p>Three to six ad landing pages is a typical starting set for a local service business.</p>"""),
 
             ("How do you test a landing page without fooling yourself?", f"""<p>Google Optimize, the free testing tool lots of small businesses used, {SRC['optimize']}. Today the practical choices are a landing page tool’s built-in split test, or a Google Ads {SRC['exp']} (Campaigns, then Experiments, then the plus button and Custom), which splits a campaign’s budget between the original and a version pointing at the new page.</p>
 <p>Some rules we hold ourselves to:</p>
 <ul>
 <li>Test big things first: the offer, the headline, call-first versus form-first. Button color can wait until you have a lot of traffic.</li>
-<li>Run at least two full weeks so weekends and weekdays both count, and longer if each version has only a couple dozen conversions. Small numbers swing wildly.</li>
+<li>Run at least two full weeks so weekends and weekdays both count, and longer if each version has only a couple dozen conversions.</li>
 <li>Count the right conversion. A test that “wins” on form fills while the phone goes quiet hasn’t won anything. Track calls too.</li>
 <li>Don’t test during a freak week. The days around a named storm or a freeze tell you about the weather, not your page.</li>
 </ul>
@@ -199,7 +200,6 @@ POSTS = [
 <li><b>“Serving all of Texas.”</b> The person in Kingwood wants to know you come to Kingwood.</li>
 <li><b>No thank-you page or event.</b> Without one, Google Ads can’t see which clicks turned into leads, and smart bidding learns from nothing.</li>
 <li><b>A reCAPTCHA puzzle on mobile</b> that takes three tries. Use the invisible version.</li>
-<li><b>Ads in Spanish, page in English.</b> Covered above, still common.</li>
 </ul>
 <p>If your ads get clicks and the phone stays quiet, the page is one of twelve things to check. Our {L('/blog/google-ads-not-converting-clicks-no-calls/', 'Google Ads self-audit')} goes through the other eleven.</p>"""),
 
@@ -324,7 +324,7 @@ POSTS = [
         "modified": "2026-11-28",
         "title": "How to Turn Your Website Into a Lead Machine: A 25-Point Scorecard for Houston Businesses",
         "seo_title": "Turn Your Website Into a Lead Machine: 25-Point Scorecard",
-        "desc": "Website getting traffic but no calls? Score it on the 25 points Houston and The Woodlands businesses miss: found, trusted, easy to act on, followed up, measured.",
+        "desc": "Website getting traffic but no calls? Score it on 25 points Houston and The Woodlands businesses miss: found, trusted, easy to act on, followed up, measured.",
         "category": "Websites",
         "icons": ["Google Business Profile", "Google Analytics", "Search Console"],
         "art": "b4",
@@ -393,7 +393,7 @@ POSTS = [
 <li><b>The thank-you page or message says what happens next</b> and when. “We’ll call you within 15 minutes during business hours” beats “Thanks for your submission.”</li>
 </ol>
 <!--fig:stats-->
-<p>On the form itself: test it on your own phone with autofill on. If the phone field rejects “(281) 555-…” because it wants digits only, you’re losing people for no reason. And if you use a chatbot, make sure it hands off to a human quickly and doesn’t trap people in a menu. A bad bot is worse than no bot.</p>
+<p>Mobile is the default here. {SRC['pew']} found 91% of U.S. adults own a smartphone, and 16% have one but no home broadband, and about 83% of the landing page visits in {SRC['ub']} were on phones. So test the form on your own phone with autofill on. If the phone field rejects “(281) 555-…” because it wants digits only, you’re losing people for no reason. And if you use a chatbot, make sure it hands off to a human quickly and doesn’t trap people in a menu. A bad bot is worse than no bot. If you can’t tell where people get stuck, {SRC['clarity']} is free and records sessions with form inputs masked.</p>
 <p>The homepage has its own rules, covered in {L('/blog/what-makes-a-homepage-convert/', 'what makes a homepage convert')}. If you run ads, the page they point to should be built differently again; see {L(LP, 'Landing Pages 101')}.</p>"""),
 
             ("Part 4: Does every lead get a fast answer? (points 17 to 21)", f"""<p>This is the part that separates a lead machine from a nice website. A form submission isn’t a customer. It’s a person who will talk to whoever calls first.</p>
@@ -590,7 +590,7 @@ POSTS = [
 <!--fig:stack-->
 <p>The flip side: buying more traffic into a leaky funnel scales the leak. If 40% of your leads never get a callback, doubling your ad budget doubles the number of people who had a bad first experience with your company. In a market like The Woodlands, where people ask each other for recommendations in neighborhood groups, that has a cost too.</p>"""),
 
-            ("How do I see my funnel in Google Analytics 4?", f"""<p>GA4 can show the website half of the funnel. Open Explore, pick the {SRC['funnel']} template, and add up to ten steps. Each step is an event or a page condition, like “viewed a service page,” then “clicked the call button or started the form,” then “submitted the form.”</p>
+            ("How do I see my funnel in Google Analytics 4?", f"""<p>GA4 can show the website half of the funnel. First mark your form submissions and call clicks as key events (Admin, then Key events, per {SRC['keyev']}). Then open Explore, pick the {SRC['funnel']} template, and add up to ten steps. Each step is an event or a page condition, like “viewed a service page,” then “clicked the call button or started the form,” then “submitted the form.”</p>
 <p>You’ll choose between an open funnel, where people can enter at any step, and a closed one, where they have to enter at the first step. For a local business site we usually start closed, beginning with a service page view, because that’s the path we’re trying to improve.</p>
 <!--fig:ga4-->
 <p>Breaking the funnel down by device and by session source is where it gets interesting. A big mobile-only drop at the form step is often a form problem (a field that fights autofill, a captcha). A drop that only shows up for paid social traffic is often a mismatch between ad and page.</p>
@@ -604,9 +604,9 @@ POSTS = [
 <h3>Leak 2: the page</h3>
 <p>Good clicks, few leads. The click-to-lead rate is low compared with your own history or rough category benchmarks. The fix is usually message match, speed, and a first screen with a button on it. {L(LP, 'Landing Pages 101')} covers ad pages; {L(LM, 'the website lead machine scorecard')} covers the rest of the site.</p>
 <h3>Leak 3: the phone and the inbox</h3>
-<p>This is the leak we find most often, and the one owners are most surprised by. Listen to a week of recorded calls. Count the ones that rang out, went to a full voicemail, or got “can I get your number and have someone call you back?” and then no callback. Check how long form leads waited for a first contact. Our {L('/blog/speed-to-lead-response-time-follow-up-crm/', 'speed to lead guide')} has targets and a follow-up process; our {L('/blog/call-tracking-which-ads-make-phone-ring/', 'call tracking guide')} covers recording and tagging calls.</p>
+<p>This is the leak we find most often, and the one owners are most surprised by. Listen to a week of recorded calls. Count the ones that rang out, went to a full voicemail, or got “can I get your number and have someone call you back?” and then no callback. Check how long form leads waited for a first contact. If you use {SRC['calls']}, set a minimum call length that filters out wrong numbers and hang-ups, so “calls” in your reports means conversations. Our {L('/blog/speed-to-lead-response-time-follow-up-crm/', 'speed to lead guide')} has targets and a follow-up process; our {L('/blog/call-tracking-which-ads-make-phone-ring/', 'call tracking guide')} covers recording and tagging calls.</p>
 <h3>Leak 4: estimate to sale</h3>
-<p>Leads book, then don’t buy. Common causes: no follow-up after the estimate, quotes that arrive days later, no financing option on big jobs, or a salesperson who meets the customer for the first time at the door with no reviews or photos sent ahead. One follow-up text two days after an estimate, with a couple of photos of similar work in the same neighborhood, costs nothing.</p>
+<p>Leads book, then don’t buy. It’s the stage owners watch least, since by now the marketing “worked.” Common causes: no follow-up after the estimate, quotes that arrive days later, no financing option on big jobs, or a salesperson who meets the customer for the first time at the door with no reviews or photos sent ahead. One follow-up text two days after an estimate, with a couple of photos of similar work in the same neighborhood, costs nothing.</p>
 <h3>Leak 5: no second chance</h3>
 <p>Most visitors don’t act on the first visit. Retargeting ads and a simple email or text sequence bring back people who were interested but busy. See {L('/blog/retargeting-explained/', 'retargeting explained')} and {L('/blog/email-marketing-basics/', 'email marketing basics')}.</p>
 <!--fig:vanity-->"""),
@@ -617,7 +617,8 @@ POSTS = [
 <p>Two cautions. Your own history is a better benchmark than anyone’s average, because your offer, your market and your definition of a conversion are yours. And a conversion rate that’s suspiciously high often means you’re counting something that isn’t a lead, like every click on a phone number or a scroll event. Before celebrating a 20% conversion rate, check what’s being counted. Our {L('/blog/google-ads-cost-per-click-houston-benchmarks/', 'Houston CPC benchmarks')} add local context to the click costs.</p>"""),
 
             ("Send the bottom of the funnel back to Google and Meta", f"""<p>Ad platforms optimize toward whatever you tell them a conversion is. If that’s “form submitted,” smart bidding will find you more people who submit forms, including the ones who never answer.</p>
-<p>The better setup feeds later stages back in. Google Ads supports offline conversion imports, so a CRM can report which clicks became qualified leads, booked estimates and sales. Meta has its Conversions API for the same idea. Many CRMs used by local businesses, HubSpot among them, have integrations that handle it once the click IDs are captured on the form.</p>
+<p>The better setup feeds later stages back in. Google Ads {SRC['offline']} work like this: each ad click gets a Google Click ID (GCLID), your form stores it with the lead, and when that lead later books or buys, the CRM sends the GCLID back with the conversion type and date. Google now recommends the upgraded version, enhanced conversions for leads, which also matches hashed first-party data like email addresses. Google’s help page notes that from June 15, 2026, these uploads move to its Data Manager API, so older custom integrations may need updating.</p>
+<p>Meta has its Conversions API for the same idea. Many CRMs used by local businesses, HubSpot among them, have integrations that handle both once the click IDs are captured on the form. The most common failure we see is boring: the hidden GCLID field was never added to the form, so there’s nothing to send back.</p>
 <p>You don’t need perfection to start. Even marking leads as “qualified” or “junk” in your CRM and sending the qualified ones back as a separate conversion gives the algorithm something better to chase. It takes a few weeks of data before bidding shifts, so don’t judge it in the first ten days.</p>"""),
 
             ("How Houston’s seasons bend your funnel", f"""<p>Funnel rates aren’t fixed. In Houston they move with the weather and the calendar, and comparing June with February can fool you.</p>
@@ -627,6 +628,7 @@ POSTS = [
 <li><b>Hurricane season</b>, June through November, brings surges for roofing, tree, generator and restoration companies, and quiet weeks for almost everyone else when a storm is in the Gulf. Our {L('/blog/hurricane-season-marketing-playbook-houston-the-woodlands/', 'hurricane season playbook')} covers both sides.</li>
 <li><b>Calendar events</b> like rodeo season and the holidays shift restaurant, retail and event demand. See the {L('/blog/houston-marketing-calendar-2027/', 'Houston marketing calendar')}.</li>
 </ul>
+<p>Growth bends it too. {SRC['abc13']} that the Houston metro added 126,720 people between July 2024 and July 2025, more than any other U.S. metro, and a lot of them landed in fast-growing suburbs like Conroe, Katy and Fulshear. New residents have no favorite plumber or dentist yet. They tend to click more ads, read more reviews and shop around more before booking, which can lower close rates while raising lead volume.</p>
 <p>Compare each month with the same month last year when you can, and look at the whole funnel. A drop in leads during a storm week tells you nothing about your landing page.</p>"""),
 
             ("A 30/60/90-day plan to fix your conversion funnel", f"""<!--fig:plan-->
@@ -658,10 +660,9 @@ POSTS = [
                 "type": "columns",
                 "title": "Small gains stack",
                 "sub": "Paid jobs per month from the same $3,000, as each stage improves 10%",
-                "labels": ["Today", "+Page", "+Contact", "+Booking", "+Close"],
+                "labels": ["Today: 5.6", "Page: 6.2", "Contact: 6.8", "Book: 7.5", "Close: 8.2"],
                 "values": [56, 61, 67, 74, 82],
                 "highlight": [4],
-                "y_label": "Jobs (x10)",
                 "note": "Illustrative example: 5.6 jobs today rising to about 8.2 when all four rates improve 10%.",
                 "alt": "Column chart showing how small conversion funnel improvements compound for a Houston or The Woodlands business",
                 "caption": "Four modest fixes, about 46% more customers, zero extra ad spend.",
