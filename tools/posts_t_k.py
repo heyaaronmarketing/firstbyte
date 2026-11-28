@@ -97,7 +97,7 @@ POSTS = [
         "modified": "2026-11-28",
         "title": "What Is a Brand, Really? A Plain-English Guide for Houston and The Woodlands Businesses",
         "seo_title": "What Is a Brand, Really? (It’s More Than a Logo)",
-        "desc": "What a brand really is for a Houston or The Woodlands small business: brand vs. logo vs. identity, the six parts, where customers meet it and how to measure it.",
+        "desc": "What a brand really is for a Houston or The Woodlands small business: brand vs. logo vs. identity, the six parts, where customers meet it, how to measure it.",
         "category": "Strategy",
         "icons": ["Google Business Profile", "Search Console", "Google"],
         "art": "b2",
@@ -108,7 +108,7 @@ POSTS = [
             (None, f"""<p>One-line verdict: your brand is the reputation that walks into the sale before you do.</p>
 <p>Ask a room of business owners in The Woodlands what a brand is and most will point at the sign over the door. The sign is part of it. So is the way your office manager answers the phone at 4:55 on a Friday, the dent in the truck parked at a customer’s house in Spring, and the three-star review from 2023 you never replied to.</p>
 <p><b>Short answer:</b> a brand is what people expect from your business before they’ve dealt with you, built from everything they’ve seen, heard and experienced: your name, logo and colors, but also your prices, service, reviews and how you talk. The logo is a label for that expectation. Branding is the work of shaping it on purpose.</p>
-<p>This guide is the explainer: definitions without the jargon, the six parts every small brand has, where Houston customers actually run into yours, and how to tell whether it’s working. If you came here for logos specifically, read our {L(LOGO, 'logo psychology myth-buster')}. For colors, the {L(COLOR, 'step-by-step brand color guide')}. For prices, the {L(COST, 'branding and logo cost guide for Houston')}.</p>"""),
+<p>This guide is the explainer: definitions without the jargon, the six parts every small brand has, where Houston customers actually run into yours, and how to tell if it’s working. If you came here for logos specifically, read our {L(LOGO, 'logo psychology myth-buster')}. For colors, the {L(COLOR, 'step-by-step brand color guide')}. For prices, the {L(COST, 'branding and logo cost guide for Houston')}.</p>"""),
 
             ("What is a brand, in plain English?", f"""<p>The textbook version is narrow. {SRC['ama']} defines a brand as “a name, term, design, symbol or any other feature that identifies one seller’s good or service as distinct from those of other sellers.” That’s a brand as an identifier, the thing that stops your truck being mistaken for someone else’s.</p>
 <p>Useful, but it skips the part that makes money. In practice, a brand is a prediction. When a homeowner in Kingwood sees your name in the Map Pack next to two others, they’re guessing what will happen if they call: will someone answer, will the price be fair, will the tech wear shoe covers, will they have to chase you for the warranty. The stronger and more accurate that guess, the less work your marketing has to do.</p>
@@ -278,7 +278,7 @@ POSTS = [
         "modified": "2026-11-28",
         "title": "The Psychology of Logos: 7 Myths and What Actually Works for Houston Businesses",
         "seo_title": "The Psychology of Logos: What Yours Says About You",
-        "desc": "Logo psychology without the myths: what research says about shapes, detail and recognition, plus a stress test for Houston and The Woodlands signs and screens.",
+        "desc": "Logo psychology without the myths: what research says about shape, detail and recognition, plus a stress test for Houston and The Woodlands signs and screens.",
         "category": "Strategy",
         "icons": ["Google Business Profile", "Instagram", "Google"],
         "art": "b4",
@@ -324,6 +324,20 @@ POSTS = [
 <!--fig:signs-->
 <p>Run every finalist through the stress test below before anyone signs off.</p>
 <!--fig:stress-->"""),
+
+            ("What does my logo say about my business?", f"""<p>Customers can’t tell you why a logo feels cheap or established, but they react to a handful of visible signals. Here’s how we read them when we look at a local business’s mark for the first time.</p>
+<div class="bp-tbl"><table>
+<thead><tr><th>Signal</th><th>Tends to read as</th><th>Ask yourself</th></tr></thead>
+<tbody>
+<tr><td>Heavy, bold letters</td><td>Strong, dependable, practical</td><td>Does that suit a roofer better than a day spa?</td></tr>
+<tr><td>Light, thin letters</td><td>Refined, premium, delicate</td><td>Will it survive embroidery and a truck panel?</td></tr>
+<tr><td>All caps</td><td>Formal, solid, a bit loud</td><td>Do you want to sound like you’re raising your voice?</td></tr>
+<tr><td>Lowercase</td><td>Casual, approachable, modern</td><td>Does it suit a business people trust with their health or money?</td></tr>
+<tr><td>Hand-drawn or script</td><td>Personal, crafted, local</td><td>Can someone read it at 40 mph on Woodlands Parkway?</td></tr>
+<tr><td>Many colors or effects</td><td>Busy, dated, sometimes amateur</td><td>Does it still work in one color?</td></tr>
+<tr><td>Stock clip-art symbol</td><td>Generic, possibly cheap</td><td>Could a competitor have bought the same icon?</td></tr>
+</tbody></table></div>
+<p>None of these is wrong on its own. Problems start when the signal contradicts the business. A whisper-thin script logo on a towing company’s trucks reads like the wrong company showed up. A chunky all-caps mark on a med spa in Hughes Landing reads like a gym. Match the signal to the promise, then check it against the stress test above.</p>"""),
 
             ("Which type of logo is right for a local business?", f"""<p>Designers group logos into a handful of types. Each one suits some businesses better than others.</p>
 <div class="bp-tbl"><table>
@@ -420,7 +434,7 @@ POSTS = [
         "modified": "2026-11-28",
         "title": "Choosing Brand Colors That Build Trust: A Step-by-Step Guide for Houston and The Woodlands",
         "seo_title": "Choosing Brand Colors That Build Trust: A Houston Guide",
-        "desc": "How to choose brand colors that build trust, step by step: competitor audit, palette, contrast rules, Houston sun and The Woodlands sign standards, spec sheet.",
+        "desc": "How to choose brand colors that build trust, step by step: competitor audit, palette, contrast rules, Houston sun, The Woodlands sign standards, spec sheet.",
         "category": "Strategy",
         "icons": ["Google", "Google Business Profile", "Meta"],
         "art": "b5",
@@ -437,7 +451,7 @@ POSTS = [
 <p>{SRC['lm']} in the Journal of the Academy of Marketing Science ran four studies on how hue, saturation and brightness shape brand personality, and its title sums up the best-known result: “exciting red and competent blue.” Color does shift what people assume about a brand they don’t know yet. It works through associations people have learned, which vary by category, culture and context. Blue reads as calm and competent partly because so many banks, hospitals and tech companies already use it.</p>
 <p>You’ll also see stats like “color increases brand recognition by 80%.” We’ve looked for the original study behind that one and couldn’t find it, so we don’t use it. Be suspicious of any precise color statistic that comes without a link to the research.</p>
 <p>What is well supported: first impressions are fast. {SRC['gfirst']} people judge how a website looks in roughly 17 to 50 milliseconds, and they prefer designs that are simple and look like they belong in their category. Color is a big part of that snap judgment. It tells people “this looks like a legitimate dentist” before they read a word.</p>
-<!--fig:numbers-->"""),
+<p>So the honest version of color psychology for a local business is modest. Color sets a first expectation, and that expectation is mostly borrowed from your category. After that, consistency and contrast decide whether the color helps you or just decorates you.</p>"""),
 
             ("What do brand colors mean for Houston businesses?", f"""<p>Here are the usual associations, which local categories lean on them, and the risk each one carries. These are tendencies, not rules.</p>
 <div class="bp-tbl"><table>
@@ -496,6 +510,16 @@ POSTS = [
 <!--fig:trust-->
 <p>Trust on a website comes from a palette that looks calm and consistent, text that’s easy to read on a phone in bright light, one accent color reserved for actions, and real photos that match your brand colors because they show your actual trucks and uniforms. Our post on {L('/blog/10-website-mistakes-costing-customers/', 'website mistakes that cost customers')} covers the rest of the page. And if your site needs a full rebuild to get there, our {L('/blog/how-much-does-a-website-cost-the-woodlands/', 'website cost guide')} has the numbers.</p>"""),
 
+            ("Can I change my brand colors without a full rebrand?", f"""<p>Usually, yes, if you change them carefully. Most color problems we see are fixable without touching the logo’s shape or the business name.</p>
+<p>The common fixes, from least to most disruptive:</p>
+<ul>
+<li><b>Darken the text shade.</b> Keep your bright orange for big shapes and add a deeper orange for buttons and text. Customers rarely notice, and the site passes contrast.</li>
+<li><b>Cut the extras.</b> If the palette has grown to six colors, retire three. The brand gets more recognizable, not less.</li>
+<li><b>Add a neutral version.</b> A white-on-charcoal or black-on-white logo for signs, forms and Township-reviewed monument signs.</li>
+<li><b>Shift the lead color slightly.</b> A warmer or deeper version of the same hue keeps recognition while fixing a clash or a fading problem.</li>
+</ul>
+<p>A true color change, say from red to teal, is closer to a rebrand. It touches trucks, signs, uniforms, the website and every printed piece, and you’ll lose some recognition while people relearn you. Roll it out in a planned order (digital first, vehicles at their next wrap, signs last) and see our post on {L('/blog/how-to-rebrand-without-losing-customers/', 'rebranding without losing customers')}. For what palette work and full identity projects cost, the {L(COST, 'branding cost guide')} has Houston ranges, so we won’t duplicate them here.</p>"""),
+
             ("Brand color mistakes we see around Houston", f"""<ul>
 <li><b>Choosing by personal taste.</b> The owner’s favorite color is a fine tiebreaker and a poor starting point.</li>
 <li><b>Matching the category leader.</b> Your trucks get mistaken for theirs, and you pay to remind people of a competitor.</li>
@@ -519,14 +543,6 @@ POSTS = [
              "Partly. The Woodlands Township's commercial standards call for monument signs with one neutral background color, contrasting text and a logo no more than 20% of the text area, with colored logos considered case by case. Temporary signs and new-business banners need neutral backgrounds such as white, gray or black. Plan a neutral version of your palette and get Township approval before ordering signs."),
         ],
         "figures": {
-            "numbers": {
-                "type": "stats",
-                "title": "The numbers that should shape your palette",
-                "stats": [["4.5:1", "minimum contrast for normal web text"], ["3:1", "large text, buttons and icons"], ["1 in 12", "men with a color vision deficiency"], ["50 ms", "upper end for a first impression"]],
-                "note": "Sources: W3C WCAG 2.2; National Eye Institute; Google Research (2012).",
-                "alt": "Stats on contrast, color blindness and first impressions for choosing brand colors in Houston and The Woodlands",
-                "caption": "These are the hard limits. Everything else about color is judgment.",
-            },
             "process": {
                 "type": "steps",
                 "title": "Choosing brand colors in six steps",
