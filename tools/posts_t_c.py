@@ -135,7 +135,7 @@ POSTS = [
 <!--fig:replies-->
 <p>The safe reply thanks the reviewer, speaks about the practice’s general policies, and moves anything specific to a phone call. It never confirms the reviewer is a patient. Our {L('/blog/hipaa-compliant-marketing-healthcare-houston/', 'HIPAA-compliant marketing guide')} covers tracking pixels and review replies in more depth, and the {L('/blog/complete-guide-google-reviews/', 'complete guide to Google reviews')} has request templates.</p>"""),
 
-            ("Google Ads for dentists in Houston: procedure campaigns, not “dentist”", f"""<p>Per {SRC['ws']}, dentists average a 5.66% click-through rate, $8.00 per click, a 10.67% conversion rate and $72.97 per lead. The all-industry averages are $5.42 per click and $66.69 per lead, so dental clicks run above average and convert better than most. In Houston’s suburbs, implant and Invisalign terms usually price well above the dental average.</p>
+            ("Google Ads for dentists in Houston: procedure campaigns, not “dentist”", f"""<p>Per {SRC['ws']}, dentists average a 5.66% click-through rate, $8.00 per click, a 10.67% conversion rate and $72.97 per lead. The all-industry averages are $5.42 per click and $66.69 per lead, so dental clicks run above average and convert better than most. In our experience, implant and Invisalign terms in Houston’s suburbs price well above that dental average.</p>
 <!--fig:bench-->
 <p>Build campaigns by procedure, each pointed at its own page:</p>
 <ul>
@@ -214,7 +214,7 @@ POSTS = [
                 "stats": [["$8.00", "average cost per click"], ["10.67%", "average conversion rate"], ["$72.97", "average cost per lead"], ["5.66%", "average click-through rate"]],
                 "note": "Source: WordStream and LocaliQ 2026 Google Ads benchmarks (U.S.)",
                 "alt": "Google Ads benchmark stats for dentists in 2026, used for dental marketing budgets in Houston and The Woodlands",
-                "caption": f"From {SRC['ws']}. Houston implant and Invisalign terms usually price above these.",
+                "caption": f"From {SRC['ws']}. In our experience, Houston implant and Invisalign terms price above these.",
             },
             "negatives": {
                 "type": "checklist",

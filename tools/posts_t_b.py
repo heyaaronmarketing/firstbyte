@@ -410,7 +410,8 @@ POSTS = [
 <!--fig:how-->
 <p>The location part surprises people. Per {SRC['g_loc']}, Google estimates where you are from your device’s precise location (if you’ve allowed it), from home and work addresses saved in your account when you’re likely at one of them, from areas you’ve searched before, and from your IP address, which is only roughly tied to geography. On a phone with location on, it’s usually accurate to the block.</p>
 <p>Then the ranking. Google says local results come from relevance, distance and prominence, and “there’s no way to request or pay for a better local ranking,” per {SRC['g_rank']}. Ads sit above the map, but they’re labeled and they don’t change the free results underneath.</p>
-<p>So a “near me” search is a normal local search with a very precise location attached. Everything that helps you in the map pack helps you here. Distance just counts for more.</p>"""),
+<p>So a “near me” search is a normal local search with a very precise location attached. Everything that helps you in the map pack helps you here. Distance just counts for more.</p>
+<p>One aside for iPhone-heavy areas like The Woodlands: plenty of “near me” questions never touch Google. Ask Siri for a coffee shop nearby and the answer usually comes from Apple Maps, which runs on its own listings. Claiming your business on {SRC['apple']} takes about fifteen minutes and covers that half of the parking lot.</p>"""),
 
             ("Why do I show up near me at my office but not across town?", f"""<p>Because distance is measured from the person searching, and in most categories it’s one of the heaviest weights. Proximity to the searcher ranked second among Maps factors in {SRC['ws']}, behind only the primary category.</p>
 <!--fig:spots-->
