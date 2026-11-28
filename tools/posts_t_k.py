@@ -192,7 +192,7 @@ POSTS = [
 <li><b>Rebranding out of boredom.</b> Owners get tired of their logo years before customers stop recognizing it. Our post on {L('/blog/how-to-rebrand-without-losing-customers/', 'how to rebrand without losing customers')} covers when a change is worth it.</li>
 <li><b>Ignoring the AI answer.</b> More people now ask ChatGPT or Google’s AI Mode for a recommendation. Those tools lean on consistent names, reviews and clear descriptions of what you do; see {L('/blog/show-up-in-chatgpt-ai-search-aeo/', 'how to show up in AI search')}.</li>
 </ul>
-<p>Our {L('/services/creative-branding/', 'creative and branding team')} in The Woodlands works on all six parts, not just the logo, for businesses across Greater Houston. If you’d like a senior strategist to look at where your brand stands and lay out a custom plan, <a href="/contact/">get in touch</a>.</p>"""),
+<p>Our {L('/services/creative-branding/', 'creative and branding team')} in The Woodlands works on all six parts of the brand, the logo included, for businesses across Greater Houston. If you’d like a senior strategist to look at where your brand stands and lay out a custom plan, <a href="/contact/">get in touch</a>.</p>"""),
         ],
         "faq": [
             ("What is the difference between a brand and a logo for a small business?",
@@ -587,7 +587,7 @@ POSTS = [
                 "type": "checklist",
                 "title": "Brand color accessibility check",
                 "sub": "Run it on the website and every printed piece",
-                "items": ["Body text pairs reach 4.5:1 or better", "Large headings and buttons reach 3:1", "Button borders and icons reach 3:1", "No meaning carried by color alone", "Links look different from text, not just a different color", "Palette checked in a color blindness simulator", "Text over photos has a solid or darkened backing", "Readable on a phone in bright Houston daylight"],
+                "items": ["Body text pairs reach 4.5:1 or better", "Large headings and buttons reach 3:1", "Button borders and icons reach 3:1", "No meaning carried by color alone", "Links underlined or styled, not marked by color alone", "Palette checked in a color blindness simulator", "Text over photos has a solid or darkened backing", "Readable on a phone in bright Houston daylight"],
                 "alt": "Checklist for brand color accessibility on websites and print for businesses in Houston and The Woodlands",
                 "caption": "Accessible colors are easier for everyone to read, which is most of what trust looks like on a screen.",
             },
