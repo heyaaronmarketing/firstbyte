@@ -125,7 +125,7 @@ POSTS = [
             ("What should be included in a local SEO plan?", f"""<p>The same Whitespark study found that the top local organic factor was a dedicated page for each service, and that most of the top map-pack factors come from your Google Business Profile. That tells you where a local retainer’s hours should go first.</p>
 <ul>
 <li><b>Google Business Profile management.</b> The right primary and secondary categories, services, photos, posts, hours and review replies.</li>
-<li><b>A page for every service</b>, and for each town you genuinely serve, written the way Houston customers search (“slab leak repair Spring TX,” not “comprehensive plumbing solutions”). Our {L('/blog/power-of-local-landing-pages/', 'local landing pages guide')} shows the format.</li>
+<li><b>A page for every service</b>, and for each town you genuinely serve, written the way Houston customers search (“slab leak repair Spring TX,” not “quality plumbing solutions”). Our {L('/blog/power-of-local-landing-pages/', 'local landing pages guide')} shows the format.</li>
 <li><b>A review program</b> that asks every customer and replies to every review. The {L('/blog/complete-guide-google-reviews/', 'Google reviews guide')} has scripts.</li>
 <li><b>Citations and local links</b>: consistent name, address and phone, plus chamber, sponsor, supplier and local press links.</li>
 <li><b>Technical fixes</b>: speed, mobile usability, schema markup and indexing, usually front-loaded in the first two months.</li>
@@ -270,6 +270,7 @@ POSTS = [
 
             ("How much does Google Ads management cost in Houston?", f"""<p class="bp-answer"><b>Short answer:</b> most Houston and The Woodlands businesses pay $500 to $2,500 a month for Google Ads management, either as a flat fee or 10% to 20% of ad spend, plus a one-time setup fee of roughly $500 to $2,500. Accounts spending $15,000 or more a month usually pay $3,000 or more.</p>
 <p>Those ranges match {SRC['saas']}, which lists 10% to 20% of spend as the typical U.S. percentage, flat fees of $500 to $1,500 for accounts under $5,000 a month in spend, $1,500 to $3,000 for accounts spending $5,000 to $15,000, and setup fees from about $500 to $3,750, with many agencies charging $1,000 to $2,500. That roundup is written by an agency selling its own retainer, so read it as a market scan rather than a neutral survey. It squares with the proposals we see in Houston.</p>
+<!--fig:fee5k-->
 <p>Your number moves with three things: how much you spend, how many campaigns and locations the account needs, and whether landing pages, call tracking and reporting are included or billed separately.</p>"""),
 
             ("The four ways agencies price Google Ads management", f"""<p>Here’s the short version. We go much deeper on the trade-offs in {L('/blog/marketing-agency-pricing-models-retainer-vs-percentage/', 'retainer vs. percentage pricing')}.</p>
@@ -515,7 +516,8 @@ POSTS = [
 <tr><td>Customers</td><td>3</td><td>5.6</td></tr>
 <tr><td><b>Cost per customer</b></td><td><b>$500</b></td><td><b>$268</b></td></tr>
 </tbody></table></div>
-<p>Illustrative example. Channel A wins the CPL contest and loses the one that matters. We see this pattern often enough that we don’t make budget calls on CPL alone once there’s 60 to 90 days of close-rate data. That doesn’t mean social is bad; it often feeds retargeting and brand searches that show up later on Google. It means you judge it on what it actually produces.</p>"""),
+<p>Illustrative example. Channel A wins the CPL contest and loses the one that matters. We see this pattern often enough that we don’t make budget calls on CPL alone once there’s 60 to 90 days of close-rate data. That doesn’t mean social is bad; it often feeds retargeting and brand searches that show up later on Google. It means you judge it on what it actually produces.</p>
+<!--fig:cheap-->"""),
 
             ("Why is my cost per lead going up?", f"""<p>When CPL climbs, the cause is usually one of a short list. Check them in this order, because the first few are free to fix.</p>
 <div class="bp-tbl"><table>
