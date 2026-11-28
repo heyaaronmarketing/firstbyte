@@ -166,7 +166,7 @@ POSTS = [
 </ul>
 <!--fig:map-->
 <p>That last point matches {SRC['lf']} from 2025, which found nearby businesses were included more often (72.0% versus 68.5% for ones a bit farther away) and that adding a place name to the search often made an AI Overview less likely to appear at all. “Dentist Sugar Land” behaves more like the old search than “best dentist for kids near me.”</p>
-<p>Putting the studies together with what we see in Houston-area accounts, here’s our rough read on exposure. It’s judgment, not a measured benchmark.</p>
+<p>Putting the studies together with what we see in Houston-area accounts, here’s our rough read on exposure. Treat it as judgment. Nobody has measured this cleanly yet.</p>
 <ul>
 <li><b>Most exposed:</b> real estate agents, remodelers, pool and outdoor living builders, med spas, cosmetic dentists and law firms. Their customers research for weeks before they call, and that research is exactly the kind of search AI answers well.</li>
 <li><b>Middle:</b> general dentists, clinics, physical therapy, restaurants and retail. Plenty of “near me” traffic, but also a lot of “best” and “which is better” searches.</li>
@@ -325,7 +325,7 @@ POSTS = [
 <p>{SRC['opt']} found 82% of advertisers ran PMax alongside Search, Shopping or Display, and that Search showed clear wins next to it. Its data hinted that conversion rate and cost per acquisition looked better when PMax stayed around 10% to 25% of budget, and it suggested PMax’s automation works best with roughly 60 or more conversions a month. Most Houston service businesses spending a few thousand a month don’t have that.</p>
 <p>The deeper issue is what PMax is told to chase. It will find more of whatever you count as a conversion. If that’s every form fill, including the spam and the “do you sell parts” inquiries, it will find more of those, often cheaply, often on Display.</p>
 <!--fig:quality-->
-<p>That’s why we treat conversion tracking as the decision point, not the campaign type. Count calls over 60 seconds instead of all calls. Import qualified leads or booked jobs from your CRM so Google learns which clicks became revenue. Our guide on {L('/blog/track-form-submissions-phone-calls-ga4-google-ads/', 'tracking forms and calls in GA4 and Google Ads')} walks through it, and {L('/blog/google-ads-click-fraud-spam-leads/', 'our post on spam leads')} covers the junk-filtering side.</p>"""),
+<p>That’s why we treat conversion tracking as the real decision, ahead of which campaign type to run. Count calls over 60 seconds instead of all calls. Import qualified leads or booked jobs from your CRM so Google learns which clicks became revenue. Our guide on {L('/blog/track-form-submissions-phone-calls-ga4-google-ads/', 'tracking forms and calls in GA4 and Google Ads')} walks through it, and {L('/blog/google-ads-click-fraud-spam-leads/', 'our post on spam leads')} covers the junk-filtering side.</p>"""),
 
             ("When does Performance Max make sense for a local business?", f"""<p>There are businesses in Greater Houston where we’d run PMax early.</p>
 <!--fig:fit-->
@@ -470,7 +470,7 @@ POSTS = [
             ("How do geo-fencing ads actually work?", f"""<p>The radius version is simple: Google or Meta already knows roughly where its users are from their devices and accounts, and you tell it which area to serve. The programmatic version has more moving parts, and they matter when you’re judging a vendor’s claims.</p>
 <!--fig:how-->
 <p>A few practical limits follow from that chain. The fence only “sees” phones running an app that shares location data with the vendor’s supply. Location accuracy drops indoors and between tall buildings, so a fence around one office floor at Hughes Landing or one storefront in a strip center on FM 1960 will catch neighbors and passersby too. And because the ads run later in apps and on websites, the person sees your ad at home that evening, not standing in the parking lot.</p>
-<p>None of that makes it useless. It means a geo-fence is an audience-building tool, not a tap on the shoulder. Treat it like {L('/blog/retargeting-explained/', 'retargeting')} with a location filter, because that’s close to what it is.</p>"""),
+<p>None of that makes it useless. It means a geo-fence builds an audience you reach later. Nobody gets a tap on the shoulder. Treat it like {L('/blog/retargeting-explained/', 'retargeting')} with a location filter, because that’s close to what it is.</p>"""),
 
             ("Google and Meta radius targeting vs. true geo-fencing", f"""<p>Here’s how the options compare for a local business.</p>
 <div class="bp-tbl"><table>
@@ -600,7 +600,7 @@ POSTS = [
                 "highlight": ["The Woodlands", "Houston", "Kingwood", "Conroe", "Magnolia", "Katy", "Sugar Land", "Spring"],
                 "note": "Illustrative example",
                 "alt": "Map of Houston and The Woodlands areas where geo-fencing ads can work, including Kingwood, Conroe, Katy and Sugar Land",
-                "caption": "Pick fences by what draws a relevant crowd, not by how many dots fit on the map.",
+                "caption": "Pick a fence for the crowd it holds and the week it holds them.",
             },
             "fences": {
                 "type": "compare",
