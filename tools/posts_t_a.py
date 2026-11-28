@@ -297,6 +297,16 @@ POSTS = [
 <!--fig:effective-->
 <p>That first column is the one to think hard about. If you have $2,000 a month for media and someone wants $1,500 to manage it, you’re paying 75 cents of management for every dollar of clicks. Sometimes that still works, especially when the account needs heavy setup. More often, a small budget is better served by a lighter plan, a tighter campaign, or putting the money into your {L('/blog/google-business-profile-number-one-asset/', 'Google Business Profile')} and reviews first.</p>"""),
 
+            ("What pushes a Houston Google Ads management quote up or down?", f"""<p>Two businesses spending the same $5,000 a month can get quotes $1,500 apart, and both can be fair. The difference is scope.</p>
+<ul>
+<li><b>Number of locations.</b> Three clinics in Sugar Land, Cypress and The Woodlands usually means three sets of location targeting, call tracking numbers and reports, even inside one account.</li>
+<li><b>Campaign types.</b> A tight Search account is the least work. Adding Performance Max, Shopping, YouTube or Local Services Ads management adds hours. Our post on {L('/blog/performance-max-vs-search-campaigns-local/', 'Performance Max vs. Search')} covers when the extra campaign type earns its keep.</li>
+<li><b>Spanish-language campaigns.</b> In a metro as bilingual as Houston, separate Spanish ad groups and landing pages often pay off, and they need their own copy and keyword work. See {L('/blog/hispanic-marketing-houston-spanish-ads-seo/', 'Hispanic marketing in Houston')}.</li>
+<li><b>Seasonal swings.</b> Roofers, HVAC and restoration companies can need budget changes daily during a heat wave or after a storm. Someone has to be watching.</li>
+<li><b>What’s bundled.</b> Landing pages, call tracking and CRM integration are sometimes in the fee and sometimes billed separately.</li>
+</ul>
+<p>When two quotes differ a lot, ask each agency to list the campaigns, locations and monthly tasks they priced. The cheaper one has often left something out that you’ll pay for later.</p>"""),
+
             ("The real monthly cost: media, management and the extras", f"""<p>Quotes often show the management fee alone. Your actual monthly cost has four parts.</p>
 <!--fig:total-->
 <ul>
@@ -354,7 +364,7 @@ POSTS = [
         ],
         "faq": [
             ("Is 15% of ad spend a fair Google Ads management fee?",
-             "Fifteen percent sits in the middle of the common 10% to 20% range, so it’s a market rate. Whether it’s fair depends on your spend. On $3,000 a month, 15% is $450, which may be too little for real work, so expect a minimum. On $30,000 a month it’s $4,500, and a flat fee is often cheaper. Compare it against a flat quote for the same scope."),
+             "Fifteen percent sits in the middle of the common 10% to 20% range, so it’s a market rate. Is it fair? That depends on your spend. On $3,000 a month, 15% is $450, which may be too little for real work, so expect a minimum. On $30,000 a month it’s $4,500, and a flat fee is often cheaper. Compare it against a flat quote for the same scope."),
             ("How much is a Google Ads setup fee in Houston?",
              "Setup fees usually run about $500 to $2,500, and some agencies charge nothing and recover the work in the first months’ fees. A fair setup fee should buy conversion tracking for calls and forms, call tracking numbers, a rebuilt campaign structure, negative keyword lists, location settings and at least one landing page review. Ask for the setup deliverables in writing before you pay."),
             ("What is the minimum ad budget an agency in The Woodlands will manage?",
@@ -454,6 +464,12 @@ POSTS = [
 <p><b>Spend</b> should include everything that went into that channel for the period: media, plus any fees or tools that exist only for it. If you pay an agency $1,000 a month to run Google Ads, your true Google CPL includes that $1,000. Leaving it out makes paid channels look cheaper than they are.</p>
 <p><b>Leads</b> should be counted once, by person, and only when they’re real. That’s the harder half, so it gets its own section.</p>"""),
 
+            ("Where to find cost per lead in Google Ads, Meta and your CRM", f"""<p>Every platform will show you a CPL. None of them will show you the same one.</p>
+<p><b>Google Ads.</b> In the Campaigns view, the Cost / conv. column is your cost per conversion. It only means cost per lead if your primary conversion actions are lead actions. Open Goals, then Conversions, then Summary, and check what’s marked primary. Page views, “contact page visits” and button clicks set as primary goals make CPL look wonderful and mean nothing. Calls of 60 seconds or more, form submissions and bookings belong there; most other actions should be secondary.</p>
+<p><b>Meta Ads Manager.</b> For lead campaigns, “Cost per result” is your CPL when the result is Leads. If you run traffic or engagement campaigns and judge them by leads, customize the columns to show leads and cost per lead, or the default result will be something else.</p>
+<p><b>Your CRM or spreadsheet.</b> This is the only place that knows which leads were real, which were duplicates and which became customers. It’s also the only place you can combine Google, Meta, LSA, Yelp and referral leads in one view. Platform CPLs are claims. CRM CPLs are evidence.</p>
+<p>Expect the numbers to disagree. Platforms count a person who saw an ad and later called; your CRM might credit the call to “Google search.” Pick one source of truth for budget decisions (we use the CRM) and treat platform numbers as directional.</p>"""),
+
             ("What should count as a lead?", f"""<p>Ad platforms count conversions. You need to count people who might buy. Those aren’t the same thing, and the gap is where most bad CPL numbers come from.</p>
 <div class="bp-tbl"><table>
 <thead><tr><th>Contact</th><th>Count it as a lead?</th><th>Why</th></tr></thead>
@@ -524,8 +540,8 @@ POSTS = [
 <thead><tr><th>Symptom</th><th>Likely cause</th><th>What to check</th></tr></thead>
 <tbody>
 <tr><td>CPL doubled overnight</td><td>Tracking broke</td><td>Did a site update remove the tag or the call tracking script?</td></tr>
-<tr><td>Same leads, more spend</td><td>Matching got broader</td><td>Search terms report; AI Max and broad match settings changed after Google’s September 2026 upgrade</td></tr>
-<tr><td>Lots of out-of-area calls</td><td>Location setting</td><td>Presence vs. the default “Presence or interest”</td></tr>
+<tr><td>Same leads, more spend</td><td>Matching got broader</td><td>Search terms report; AI Max and broad match settings changed after Google’s September 2026 upgrade (per {SRC['aimax']})</td></tr>
+<tr><td>Lots of out-of-area calls</td><td>Location setting</td><td>Presence vs. the default “Presence or interest,” per {SRC['gloc']}</td></tr>
 <tr><td>Clicks steady, fewer leads</td><td>Landing page or offer</td><td>Page speed on mobile, form length, a price or promise that changed</td></tr>
 <tr><td>Fewer answered calls</td><td>Office capacity</td><td>Missed calls during busy hours; after-hours handling</td></tr>
 <tr><td>Costs rise every summer or storm</td><td>Houston seasonality</td><td>AC, roofing and water damage competition spikes in heat waves and after storms</td></tr>

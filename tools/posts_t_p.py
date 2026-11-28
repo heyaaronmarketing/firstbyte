@@ -282,7 +282,7 @@ POSTS = [
         "hero_alt": "Illustration of a shopping cart for a holiday marketing checklist for businesses in Houston and The Woodlands",
         "related": ["boutique-retail-store-marketing-the-woodlands", "email-marketing-basics", "seasonal-marketing-greater-houston"],
         "sections": [
-            (None, f"""<p>If you’re reading this on Small Business Saturday 2026 (that’s today, November 28), skip down to the December section and do those items this week. Everything above it is for next year.</p>
+            (None, f"""<p>If it’s already Thanksgiving weekend when you find this, skip down to the December section and do those items this week. Everything above it is for next year.</p>
 <p>Everyone else, start in September. The holiday season is short, crowded and expensive to advertise in, and almost every holiday problem we get called about started as prep that was left too late: wrong hours on Google, a promo email that went to spam, ads launched the week every national retailer bid up the auction.</p>
 <p><b>Short answer:</b> a holiday marketing checklist for a Houston business runs in five windows. September is offers, budget and creative. October is your website, Google Business Profile hours and email list. November is launch, around Black Friday and Small Business Saturday. December is shipping cutoffs and last-minute pushes. January is follow-up, reviews and repeat customers.</p>
 <p>This is the holiday stretch only. For the rest of the year, see our {L(SEASONAL, 'guide to seasonal demand by industry in Greater Houston')}, and for every 2027 date in one place, the {L(CAL, '2027 Houston marketing calendar')}.</p>"""),
@@ -517,6 +517,25 @@ POSTS = [
 <!--fig:waves-->
 <p>Once families have their schedules, they figure out what isn’t working. A struggling student needs a tutor by late September. A kid who didn’t make the team wants dance or karate instead. Parents juggling carpool want a closer after-school program. Busy families eat out more on weeknights. This wave is quieter but often converts better, because the need is specific.</p>
 <p>Run a separate September campaign with routine-based messaging: “Weeknight classes that fit around homework,” “Pickup from Conroe ISD campuses,” “Tutoring sessions after 4 p.m.” Our {L('/blog/music-lessons-school-marketing-the-woodlands-houston/', 'music school marketing guide')} has examples built around the fall session.</p>"""),
+
+            ("Retailers and restaurants: making the tax-free weekend work", f"""<p>For shops, the sales tax holiday is the one weekend of the summer when parents are actively looking for a reason to buy. The state is already advertising it for you. Your job is to make sure families know you’re part of it and why they should come to you instead of a big-box store on I-45.</p>
+<p>Things that work for local retailers in The Woodlands and Spring:</p>
+<ul>
+<li>Say it plainly: “Tax-free weekend starts Friday. Uniforms, shoes and backpacks under $100.” Parents search “tax free weekend the woodlands” and want to know who’s in.</li>
+<li>Extend hours Friday night and Sunday afternoon, and update Google special hours to match.</li>
+<li>Bundle by grade (“kindergarten starter kit,” “middle school uniform pack”) so the under-$100 limit is easy to hit per item.</li>
+<li>Email your list the Monday before, and again Friday morning.</li>
+<li>Offer something a big store can’t: fitting help, school-specific uniform knowledge, a free name label.</li>
+</ul>
+<p>Restaurants play a different game. The first two weeks of school change family schedules across north Houston. Lunch traffic near campuses shifts, weeknight dinners get rushed, and “kids eat free” searches climb. A weeknight family bundle, online ordering for pickup at 5:30, and a spirit night partnership with a nearby elementary school all fit the moment. Spirit nights in particular bring in families who live within a mile, which is exactly the customer a neighborhood restaurant wants to keep.</p>"""),
+
+            ("A six-week back-to-school plan", f"""<p>Here’s how we’d lay it out for a service business in The Woodlands, counting back from a mid-August first day of school.</p>
+<p><b>Week 1 (late June).</b> Pick one offer and one landing page per service. Update Google Business Profile hours and photos. Check that online booking works on a phone.</p>
+<p><b>Week 2 (early July).</b> Launch search campaigns at a modest budget. Start Meta ads with real photos or short video of your space. Email past customers with the offer and a booking link.</p>
+<p><b>Weeks 3 and 4 (mid to late July).</b> Increase search budgets as bookings pick up. Post twice a week on social. Send a reminder email to anyone who opened the first one but didn’t book.</p>
+<p><b>Week 5 (tax-free weekend).</b> Retailers peak. Service businesses push last appointment slots before school starts.</p>
+<p><b>Week 6 (first week of school).</b> Pause the “get ready” messaging and switch to routine-based ads for the September wave.</p>
+<p>The plan isn’t complicated. What usually breaks it is starting in week 5.</p>"""),
 
             ("Measure it so next year is easier", f"""<p>Back-to-school is short, so you won’t get much data in one season. Track it carefully and you’ll know exactly what to repeat next July.</p>
 <!--fig:funnel-->
