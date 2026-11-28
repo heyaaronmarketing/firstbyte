@@ -243,7 +243,7 @@ POSTS = [
             "trust": {
                 "type": "stats",
                 "title": "What the 2025 brand trust research found",
-                "stats": [["15,000", "people surveyed in 15 countries"], ["80%", "trust the brands they use"], ["Top 3", "trust now ranks with quality and price"]],
+                "stats": [["15,000", "people surveyed"], ["15", "countries in the survey"], ["80%", "trust the brands they use"]],
                 "note": "Source: Edelman Trust Barometer 2025 Special Report: Brand Trust. Global data, not Houston-specific.",
                 "alt": "Stats from the 2025 Edelman brand trust report relevant to small businesses in Houston and The Woodlands",
                 "caption": f"Figures from {SRC['edelman']}.",
@@ -444,7 +444,7 @@ POSTS = [
 <thead><tr><th>Color</th><th>Common association</th><th>Who uses it heavily around Houston</th><th>The risk</th></tr></thead>
 <tbody>
 <tr><td>Blue</td><td>Calm, competent, dependable</td><td>Plumbers, HVAC, banks, clinics, insurance, IT</td><td>The default. Hard to stand out in a Map Pack full of blue.</td></tr>
-<tr><td>Red</td><td>Urgency, energy, appetite</td><td>Restaurants, roofers, emergency services, auto</td><td>Can feel aggressive or cheap if overused; fades fastest in our experience with sun-exposed vinyl</td></tr>
+<tr><td>Red</td><td>Urgency, energy, appetite</td><td>Restaurants, roofers, emergency services, auto</td><td>Can feel aggressive or cheap if overused</td></tr>
 <tr><td>Orange</td><td>Friendly, affordable, active</td><td>Home services, fitness, value retail</td><td>White text on bright orange usually fails contrast</td></tr>
 <tr><td>Green</td><td>Natural, healthy, growth, money</td><td>Lawn care, pest control, financial advisors, wellness</td><td>Very common in lawn and pest; red-green color blindness affects how it reads</td></tr>
 <tr><td>Black, charcoal, deep neutrals</td><td>Premium, serious, modern</td><td>Custom builders, med spas, law firms, restaurants with a higher check</td><td>Can feel cold or heavy on a sunny storefront</td></tr>

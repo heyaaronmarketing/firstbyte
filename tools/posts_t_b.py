@@ -306,6 +306,7 @@ POSTS = [
 
             ("Every quarter: the deeper checks", f"""<p>Four times a year, block two hours for the list below. It catches the slow problems the weekly routine misses.</p>
 <!--fig:quarterly-->
+<p>Duplicate profiles deserve a careful look. A business that moved from Panther Creek to Hughes Landing, changed its name after a partner left, or had a previous marketing company create a “new” listing often has two or three profiles splitting its reviews and confusing Google. Search your phone number and your old names on Google Maps. If you find a duplicate you can access, ask Google to merge or remove it through the profile support options rather than deleting it yourself, since a deleted profile takes its reviews with it.</p>
 <p>The competitor check is the one people skip. Search your main service from three spots around The Woodlands and note who’s in the map, their primary category, review count and newest review date. If a competitor with half your reviews keeps outranking you, the difference is usually the category, the distance or the website page behind their listing.</p>"""),
 
             ("How long does the checklist take to show results in The Woodlands?", f"""<p>Category and hours fixes can change your map visibility within a few weeks. New service pages usually take two to four months to rank. Reviews take a quarter to add up. Our {L('/blog/how-long-does-seo-take-houston-the-woodlands/', 'SEO timeline post')} explains why, and {L('/blog/seo-cost-houston-the-woodlands/', 'what SEO costs in Houston and The Woodlands')} covers what to budget if you hand the work off.</p>
@@ -416,7 +417,16 @@ POSTS = [
 <p>Picture a pediatric dentist near Hughes Landing. Searched from the office, it’s first. From Panther Creek, maybe second. From Spring near the Grand Parkway, there are four other pediatric dentists closer, so it drops to sixth. From Conroe, it’s gone. Nothing about the practice changed. Only the phone moved.</p>
 <!--fig:grid-->
 <p>How fast you fade depends on the category. In a crowded one (dentists, nail salons, coffee) the radius shrinks to a mile or two in dense parts of Houston. In a thin category, say a piano tuner, a business can show “near me” 15 miles out because there’s nobody closer. The I-45 corridor is a good example of both: dense around The Woodlands Mall and Shenandoah, sparse once you head north of Conroe.</p>
-<p>That’s also why checking your ranking from your own desk lies to you. Google knows where you are and often what you’ve searched before. A geo-grid rank tracker, which checks a grid of points around your location, gives the honest picture.</p>"""),
+<p>That’s also why checking your ranking from your own desk lies to you, which gets its own section below.</p>"""),
+
+            ("How do I check where I show up in near me searches?", f"""<p>Not by searching from your phone at work. Google knows where you are and often what you’ve searched before, and it knows you’ve visited your own website two hundred times. You’ll look great. Your customers in Sterling Ridge may see something else entirely.</p>
+<p>Three checks that don’t fool you:</p>
+<ol>
+<li><b>A geo-grid rank tracker.</b> These tools run the same search from a grid of points around your location and color each point by where you rank. For a storefront in a dense part of Houston, a 7 by 7 grid with half-mile spacing shows the real radius. For a service-area business, widen the spacing to one or two miles. Run it for your two or three most valuable searches, not twenty.</li>
+<li><b>Your profile’s Performance view.</b> It lists the search terms people used to find your profile each month. You’ll rarely see “near me” there in volume, which is the point: most of those searches are logged as the category words (“dentist,” “urgent care”).</li>
+<li><b>Ask a customer.</b> Literally. Have a regular in Spring or Kingwood search your category on their phone and send you a screenshot. It’s unscientific and it’s often the most convincing data an owner sees.</li>
+</ol>
+<p>Run the grid every quarter and save the images. The shape of the colored area tells you more than any single ranking number. A circle that’s growing means the reviews and pages are working. A circle that stays tight while a competitor a mile away covers the whole map usually points to a category or review gap you can close.</p>"""),
 
             ("“Near me,” “open now,” “best”: how the words change the results", f"""<p>People rarely type just “near me.” The extra words shift what Google weighs. This is how it plays out in the accounts we watch, along with the part you control.</p>
 <div class="bp-tbl"><table>
