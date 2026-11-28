@@ -622,7 +622,7 @@ def main():
             continue
         t = og_title(s)
         d = re.search(r'<meta name="description" content="([^"]*)"', s)
-        dt = re.search(r'"datePublished": "([0-9-]+)"', s)
+        dt = re.search(r'"datePublished": "(\d{4}-\d{2}-\d{2})', s)  # dates carry a time + offset since Oct 2026
         cat = re.search(r'"articleSection": "([^"]+)"', s)
         posts.append((dt.group(1) if dt else "2026-01-01", u, t, html.unescape(d.group(1)) if d else "", cat.group(1) if cat else ""))
     posts.sort(reverse=True)
