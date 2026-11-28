@@ -166,9 +166,12 @@ POSTS = [
 </ul>
 <!--fig:map-->
 <p>That last point matches {SRC['lf']} from 2025, which found nearby businesses were included more often (72.0% versus 68.5% for ones a bit farther away) and that adding a place name to the search often made an AI Overview less likely to appear at all. “Dentist Sugar Land” behaves more like the old search than “best dentist for kids near me.”</p>
-<p>Putting it together, here’s our rough read on exposure for Houston-area businesses:</p>
-<!--fig:exposure-->
-<p>Notice that the businesses with the most exposure are the ones whose customers research before they buy. Remodelers, med spas, lawyers, real estate agents, senior living. Emergency trades lose fewer calls, at least until AI local packs spread further.</p>"""),
+<p>Putting the studies together with what we see in Houston-area accounts, here’s our rough read on exposure. It’s judgment, not a measured benchmark.</p>
+<ul>
+<li><b>Most exposed:</b> real estate agents, remodelers, pool and outdoor living builders, med spas, cosmetic dentists and law firms. Their customers research for weeks before they call, and that research is exactly the kind of search AI answers well.</li>
+<li><b>Middle:</b> general dentists, clinics, physical therapy, restaurants and retail. Plenty of “near me” traffic, but also a lot of “best” and “which is better” searches.</li>
+<li><b>Least exposed, for now:</b> emergency plumbing, HVAC repair, locksmiths and towing. The person with water on the kitchen floor in Pearland isn’t reading a summary. The AI local pack is the risk to watch here, not AI Overviews.</li>
+</ul>"""),
 
             ("How do you tell if AI Overviews are hurting your business?", f"""<p>Not from a rank tracker. You’ll need four reports side by side.</p>
 <!--fig:track-->
@@ -235,16 +238,6 @@ POSTS = [
                 "note": "10 km is roughly six miles, inside the first ring. Distances are approximate.",
                 "alt": "Map of The Woodlands and north Houston showing the roughly six-mile radius where most AI search recommendations come from",
                 "caption": f"Source: {SRC['bl']} (September 2026). A Conroe or Tomball business rarely gets named for a search made in Shenandoah.",
-            },
-            "exposure": {
-                "type": "bars",
-                "title": "Our read on AI search exposure by business type",
-                "sub": "How much of a business’s demand starts with research-style searches AI answers well",
-                "items": [["Real estate agents", 90, "High"], ["Remodelers, pool and outdoor builders", 80, "High"], ["Med spas, cosmetic and dental specialists", 75, "High"], ["Law firms", 70, "High"], ["Dentists, clinics, physical therapy", 50, "Medium"], ["Restaurants and retail", 40, "Medium"], ["Emergency plumbing, HVAC, locksmiths", 25, "Lower"]],
-                "highlight": [0, 1, 2],
-                "note": "Illustrative example based on the intent data above and our experience, not a measured benchmark",
-                "alt": "Bar chart estimating how exposed different Houston and The Woodlands business types are to AI Overviews",
-                "caption": "Businesses whose customers research before they call feel AI Overviews first.",
             },
             "track": {
                 "type": "checklist",
@@ -369,6 +362,11 @@ POSTS = [
 <p>That ramp keeps PMax inside the 10% to 25% range that looked strongest in {SRC['opt2']}’s data while it learns, and gives you a few months of side-by-side cost per qualified lead. If PMax can’t beat or match Search on that number after a fair test, it goes back to zero. No hard feelings.</p>
 <p>One more thing to know about budget: your PMax and Search ads can both appear in AI Overviews now, and {SRC['adsaio']} says there’s no separate reporting for that placement. Our {L(AIO, 'post on AI Overviews and local search')} covers what that’s doing to click-through rates.</p>"""),
 
+            ("Should you use AI Max instead of Performance Max?", f"""<p>For a lot of local businesses, AI Max is the more interesting option, because it adds some of PMax’s automation without giving up the Search campaign you already understand.</p>
+<p>Per {SRC['aimax']}, AI Max isn’t a separate campaign type. It’s a set of features you switch on inside an existing Search campaign: search term matching (broad match plus matching based on your assets and landing pages), text customization (Google writes ad variations from your site and existing ads), and final URL expansion (Google picks the landing page). You keep keywords, ad groups and the search terms report.</p>
+<p>The controls are the part we like. You can set brand inclusions and exclusions, use locations of interest at the ad group level, and include or exclude specific URLs as landing pages. Google also notes AI Max won’t be effective if the campaign is limited by budget, which is the same lesson as PMax: automation needs room to test.</p>
+<p>Our usual order for a Houston service business is plain Search first, then AI Max on the campaign with the most conversion data, then PMax if there’s still budget and demand left. AI Max keeps the experiment inside a structure where you can see what it’s doing, and if text customization starts writing claims you can’t back up (“same-day service in Katy” when you can’t promise it), you can add text guidelines or switch it off.</p>"""),
+
             ("A 90-day plan for Search and Performance Max", f"""<p>If you’re starting from scratch, or restarting an account that’s been running PMax alone, this is the order we’d go in.</p>
 <!--fig:plan-->
 <p>Most of the money in local Google Ads is still made or lost in tracking and search terms, whichever campaign type you pick. If your current account has clicks but no calls, start with our {L('/blog/google-ads-not-converting-clicks-no-calls/', '12-point Google Ads audit')}. Our {L('/services/search-marketing/', 'search marketing team')} runs both campaign types for Houston businesses, and if you’d like a senior strategist to look at your account and goals and build a plan around them, <a href="/contact/">get in touch</a>.</p>"""),
@@ -485,7 +483,7 @@ POSTS = [
 <tr><td>Minimum spend</td><td>None</td><td>None</td><td>Vendor minimums are common</td></tr>
 <tr><td>Measurement</td><td>Calls, forms, store visits if eligible</td><td>Leads, messages, offline conversions</td><td>Vendor-reported visits; verify with a holdout</td></tr>
 </tbody></table></div>
-<p>The limits come from {SRC['gloc']}, which requires a radius of at least 1 km and warns small radiuses may show ads only intermittently, and {SRC['metab']}, which allows a custom location radius from 0.63 to 50 miles. If you’re in real estate, mortgage, lending, insurance-adjacent finance or recruiting, {SRC['metasac']} set a 15-mile minimum around any address or pin in the U.S., and ZIP code targeting isn’t allowed. A Montgomery County home builder can’t fence one subdivision on Meta. It can target a 15-mile radius around The Woodlands.</p>
+<p>The limits come from {SRC['gloc']}, which requires a radius of at least 1 km and warns small radiuses may show ads only intermittently, and {SRC['metab']}, which allows a custom location radius from 0.63 to 50 miles. If your ads are for housing, employment or financial products and services (loans, credit and the like), {SRC['metasac']} set a 15-mile minimum around any address or pin in the U.S., and ZIP code targeting isn’t allowed. A Montgomery County home builder can’t fence one subdivision on Meta. It can target a 15-mile radius around The Woodlands.</p>
 <p>One Google setting causes more wasted local spend than any geo-fence: location options. The default reaches people who’ve shown interest in your area. Switch to presence only if you want people physically there. We cover that in more detail in our {L(PMAX, 'Performance Max vs. Search comparison')}, since it applies to both campaign types.</p>"""),
 
             ("How much do geo-fencing ads cost in Houston?", f"""<p>Programmatic geo-fencing is usually sold by the thousand impressions (CPM). {SRC['gt']} puts industry pricing for mobile and desktop at $3.50 to $15 CPM and connected TV at $20 to $50, and recommends $10 to $15 for event and short-flight campaigns. Some vendors also sell on cost per visit.</p>
@@ -518,7 +516,7 @@ POSTS = [
             ("What should a geo-fenced ad say?", f"""<p>The fence is the targeting. The ad still has to give a nearby person a reason to come in, ideally one they can act on this week.</p>
 <ul>
 <li><b>Restaurant near an event:</b> “Rodeo night? Skip the line. Order ahead for pickup on Kirby, ready in 15 minutes.”</li>
-<li><b>Med spa conquesting:</b> “New to SkinLab? Your first facial is [your price]. Booking online in The Woodlands this week.” (Check Texas medical advertising rules first; our {L('/blog/med-spa-marketing-the-woodlands-houston/', 'med spa marketing guide')} covers them.)</li>
+<li><b>Med spa conquesting:</b> “New to us? Your first facial is [your price]. Book online for this week, two minutes off Market Street.” (Check Texas medical advertising rules first; our {L('/blog/med-spa-marketing-the-woodlands-houston/', 'med spa marketing guide')} covers them.)</li>
 <li><b>Home services near model homes:</b> “Just bought in Woodforest? Get your gutters and irrigation set up before the first storm.”</li>
 <li><b>Retail around an office park:</b> “Lunch break on Research Forest? Grab coffee two minutes away. Show this ad for a free size upgrade.”</li>
 </ul>
@@ -535,6 +533,15 @@ POSTS = [
 <li>Point-of-sale or booking data compared against the same weeks last year, adjusted for weather. A Houston summer heat wave or a tropical storm week will swamp any ad effect.</li>
 <li>For events, compare sales on event days you fenced against similar days you didn’t.</li>
 </ul>"""),
+
+            ("A first-month geo-fencing test for a local business", f"""<p>If you’ve never run location-based ads, don’t start with a vendor contract. Start with a test you can read.</p>
+<ol>
+<li><b>Week 1:</b> pick one goal (event sales, walk-ins at a new location, or conquesting) and one offer that only appears in these ads. Set up a promo code and a tracking number.</li>
+<li><b>Week 2:</b> launch a Meta radius campaign of one to three miles around the place that matters, with creative that names the area. On Google, check that location options are set to presence.</li>
+<li><b>Weeks 2-4:</b> if the goal is an event or a competitor, get quotes from two programmatic vendors, with the answers to the checklist above, and run a short flight with a holdout.</li>
+<li><b>End of month:</b> count redemptions and tracked calls, compare against the same weeks last year, and decide whether the fence earned a second month.</li>
+</ol>
+<p>A test like this costs a few hundred dollars on Meta and tells you more than a 40-page vendor deck.</p>"""),
 
             ("Mistakes we see with geo-fencing in Houston", f"""<p>Most of these come from buying the product before deciding what it’s for.</p>
 <ul>
