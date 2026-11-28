@@ -97,7 +97,7 @@ POSTS = [
 <p>This guide is the practical version: a one-page voice guide you can build in an afternoon, then the channel-by-channel rules for keeping it. It’s for owners and small teams in The Woodlands, Spring, Conroe, Katy and the rest of Greater Houston who write their own stuff or hand it to someone who does.</p>"""),
 
             ("What is brand voice, and how do you define yours?", f"""<p><b>The short answer:</b> brand voice is the consistent personality in everything your business writes and says. You define it by collecting how you already talk to good customers, picking three traits, writing each as “this, not that,” and listing words you use and avoid. Fit it on one page so anyone writing for you can follow it.</p>
-<p>Voice stays the same. Tone changes with the moment. Your voice might be plain-spoken and a little dry, and that holds whether you’re announcing a new location or apologizing for a missed appointment. The tone shifts: lighter in the announcement, more serious in the apology. Same person, different day.</p>
+<p>Voice stays the same. Tone changes with the moment. Your voice might be plain-spoken and a little dry, and that holds when you’re announcing a new location and when you’re apologizing for a missed appointment. The tone shifts: lighter in the announcement, more serious in the apology. Same person, different day.</p>
 <p>{SRC['nn_dims']} is the most useful way we know to make that concrete. Kate Moran’s team started from 37 tone words used on websites and boiled them down to four dials: formal vs. casual, serious vs. funny, respectful vs. irreverent, and matter-of-fact vs. enthusiastic. Every brand sits somewhere on each one.</p>
 <!--fig:dials-->
 <p>Set the dials before you pick adjectives. “Friendly” means something different to a pediatric dentist in Sugar Land than it does to a bar on Market Street, and the dials force you to say how friendly.</p>"""),
@@ -323,6 +323,15 @@ POSTS = [
             ("About, contact and thank-you pages", f"""<p><b>About page.</b> People read it to answer one question: are these real, decent people I can trust in my house (or with my money, or my kids)? Lead with names and faces, how long you’ve been here, licenses and what you’re like to work with. Your founding story is fine in two short paragraphs. The mission statement can go.</p>
 <p><b>Contact page.</b> Most contact pages are a form and the word “Contact.” Add what happens next: “We answer calls 7 a.m. to 7 p.m. Forms get a call back within an hour during business hours.” Add hours, service area and the phone number as a tap-to-call link. Fewer fields means more forms; name, phone and “what do you need?” covers most service jobs.</p>
 <p><b>Thank-you page.</b> The page after the form is copy too. Confirm the timeline, show the phone number for urgent issues, and set expectations. It’s also where conversion tracking fires, so don’t skip it. Our guide to {L('/blog/track-form-submissions-phone-calls-ga4-google-ads/', 'tracking form submissions and calls')} covers that.</p>"""),
+
+            ("Buttons, forms and the small words", f"""<p>The smallest copy on the page gets read the most. Button labels, form labels and the line under the phone number are read by nearly everyone who gets close to contacting you.</p>
+<ul>
+<li><b>Buttons say what happens.</b> “Get my estimate,” “Book a cleaning,” “Check Thursday availability.” A button that says “Submit” makes the visitor do the translating.</li>
+<li><b>Say what the form costs them.</b> “Takes 30 seconds. We call back within an hour, 7 a.m. to 7 p.m.” Uncertainty about what happens after the click stops more forms than the number of fields does.</li>
+<li><b>Write the phone line like a person.</b> “Call or text (xxx) xxx-xxxx. A real person in Spring answers.” If that’s true, it’s one of the most persuasive lines you can write.</li>
+<li><b>Handle the after-hours case.</b> Houston customers with a dead AC at 10 p.m. in July want to know if you answer. Say yes, say no, or say “Leave a message and we’ll call by 8 a.m.” Silence reads as no.</li>
+</ul>
+<p>Language matters here too. Per {SRC['census']}, 45.0% of Harris County residents age 5 and up speak a language other than English at home. If you serve Spanish-speaking customers and can answer the phone in Spanish, say so near the number, and give your Spanish pages their own copy written by a fluent writer, not a translated copy of the English. Our post on {L('/blog/hispanic-marketing-houston-spanish-ads-seo/', 'Spanish-language marketing in Houston')} covers how to set that up.</p>"""),
 
             ("How long should website copy be?", f"""<p>Long enough to answer the questions, short enough that every paragraph earns its spot. That’s not a dodge; it changes by page.</p>
 <!--fig:length-->

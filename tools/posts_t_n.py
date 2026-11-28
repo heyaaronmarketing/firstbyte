@@ -265,7 +265,7 @@ POSTS = [
         "hero_alt": "Illustration of a conversation for questions to ask before hiring a marketing agency in Houston and The Woodlands",
         "related": ["choose-digital-marketing-agency-the-woodlands-houston", "marketing-agency-contract-red-flags", "marketing-agency-pricing-models-retainer-vs-percentage"],
         "sections": [
-            (None, f"""<p>The sales call is the one moment in an agency relationship where you have all the leverage. They want the account. You haven’t signed anything. Every question you ask is free.</p>
+            (None, f"""<p>The sales call is the one moment in an agency relationship where you hold all the cards. They want the account. You haven’t signed anything. Every question you ask is free.</p>
 <p>Most owners in Houston and The Woodlands waste it. They hear the pitch, look at a slick case study, ask about price, and hang up knowing almost nothing about what the next twelve months will feel like. This page is the script we’d use if we were on your side of the table, with what good answers and worrying answers sound like.</p>"""),
 
             ("What questions should I ask a marketing agency before hiring?", f"""<p><b>Short answer:</b> ask who will do the work day to day, who owns the ad accounts and data, how they measure success in leads and revenue, what happens in the first 90 days, how ad spend and fees are billed, and whether you can call two current clients. Vague answers to any of those are your signal to keep looking.</p>
@@ -481,7 +481,8 @@ POSTS = [
 <p>Make reviews do positioning work. If your sentence is about speed, reply to reviews by thanking people for mentioning the response time. If it’s about one neighborhood, the reviews from that neighborhood are worth gold. Never write or buy them, though. Fake reviews carry federal penalties now (our {L('/blog/fake-reviews-rule-local-businesses/', 'fake reviews rule post')} explains), and the {L('/blog/complete-guide-google-reviews/', 'Google reviews guide')} shows how to ask the right way.</p>"""),
 
             ("Own your corner of Google Maps", f"""<p>There’s no way to pay for a better local ranking on Google, per {SRC['rank']}. For a small business, that’s good news. The map pack is one of the few places where a well-run local shop can sit above a national brand.</p>
-<p>The work is plain and steady: the right primary category, services listed in the words customers use, X
+<p>The work is plain and steady: the right primary category, services listed in the words customers use, real photos from real jobs, hours that are right, fresh reviews, and a website with a page for each service and the areas you serve.</p>
+<!--fig:audit-->
 <p>Prominence includes links to your business from other sites and the number and rating of your reviews, per the same Google page, so local press and sponsorships help too.</p>
 <p>Two Houston traps. Service-area businesses sometimes list a virtual office in the Galleria to look central. Google’s guidelines don’t allow unstaffed virtual offices and profiles get suspended for it, and the address doesn’t help customers in Conroe anyway. And multi-location businesses often point every profile at the homepage. Each location should link to its own page.</p>
 <p>The full playbook lives in our guides to {L('/blog/rank-in-google-map-pack-houston/', 'ranking in the Houston map pack')} and {L('/blog/power-of-local-landing-pages/', 'local landing pages')}.</p>"""),
