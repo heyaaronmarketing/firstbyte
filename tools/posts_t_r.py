@@ -408,7 +408,7 @@ POSTS = [
                 "type": "bars",
                 "title": "Typical monthly content spend by approach",
                 "sub": "Rough Houston ranges from what we see; scope varies a lot",
-                "items": [["Do it yourself (time plus tools)", 10, "Under $100"], ["Freelance writer, 2 articles", 35, "$400-$1,200"], ["Freelance video editor", 40, "$500-$1,500"], ["Agency content plus SEO", 100, "$1,500-$5,000+"]],
+                "items": [["Do it yourself (time plus tools)", 10, "Under $100"], ["Freelance writer, 2 articles", 35, "$400-$1,200"], ["Freelance video editor", 40, "$500-$1,500"], ["Agency content plus SEO", 100, "$1.5K-$5K+"]],
                 "highlight": [0],
                 "note": "Illustrative example. Not quotes; get proposals with a defined scope.",
                 "alt": "Bar chart of typical monthly content marketing costs for small service businesses in Houston and The Woodlands",

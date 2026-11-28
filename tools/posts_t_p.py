@@ -577,7 +577,7 @@ POSTS = [
                 "type": "bars",
                 "title": "Texas Education Freedom Account awards, 2026-27",
                 "sub": "Maximum annual amounts by student type",
-                "items": [["Homeschool students", 2000, "$2,000"], ["Private school students", 10474, "$10,474"], ["Students with disabilities", 30000, "up to $30,000"]],
+                "items": [["Homeschool students", 2000, "$2,000"], ["Private school students", 10474, "$10,474"], ["Students with disabilities", 30000, "$30K max"]],
                 "highlight": [1],
                 "note": "Source: Community Impact (June 11, 2026). Funds are spent through an approved state marketplace.",
                 "alt": "Bar chart of Texas Education Freedom Account amounts for 2026-27 relevant to private schools and tutors in The Woodlands and Houston",

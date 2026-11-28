@@ -383,7 +383,7 @@ POSTS = [
             "call": {
                 "type": "steps",
                 "title": "How to run a 45-minute agency sales call",
-                "steps": [["Let them pitch for 10 minutes", "Then take over. You learn more from answers than from slides."], ["Ask about people and ownership first", "Who does the work, and whose name is on the accounts."], ["Ask about measurement and the first 90 days", "Listen for numbers and an order of operations."], ["Ask about money last", "Fees, setup, minimum term, what costs extra."], ["Ask for two references before you hang up", "A good agency sends them within a day."]],
+                "steps": [["Let them pitch for 10 minutes", "Then take over. You learn more from answers than from slides."], ["Ask about people and ownership first", "Who does the work, and whose name is on the accounts."], ["Ask about results and the first 90 days", "Listen for numbers and an order of operations."], ["Ask about money last", "Fees, setup, minimum term, what costs extra."], ["Ask for two references before you hang up", "A good agency sends them within a day."]],
                 "alt": "Steps for running a sales call with a marketing agency in Houston or The Woodlands before hiring",
                 "caption": "Price last, on purpose. Everything before it tells you whether the price is worth discussing.",
             },
