@@ -345,6 +345,21 @@ POSTS = [
 <p>Send a thank-you email to everyone who bought in November and December. Ask for reviews from happy customers in the first two weeks of January while the experience is fresh; our {L('/blog/complete-guide-google-reviews/', 'Google reviews guide')} has request scripts. Remind gift card recipients to use them, which brings new customers through your door in a slow month. Then run a short post-mortem: which offers sold, which emails got opened, which ads produced real sales, and what you’ll change next year.</p>
 <p>Write those notes down in January. In September, you won’t remember.</p>"""),
 
+            ("What should holiday emails and posts actually say?", f"""<p>Less than you think. The holiday inbox is a mess, and the emails that get opened read like a note from a shop the customer already likes, not a circular.</p>
+<p>Subject lines we’d test for a boutique near Market Street (swap in your own details):</p>
+<ul>
+<li>“Early access for our list: holiday sale opens Thursday night”</li>
+<li>“Saturday is Small Business Saturday. Here’s what we’re doing”</li>
+<li>“Order by Dec. 17 for Christmas delivery (or pick up through the 23rd)”</li>
+<li>“Still shopping? Gift cards arrive in your inbox in two minutes”</li>
+</ul>
+<p>Each one carries a date or a deadline and a reason to open now. Notice that none of them says “HUGE SALE.” Spam filters and tired shoppers both ignore that.</p>
+<p>A Small Business Saturday post for your Business Profile and Instagram can be this short:</p>
+<blockquote><p>“Open 9 to 6 this Saturday on Market Street. Coffee from 9 to noon, a free gift with every purchase over $50, and the gift wrapping is on us. Come say hi.”</p></blockquote>
+<p>Hours, a specific perk, a place. That’s the whole job.</p>
+<p>How often to send: for most local retailers, one or two emails a week through November, a burst of three or four between Black Friday and Cyber Monday, then one a week until the last-minute gift card push. Restaurants and service businesses can send less. Watch unsubscribes and spam complaints after every send; if either jumps, slow down. Sending more email to a list that’s already annoyed is how good domains end up in spam folders right before Christmas.</p>
+<p>Write the whole sequence in October, load it into your email tool and schedule it. December is not the month to be writing copy at 11 p.m.</p>"""),
+
             ("Holiday marketing mistakes we see in Houston", f"""<ul>
 <li>Wrong hours on Google on Christmas Eve. Every year.</li>
 <li>The first email in six months is the Black Friday email, and it lands in spam.</li>
@@ -450,11 +465,11 @@ POSTS = [
         "sections": [
             (None, f"""<p>$863.86. That’s what families with kids in elementary through high school planned to spend on back-to-school in 2026, according to {SRC['nrfbts']}. K-12 spending nationally hit a record $43.3 billion. And 62% of shoppers had already started by early July.</p>
 <p>In The Woodlands, that early start runs into a hard deadline. Conroe ISD, which covers most of the community, started classes on August 12, 2026, per {SRC['cisdcal']}. So the real window is about six weeks, from early July to mid-August, followed by a second, quieter wave in September when families settle into routines.</p>
+<!--fig:spend-->
 <p><b>Short answer:</b> back-to-school marketing in The Woodlands works best when it starts in early July, peaks around the Texas sales tax holiday in early August and the first day of school in mid-August, then shifts in September to routine services like tutoring, activities, dental checkups and after-school care. Target by school zone and child age, not just ZIP code.</p>
 <p>This guide covers the timeline, the districts, which businesses get the biggest bump and how to reach parents. For the exact 2027 start dates for Conroe, Katy, Cy-Fair and other districts, see our {L(CAL, '2027 Houston marketing calendar')}.</p>"""),
 
             ("When do Woodlands families start back-to-school shopping?", f"""<p>Earlier than most local businesses start advertising. NRF’s survey found most shoppers start before mid-July, and plenty of Woodlands families are buying uniforms, shoes and supplies before they leave for summer vacation.</p>
-<!--fig:spend-->
 <!--fig:timeline-->
 <p>The Texas sales tax holiday is the anchor for retailers. In 2026 it ran August 7 to 9, and most clothing, footwear, school supplies and backpacks under $100 were tax-free, whether bought in store, online, by phone or by mail. The {SRC['taxhol']} estimated $142.5 million in savings statewide. Dates and qualifying items are set by state law, so check the Comptroller’s site each summer.</p>
 <p>For service businesses, the timing is different. Haircuts, physicals, eye exams and dental cleanings get booked in the last three weeks of July. Tutoring, music lessons and activities pick up after the first week of school, once families see their actual schedules. If you only advertise in August, you miss half of both.</p>"""),
