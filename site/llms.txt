@@ -137,7 +137,7 @@ Launch plan at https://firstbyte.agency/contact/.
 - [Case studies](https://firstbyte.agency/case-studies/): Results for Equinox, Kroger, Celsius, Vital Proteins, Viceroy Los Cabos and more.
 - [Service areas](https://firstbyte.agency/service-areas/): The 20 Greater Houston cities we serve.
 - [About](https://firstbyte.agency/about/): Founder Sean Melton's story and how First Byte works.
-- [Blog](https://firstbyte.agency/blog/): 241 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
+- [Blog](https://firstbyte.agency/blog/): 256 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
 - [Contact](https://firstbyte.agency/contact/): (713) 578-0634, contact@firstbyte.agency.
 ## About
 First Byte is an independent agency in The Woodlands, TX, founded by
@@ -158,6 +158,21 @@ the new generation of AI search engines.
 - [Vital Proteins: Launched with 1,200 creators. Kept the flywheel spinning.](https://firstbyte.agency/case-studies/vital-proteins/)
 
 ## Guides
+- [Website Chat and AI Chatbots for Lead Capture: Worth It for Houston Businesses?](https://firstbyte.agency/blog/website-chatbot-ai-chat-lead-capture/)
+- [How to Build a Referral Program for a Houston Service Business](https://firstbyte.agency/blog/referral-program-service-business-houston/)
+- [Marketing Your Business in Sugar Land and Fort Bend County](https://firstbyte.agency/blog/marketing-your-business-sugar-land-fort-bend/)
+- [Marketing Your Business in Pearland, Friendswood and Clear Lake](https://firstbyte.agency/blog/marketing-your-business-pearland-clear-lake/)
+- [Marketing Your Business in Kingwood, Humble and Atascocita](https://firstbyte.agency/blog/marketing-your-business-kingwood-humble-atascocita/)
+- [Selling Maintenance Plans to Houston Homeowners](https://firstbyte.agency/blog/maintenance-plan-membership-marketing-home-services/)
+- [Local Link Building in Houston: 25 Links You Can Get](https://firstbyte.agency/blog/local-link-building-houston/)
+- [Local Business Schema Markup: A Plain-English Guide for Houston Businesses](https://firstbyte.agency/blog/local-business-schema-markup-guide/)
+- [Jewelry Store Marketing in Houston & The Woodlands](https://firstbyte.agency/blog/jewelry-store-marketing-houston-the-woodlands/)
+- [Furniture and Mattress Store Marketing in Houston: Get Shoppers Through the Door](https://firstbyte.agency/blog/furniture-mattress-store-marketing-houston/)
+- [Independent and Compounding Pharmacy Marketing in Houston](https://firstbyte.agency/blog/compounding-pharmacy-marketing-houston/)
+- [Commercial Real Estate Marketing in Houston: How Brokers and Landlords Fill Space](https://firstbyte.agency/blog/commercial-real-estate-broker-marketing-houston/)
+- [Marketing a Kids’ Birthday Party Venue or Family Entertainment Center in Houston](https://firstbyte.agency/blog/birthday-party-venue-family-entertainment-marketing-houston/)
+- [Marketing for Architecture and Engineering Firms in Houston: Win Better Projects](https://firstbyte.agency/blog/architecture-engineering-firm-marketing-houston/)
+- [Apple Business Connect and Bing Places: The Listings Houston Businesses Forget](https://firstbyte.agency/blog/apple-business-connect-bing-places-houston/)
 - [How Much Does Website Maintenance Cost in Houston and The Woodlands?](https://firstbyte.agency/blog/website-maintenance-cost-houston/)
 - [How Much Does Video Production Cost in Houston? Commercials, Social Clips and Testimonials](https://firstbyte.agency/blog/video-production-cost-houston/)
 - [Trade Show Marketing in Houston: OTC, Reliant Park and George R. Brown Conventions](https://firstbyte.agency/blog/trade-show-marketing-houston-otc-conventions/)

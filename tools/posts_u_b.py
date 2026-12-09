@@ -252,7 +252,7 @@ POSTS = [
         "desc": "How Houston furniture and mattress stores get shoppers in the door: holiday sales, local inventory and catalog ads, financing ad rules and new-mover ads.",
         "category": "Local marketing",
         "icons": ["Google Ads", "Meta", "Google Business Profile"],
-        "art": "b3",
+        "art": "b1",
         "hero": "house",
         "hero_alt": "Illustration of a house for furniture and mattress store marketing in Houston",
         "related": ["new-mover-marketing-the-woodlands-houston", "home-builder-marketing-houston-montgomery-county", "google-shopping-ads-shopify-setup-guide"],

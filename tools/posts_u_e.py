@@ -102,7 +102,7 @@ POSTS = [
         "desc": "A step-by-step referral program for Houston service businesses: when to ask, what to give, Texas rules on referral fees, tracking, scripts and Nextdoor.",
         "category": "Strategy",
         "icons": ["Nextdoor", "Google Business Profile", "HubSpot"],
-        "art": "b2",
+        "art": "b5",
         "hero": "pins",
         "hero_alt": "Illustration of map pins for a referral program built by a Houston and The Woodlands service business",
         "related": ["complete-guide-google-reviews", "is-nextdoor-advertising-worth-it", "speed-to-lead-response-time-follow-up-crm"],
@@ -278,7 +278,7 @@ POSTS = [
         "desc": "How Houston HVAC, plumbing, pool and pest companies sell maintenance plans: tiers, Texas service contract rules, renewal texts, tech scripts, seasonal pushes.",
         "category": "Strategy",
         "icons": ["Google Ads", "Meta", "Google Business Profile"],
-        "art": "b3",
+        "art": "b4",
         "hero": "wrench",
         "hero_alt": "Illustration of a wrench for maintenance plan and membership marketing by Houston and The Woodlands home service companies",
         "related": ["hvac-marketing-houston-the-woodlands", "sms-marketing-small-business-texas-rules", "car-wash-membership-marketing-houston-the-woodlands"],
@@ -344,7 +344,7 @@ POSTS = [
 <p>Texting has its own rules. Get written consent on your plan sign-up form, keep the record, and honor STOP immediately. Texas SB 140 brought texts under the state’s telephone solicitation law in 2025; our post on {L('/blog/sms-marketing-small-business-texas-rules/', 'texting rules in Texas')} explains what that means for consent-based texting. For the email side, {L('/blog/email-marketing-basics/', 'email marketing basics')} covers deliverability and list cleanup.</p>
 <p>Failed payments are the quiet killer. Cards expire. Set your billing system to retry and send a friendly “update your card” email and text before you cancel anyone.</p>"""),
 
-            ("Seasonal pushes: before summer and before the freeze", f"""<p>Plan sales follow the weather. In Greater Houston, that gives you two big windows and two smaller ones.</p>
+            ("Seasonal pushes: before summer and before the freeze", f"""<p>Plan sales follow the weather. From Sugar Land to The Woodlands, Greater Houston weather gives you two big windows and two smaller ones.</p>
 <div class="tbl bp-tbl"><table>
 <thead><tr><th>Window</th><th>Who should push</th><th>Message</th></tr></thead>
 <tbody>
@@ -457,7 +457,7 @@ POSTS = [
         "desc": "Are website chat and AI chatbots worth it for Houston businesses? Live chat vs. AI vs. text-back, what to automate, TCPA and Texas SB 140, and real pricing.",
         "category": "Websites",
         "icons": ["Google Analytics", "Google Ads", "Tag Manager"],
-        "art": "b6",
+        "art": "b3",
         "hero": "speech",
         "hero_alt": "Illustration of chat speech bubbles for website chat and AI chatbot lead capture for Houston and The Woodlands businesses",
         "related": ["speed-to-lead-response-time-follow-up-crm", "sms-marketing-small-business-texas-rules", "turn-your-website-into-a-lead-machine"],
