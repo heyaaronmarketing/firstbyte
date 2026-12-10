@@ -80,7 +80,7 @@ POSTS = [
         "desc": "Do Google Business Profile posts help rankings or just customers? What tests show, and what Houston and The Woodlands businesses should post and skip.",
         "category": "Local marketing",
         "icons": ["Google Business Profile", "Google", "Google Analytics"],
-        "art": "b3",
+        "art": "b1",
         "hero": "pins",
         "hero_alt": "Illustration of map pins for Google Business Profile posts for Houston and The Woodlands businesses",
         "related": ["google-business-profile-number-one-asset", "rank-in-google-map-pack-houston", "complete-guide-google-reviews"],

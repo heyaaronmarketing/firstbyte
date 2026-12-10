@@ -137,7 +137,7 @@ Launch plan at https://firstbyte.agency/contact/.
 - [Case studies](https://firstbyte.agency/case-studies/): Results for Equinox, Kroger, Celsius, Vital Proteins, Viceroy Los Cabos and more.
 - [Service areas](https://firstbyte.agency/service-areas/): The 20 Greater Houston cities we serve.
 - [About](https://firstbyte.agency/about/): Founder Sean Melton's story and how First Byte works.
-- [Blog](https://firstbyte.agency/blog/): 256 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
+- [Blog](https://firstbyte.agency/blog/): 276 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
 - [Contact](https://firstbyte.agency/contact/): (713) 578-0634, contact@firstbyte.agency.
 ## About
 First Byte is an independent agency in The Woodlands, TX, founded by
@@ -158,6 +158,26 @@ the new generation of AI search engines.
 - [Vital Proteins: Launched with 1,200 creators. Kept the flywheel spinning.](https://firstbyte.agency/case-studies/vital-proteins/)
 
 ## Guides
+- [Water Softener and Water Treatment Marketing in The Woodlands and Houston](https://firstbyte.agency/blog/water-treatment-softener-marketing-the-woodlands/)
+- [Title Company Marketing in Houston: Win Agents and Lenders Without Breaking RESPA](https://firstbyte.agency/blog/title-company-marketing-houston/)
+- [Tattoo Studio Marketing in Houston: Bookings, Portfolios and the Rules](https://firstbyte.agency/blog/tattoo-studio-marketing-houston/)
+- [Swim School Marketing in Houston and The Woodlands](https://firstbyte.agency/blog/swim-school-marketing-houston/)
+- [Standby Generator Marketing in Houston: Turn Outage Searches Into Installs](https://firstbyte.agency/blog/standby-generator-installer-marketing-houston/)
+- [Septic Service Marketing in Montgomery County and North Houston](https://firstbyte.agency/blog/septic-service-marketing-montgomery-county/)
+- [Personal Trainer Marketing in The Woodlands & Houston](https://firstbyte.agency/blog/personal-trainer-marketing-the-woodlands/)
+- [Pediatric Practice Marketing in Houston and The Woodlands](https://firstbyte.agency/blog/pediatric-practice-marketing-houston/)
+- [Negative Keyword List for Houston Service Businesses (Copy, Paste, Then Edit)](https://firstbyte.agency/blog/negative-keywords-list-houston-service-businesses/)
+- [Mosquito Control Marketing in The Woodlands and Houston](https://firstbyte.agency/blog/mosquito-control-marketing-the-woodlands-houston/)
+- [Marketing Your Business in Tomball and Magnolia, TX](https://firstbyte.agency/blog/marketing-your-business-tomball-magnolia/)
+- [Marketing Your Business in League City, Webster and Galveston](https://firstbyte.agency/blog/marketing-your-business-league-city-galveston/)
+- [Marketing Your Business Inside the Loop: The Heights, Montrose, Midtown and Downtown](https://firstbyte.agency/blog/marketing-your-business-houston-heights-inner-loop/)
+- [Liquor and Wine Store Marketing in Houston: What TABC Allows](https://firstbyte.agency/blog/liquor-wine-store-marketing-houston-tabc/)
+- [Home Security and Smart Home Installer Marketing in Houston](https://firstbyte.agency/blog/home-security-smart-home-installer-marketing-houston/)
+- [Marketing an HOA Management Company in Houston](https://firstbyte.agency/blog/hoa-management-company-marketing-houston/)
+- [Gutter Installation and Cleaning Marketing in Houston](https://firstbyte.agency/blog/gutter-company-marketing-houston/)
+- [Do Google Business Profile Posts Help? What Houston Businesses Should Post (and Skip)](https://firstbyte.agency/blog/google-business-profile-posts-do-they-work/)
+- [Florist Marketing in The Woodlands & Houston](https://firstbyte.agency/blog/florist-marketing-the-woodlands-houston/)
+- [Coworking and Flex Office Marketing in Houston and The Woodlands](https://firstbyte.agency/blog/coworking-space-marketing-houston/)
 - [Website Chat and AI Chatbots for Lead Capture: Worth It for Houston Businesses?](https://firstbyte.agency/blog/website-chatbot-ai-chat-lead-capture/)
 - [How to Build a Referral Program for a Houston Service Business](https://firstbyte.agency/blog/referral-program-service-business-houston/)
 - [Marketing Your Business in Sugar Land and Fort Bend County](https://firstbyte.agency/blog/marketing-your-business-sugar-land-fort-bend/)
