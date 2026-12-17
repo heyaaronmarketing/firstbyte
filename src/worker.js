@@ -72,9 +72,6 @@ async function handleContact(request, env) {
       return respond(request, false, v2 ? "Please add your name and a valid email." : "Please add your name, a valid email, and a message.", 400, v2);
     }
 
-    if (!env.RESEND_API_KEY) {
-      return respond(request, false, "Email isn’t configured yet. Please call us at (713) 578-0634.", 500, v2);
-    }
     const to = env.CONTACT_TO || DEFAULT_TO;
     const from = env.CONTACT_FROM || DEFAULT_FROM;
 
@@ -101,23 +98,55 @@ ${extras.map(([k, v]) => `<tr><td><strong>${esc(k)}</strong></td><td>${esc(v)}</
 <p><strong>Message:</strong></p>
 <p>${esc(message || "(no message)").replace(/\n/g, "<br>")}</p>`;
 
-    const res = await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${env.RESEND_API_KEY}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ from, to: [to], reply_to: email, subject, text, html }),
-    });
+    // 1) Save the lead first so it is never lost, even when email delivery fails.
+    //    (Dec 2026: the form used to reject every lead when RESEND_API_KEY was missing.)
+    const stored = [extras.map(([k, v]) => `${k}: ${v}`).join("\n"), message].filter(Boolean).join("\n\n");
+    let saved = false;
+    try {
+      await saveLead(env, request, { name: name || "Newsletter subscriber", email, phone, message: stored || "(no message)", noToast: isNews });
+      saved = !!env.LEADS_KV;
+    } catch (e) { console.error("lead save failed", String(e)); }
 
-    if (!res.ok) {
+    // 2) Email the team: Cloudflare Email Service (the EMAIL binding in wrangler.jsonc, no API key),
+    //    or Resend if a RESEND_API_KEY secret is ever set again.
+    let emailed = false;
+    if (env.EMAIL && typeof env.EMAIL.send === "function") {
+      try {
+        const m = /^\s*(.*?)\s*<([^>]+)>\s*$/.exec(from);
+        await env.EMAIL.send({
+          from: m ? { name: m[1] || "First Byte", email: m[2] } : from,
+          to,
+          replyTo: email,
+          subject,
+          text,
+          html,
+        });
+        emailed = true;
+      } catch (e) { console.error("cloudflare email failed", e && e.code, String(e && e.message || e)); }
+    }
+    if (!emailed && env.RESEND_API_KEY) {
+      try {
+        const res = await fetch("https://api.resend.com/emails", {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${env.RESEND_API_KEY}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ from, to: [to], reply_to: email, subject, text, html }),
+        });
+        emailed = res.ok;
+        if (!res.ok) console.error("resend failed", res.status, (await res.text()).slice(0, 300));
+      } catch (e) { console.error("resend error", String(e)); }
+    }
+    if (!emailed) console.error("lead email not sent (check the EMAIL binding / Email Service setup): saved to KV only");
+
+    if (!emailed && !saved) {
       return respond(request, false, "Couldn’t send your message. Please call us at (713) 578-0634.", 502, v2);
     }
-
-    // Persist to KV (both the anonymized recent list AND the full lead history).
-    const stored = [extras.map(([k, v]) => `${k}: ${v}`).join("\n"), message].filter(Boolean).join("\n\n");
-    try { await saveLead(env, request, { name: name || "Newsletter subscriber", email, phone, message: stored || "(no message)", noToast: isNews }); } catch (_e) { /* never block on log */ }
-
+    // Saved but not emailed: tell the browser, which then sends a backup copy by email.
+    if (!emailed && (request.headers.get("accept") || "").includes("application/json")) {
+      return json({ ok: true, emailed: false, message: "Thanks! We’ll be in touch shortly." }, 200);
+    }
     return respond(request, true, "Thanks! We’ll be in touch shortly.", 200, v2);
   } catch (_e) {
     return respond(request, false, "Something went wrong. Please try again or call (713) 578-0634.", 500, true);

@@ -255,18 +255,33 @@
         }
       };
       var fail = function (msg) { busy(false); if (win.fbTrack) win.fbTrack('form_error', { error: (msg || 'send_failed').slice(0, 80) }); showErr(f, msg || 'We couldn’t send that. Please call (713) 578-0634 or email contact@firstbyte.agency.'); };
-      var viaFormSubmit = function () {
+      /* fetch with a time limit, so the button can never hang on "sending" */
+      var timed = function (url, opts, ms) {
+        return Promise.race([fetch(url, opts), new Promise(function (_r, rej) { setTimeout(function () { rej(new Error('timeout')); }, ms); })]);
+      };
+      var fsBody = function () {
         var d = {};
         Object.keys(data).forEach(function (k) { if (k !== '_v' && k !== '_honey' && k !== '_next') d[k] = data[k]; });
         d._template = 'table'; d._captcha = 'false';
-        return fetch(FALLBACK, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d) })
-          .then(function (r) { if (!r.ok) throw new Error('fallback ' + r.status); done(); });
+        return JSON.stringify(d);
+      };
+      var viaFormSubmit = function () {
+        return timed(FALLBACK, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: fsBody() }, 9000)
+          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) {
+            if (!r.ok || j.success === false || j.success === 'false') throw new Error('fallback ' + r.status);
+            done();
+          }); });
       };
       busy(true);
-      fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+      timed('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }, 12000)
         .then(function (r) {
           if (r.status === 404 || r.status === 405 || r.status === 501) return viaFormSubmit();
           return r.json().catch(function () { return {}; }).then(function (j) {
+            if (r.ok && j.ok !== false && j.emailed === false) {
+              /* lead is saved on our server; send a backup email copy, but never make the visitor wait on it */
+              try { fetch(FALLBACK, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: fsBody() }).catch(function () {}); } catch (_e) { /* ignore */ }
+              return done();
+            }
             if (r.ok && j.ok !== false) return done();
             if (r.status >= 500) return viaFormSubmit();
             fail(j.error);
