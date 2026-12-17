@@ -661,7 +661,7 @@ def main():
         f"- [Service areas]({BASE}/service-areas/): The 20 Greater Houston cities we serve.",
         f"- [About]({BASE}/about/): Founder Sean Melton's story and how First Byte works.",
         f"- [Blog]({BASE}/blog/): {len(posts)} guides on local SEO, Google Ads, social ads and industry marketing. RSS: {BASE}/blog/feed.xml",
-        f"- [Contact]({BASE}/contact/): (713) 578-0634, contact@firstbyte.agency."])
+        f"- [Contact]({BASE}/contact/): (713) 578-0634, sean@firstbyte.agency."])
     cases = []
     for p, s in sorted(pages.items()):
         u = url_of(p)

@@ -7,7 +7,7 @@ TX, founded by Sean Melton. We help small and mid-sized
 businesses across Greater Houston grow through measurable, AI-powered
 marketing — local SEO, custom websites, paid advertising, brand
 development, influencer marketing, public relations, and answer-engine
-optimization (AEO). Phone: (713) 578-0634. Email: contact@firstbyte.agency. Hours: Mon–Fri, 8am–6pm CT.
+optimization (AEO). Phone: (713) 578-0634. Email: sean@firstbyte.agency. Hours: Mon–Fri, 8am–6pm CT.
 Address: 9000 Six Pines Dr, The Woodlands, TX 77380.
 
 ## Services
@@ -128,7 +128,7 @@ Launch plan at https://firstbyte.agency/contact/.
 - [Service areas](https://firstbyte.agency/service-areas/): The 20 Greater Houston cities we serve.
 - [About](https://firstbyte.agency/about/): Founder Sean Melton's story and how First Byte works.
 - [Blog](https://firstbyte.agency/blog/): 291 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
-- [Contact](https://firstbyte.agency/contact/): (713) 578-0634, contact@firstbyte.agency.
+- [Contact](https://firstbyte.agency/contact/): (713) 578-0634, sean@firstbyte.agency.
 ## About
 First Byte is an independent agency in The Woodlands, TX, founded by
 Sean Melton. We focus on **measurable** marketing — leads, calls, and

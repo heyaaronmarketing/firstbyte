@@ -34,7 +34,7 @@ BODY = f"""<h2 id="p0" style="margin-top: 0">Overview</h2>
 <p>This Privacy Policy explains what personal information First Byte LLC (“First Byte,” “we,” “us”) collects when you visit firstbyte.agency, fill out one of our forms, respond to one of our ads, or otherwise contact us, and how we use and protect it. The short version: we collect what you give us so we can reply to you and do the work you ask for, we use basic analytics to improve the site, and <b>we don’t sell your personal information</b>.</p>
 
 <h2 id="p1">Who we are</h2>
-<p>First Byte LLC is a digital marketing agency at 9000 Six Pines Dr, The Woodlands, TX 77380. You can reach us at <a href="mailto:contact@firstbyte.agency">contact@firstbyte.agency</a> or <a href="tel:+17135780634">(713) 578-0634</a>.</p>
+<p>First Byte LLC is a digital marketing agency at 9000 Six Pines Dr, The Woodlands, TX 77380. You can reach us at <a href="mailto:sean@firstbyte.agency">sean@firstbyte.agency</a> or <a href="tel:+17135780634">(713) 578-0634</a>.</p>
 
 <h2 id="p2">Information we collect</h2>
 <p><b>Information you give us.</b> When you fill out a form on our site, request a free audit, or contact us, we collect what you enter, which can include:</p>
@@ -87,7 +87,7 @@ BODY = f"""<h2 id="p0" style="margin-top: 0">Overview</h2>
 <li>Stop sending you marketing emails or texts</li>
 </ul>
 <p><b>State privacy rights.</b> Depending on where you live, including Texas, California and other states with consumer privacy laws, you may have additional rights, such as the right to opt out of targeted advertising or the sale of your personal information, and the right to appeal a decision we make about your request. We will not discriminate against you for using these rights.</p>
-<p>To make a request, email <a href="mailto:contact@firstbyte.agency?subject=Privacy%20request">contact@firstbyte.agency</a> with the subject “Privacy request,” or call <a href="tel:+17135780634">(713) 578-0634</a>. We may need to confirm your identity before acting on a request, and we will respond within 45 days. If we deny your request, you can appeal by replying with the subject “Privacy appeal.”</p>
+<p>To make a request, email <a href="mailto:sean@firstbyte.agency?subject=Privacy%20request">sean@firstbyte.agency</a> with the subject “Privacy request,” or call <a href="tel:+17135780634">(713) 578-0634</a>. We may need to confirm your identity before acting on a request, and we will respond within 45 days. If we deny your request, you can appeal by replying with the subject “Privacy appeal.”</p>
 
 <h2 id="p9">Security, children &amp; links</h2>
 <p><b>Security.</b> Our site uses HTTPS encryption, and access to inquiry records is restricted to our team. No method of transmission or storage is completely secure, so we can’t guarantee absolute security.</p>
@@ -96,7 +96,7 @@ BODY = f"""<h2 id="p0" style="margin-top: 0">Overview</h2>
 
 <h2 id="p10">Changes &amp; contact</h2>
 <p>We may update this Privacy Policy from time to time. When we do, we’ll change the “Last updated” date at the top of this page.</p>
-<p>Questions about this policy or your information? Email <a href="mailto:contact@firstbyte.agency">contact@firstbyte.agency</a>, call <a href="tel:+17135780634">(713) 578-0634</a>, or write to First Byte LLC, 9000 Six Pines Dr, The Woodlands, TX 77380.</p>"""
+<p>Questions about this policy or your information? Email <a href="mailto:sean@firstbyte.agency">sean@firstbyte.agency</a>, call <a href="tel:+17135780634">(713) 578-0634</a>, or write to First Byte LLC, 9000 Six Pines Dr, The Woodlands, TX 77380.</p>"""
 
 DESC = ("How First Byte LLC collects, uses and protects personal information from firstbyte.agency, "
         "our forms and our ads. We don’t sell your personal information.")
@@ -127,7 +127,7 @@ def build_page():
                '<p class="sv-disp">Your info, handled straight.</p>\n'
                '<p class="sub" style="max-width: 640px">What we collect when you contact us, why we collect it, '
                'and your choices. We don’t sell your personal information. Questions? Email '
-               '<a href="mailto:contact@firstbyte.agency" style="color: #fff">contact@firstbyte.agency</a> or call '
+               '<a href="mailto:sean@firstbyte.agency" style="color: #fff">sean@firstbyte.agency</a> or call '
                '<a href="tel:+17135780634" style="color: #fff">(713) 578-0634</a>.</p>', s, count=1, flags=re.S)
     # body: replace the TOC + legal text block
     toc = ('<nav class="toc" aria-label="On this page"><span class="lbl" style="padding: 6px 10px 10px">On this page</span>'
