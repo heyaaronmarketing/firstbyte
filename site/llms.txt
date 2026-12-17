@@ -127,7 +127,7 @@ Launch plan at https://firstbyte.agency/contact/.
 - [Case studies](https://firstbyte.agency/case-studies/): Results for Equinox, Kroger, Celsius, Vital Proteins, Viceroy Los Cabos and more.
 - [Service areas](https://firstbyte.agency/service-areas/): The 20 Greater Houston cities we serve.
 - [About](https://firstbyte.agency/about/): Founder Sean Melton's story and how First Byte works.
-- [Blog](https://firstbyte.agency/blog/): 291 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
+- [Blog](https://firstbyte.agency/blog/): 301 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
 - [Contact](https://firstbyte.agency/contact/): (713) 578-0634, sean@firstbyte.agency.
 ## About
 First Byte is an independent agency in The Woodlands, TX, founded by
@@ -148,13 +148,21 @@ the new generation of AI search engines.
 - [Vital Proteins: Launched with 1,200 creators. Kept the flywheel spinning.](https://firstbyte.agency/case-studies/vital-proteins/)
 
 ## Guides
+- [Why Is My Business Phone Not Ringing? 12 Causes and How to Check Each](https://firstbyte.agency/blog/why-is-my-business-phone-not-ringing/)
+- [Why Did My Facebook Ads Stop Working? How to Diagnose and Fix It](https://firstbyte.agency/blog/why-facebook-ads-stopped-working/)
+- [What to Expect in the First 90 Days With a Marketing Agency](https://firstbyte.agency/blog/what-to-expect-first-90-days-marketing-agency/)
 - [What Is SEO? A Plain-English Guide for Small Business Owners](https://firstbyte.agency/blog/what-is-seo-small-business/)
 - [What Is PPC (Pay-Per-Click) Advertising and How Does It Work?](https://firstbyte.agency/blog/what-is-ppc-pay-per-click-advertising/)
+- [What Is a Good ROAS? Return on Ad Spend Explained With Real Math](https://firstbyte.agency/blog/what-is-a-good-roas/)
+- [What Does a Marketing Agency Do? A Straight Answer for Business Owners](https://firstbyte.agency/blog/what-does-a-marketing-agency-do/)
 - [Social Media Marketing for Small Business: A Beginner’s Guide](https://firstbyte.agency/blog/social-media-marketing-for-small-business/)
 - [60 Social Media Post Ideas for Small Businesses](https://firstbyte.agency/blog/social-media-content-ideas-for-small-business/)
+- [Keyword Research for Small Businesses: How to Find What Customers Search](https://firstbyte.agency/blog/keyword-research-for-small-business/)
 - [Instagram Tips for Small Businesses: How to Grow Without Paying for Ads](https://firstbyte.agency/blog/instagram-tips-for-small-business/)
+- [How to Write a Marketing Brief (Free Template for Hiring an Agency)](https://firstbyte.agency/blog/how-to-write-a-marketing-brief/)
 - [How to Write a Business Description (With Examples and Templates)](https://firstbyte.agency/blog/how-to-write-a-business-description/)
 - [How to Make a Website for Your Business: A Step-by-Step Guide](https://firstbyte.agency/blog/how-to-start-a-business-website/)
+- [How to Scale Ad Spend Without Wrecking Your Results](https://firstbyte.agency/blog/how-to-scale-ad-spend/)
 - [How to Market a Small Business With No Money](https://firstbyte.agency/blog/how-to-market-a-small-business-with-no-money/)
 - [How to Increase Website Traffic: 15 Ways for Small Business Sites](https://firstbyte.agency/blog/how-to-increase-website-traffic/)
 - [How to Get Repeat Customers: Customer Retention Strategies That Work](https://firstbyte.agency/blog/how-to-get-repeat-customers/)
@@ -163,6 +171,8 @@ the new generation of AI search engines.
 - [How to Do a Competitor Analysis for Your Small Business in One Hour](https://firstbyte.agency/blog/how-to-do-a-competitor-analysis/)
 - [How to Advertise a Small Business: Where to Spend First (and What to Skip)](https://firstbyte.agency/blog/how-to-advertise-a-small-business/)
 - [Digital Marketing for Beginners: What It Is and Where to Start](https://firstbyte.agency/blog/digital-marketing-for-beginners/)
+- [CRM for Small Business: What It Does and How to Pick One](https://firstbyte.agency/blog/crm-for-small-business/)
+- [Is a Competitor Bidding on Your Business Name in Google Ads? What to Do](https://firstbyte.agency/blog/competitors-bidding-on-your-brand-name/)
 - [Water Softener and Water Treatment Marketing in The Woodlands and Houston](https://firstbyte.agency/blog/water-treatment-softener-marketing-the-woodlands/)
 - [Title Company Marketing in Houston: Win Agents and Lenders Without Breaking RESPA](https://firstbyte.agency/blog/title-company-marketing-houston/)
 - [Tattoo Studio Marketing in Houston: Bookings, Portfolios and the Rules](https://firstbyte.agency/blog/tattoo-studio-marketing-houston/)
