@@ -116,16 +116,6 @@ Launch plan at https://firstbyte.agency/contact/.
 - [Digital marketing agency in Porter, TX](https://firstbyte.agency/digital-marketing-agency-porter-tx/)
 - [Digital marketing agency in Willis, TX](https://firstbyte.agency/digital-marketing-agency-willis-tx/)
 
-## Industry pages
-- [Live Events & Entertainment marketing](https://firstbyte.agency/industries/live-entertainment/)
-- [eCommerce & CPG marketing](https://firstbyte.agency/industries/ecommerce/)
-- [Beverage & Spirits marketing](https://firstbyte.agency/industries/beverage-spirits/)
-- [Sports & Fitness marketing](https://firstbyte.agency/industries/sports-fitness/)
-- [Hospitality & Travel marketing](https://firstbyte.agency/industries/hospitality/)
-- [Restaurants marketing](https://firstbyte.agency/industries/restaurants/)
-- [Services & Tech marketing](https://firstbyte.agency/industries/technology/)
-- [Home Services & Health marketing](https://firstbyte.agency/industries/service/)
-
 ## Key pages
 - [Home](https://firstbyte.agency/): Overview of First Byte's digital marketing services.
 - [Contact](https://firstbyte.agency/contact/): Reach the team by form or phone, (713) 578-0634. Replies 7 days a week, usually within an hour or two.
@@ -463,3 +453,15 @@ the new generation of AI search engines.
 - [Social media, influencer and email marketing guides](https://firstbyte.agency/topics/social-media-influencer/): Paid social, influencer, email and SMS guides for Houston and The Woodlands businesses: Meta and TikTok ads, lead quality, creators and the rules.
 - [Website and branding guides for Houston businesses](https://firstbyte.agency/topics/websites-branding/): Website and branding guides for Houston and The Woodlands businesses: website costs, redesigns, speed, copy, platforms, logos and brand identity.
 - [Marketing strategy, budgets and hiring an agency](https://firstbyte.agency/topics/marketing-strategy-budgets/): Marketing strategy guides for Houston and The Woodlands owners: budgets, costs, measuring ROI, billboards and TV, and how to hire or fire an agency.
+
+## Industry pages
+- [Dental Marketing Agency in The Woodlands & Houston](https://firstbyte.agency/industries/dental-marketing/)
+- [Med Spa Marketing Agency in The Woodlands & Houston](https://firstbyte.agency/industries/med-spa-marketing/)
+- [Chiropractic Marketing Agency in The Woodlands & Houston](https://firstbyte.agency/industries/chiropractic-marketing/)
+- [HVAC Marketing Agency in Houston & The Woodlands](https://firstbyte.agency/industries/hvac-marketing/)
+- [Electrician Marketing Agency in Houston & The Woodlands](https://firstbyte.agency/industries/electrician-marketing/)
+- [Plumber Marketing Agency in Houston & The Woodlands](https://firstbyte.agency/industries/plumber-marketing/)
+- [Roofing Marketing Agency in Houston & The Woodlands](https://firstbyte.agency/industries/roofing-marketing/)
+- [Law Firm Marketing Agency in Houston & The Woodlands](https://firstbyte.agency/industries/law-firm-marketing/)
+- [Medical Marketing Agency in Houston & The Woodlands](https://firstbyte.agency/industries/medical-practice-marketing/)
+- [Veterinary Marketing Agency in The Woodlands & Houston](https://firstbyte.agency/industries/veterinary-marketing/)
