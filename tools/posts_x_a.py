@@ -68,7 +68,7 @@ POSTS = [
         "desc": "Calls dropped and you don’t know why? A decision tree for Houston and The Woodlands owners: 12 causes, how to check each one in minutes, and the fix.",
         "category": "Strategy",
         "icons": ["Google Business Profile", "Google Ads", "Google Analytics"],
-        "art": "b3",
+        "art": "b1",
         "hero": "phone",
         "hero_alt": "Illustration of a phone for diagnosing why a Houston or The Woodlands business phone stopped ringing",
         "related": ["call-tracking-which-ads-make-phone-ring", "google-ads-not-converting-clicks-no-calls", "google-business-profile-suspended-reinstatement"],
