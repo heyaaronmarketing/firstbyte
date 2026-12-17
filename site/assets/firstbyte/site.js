@@ -254,7 +254,7 @@
                 { callback: function () { location.href = '/thank-you/'; } });
         }
       };
-      var fail = function (msg) { busy(false); if (win.fbTrack) win.fbTrack('form_error', { error: (msg || 'send_failed').slice(0, 80) }); showErr(f, msg || 'We couldn’t send that. Please call (713) 578-0634 or email contact@firstbyte.agency.'); };
+      var fail = function (msg) { busy(false); if (win.fbTrack) win.fbTrack('form_error', { error: (msg || 'send_failed').slice(0, 80) }); showErr(f, msg || 'We couldn’t send that. Please call (713) 578-0634 or email sean@firstbyte.agency.'); };
       /* fetch with a time limit, so the button can never hang on "sending" */
       var timed = function (url, opts, ms) {
         return Promise.race([fetch(url, opts), new Promise(function (_r, rej) { setTimeout(function () { rej(new Error('timeout')); }, ms); })]);

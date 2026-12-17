@@ -182,7 +182,7 @@ def rewrite(s, prose):
         s = s.replace(a, b)
     for a, b in REGEX:
         s = re.sub(a, b, s)
-    s = re.sub(r"/assets/firstbyte/site\.js\?v=\d+", "/assets/firstbyte/site.js?v=4", s)  # bump when site.js changes
+    s = re.sub(r"/assets/firstbyte/site\.js\?v=\d+", "/assets/firstbyte/site.js?v=5", s)  # bump when site.js changes
     return get_in_touch(upgrade_forms(s))
 
 
