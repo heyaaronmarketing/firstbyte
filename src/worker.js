@@ -107,9 +107,24 @@ ${extras.map(([k, v]) => `<tr><td><strong>${esc(k)}</strong></td><td>${esc(v)}</
       saved = !!env.LEADS_KV;
     } catch (e) { console.error("lead save failed", String(e)); }
 
-    // 2) Email the team.
+    // 2) Email the team: Cloudflare Email Service (the EMAIL binding in wrangler.jsonc, no API key),
+    //    or Resend if a RESEND_API_KEY secret is ever set again.
     let emailed = false;
-    if (env.RESEND_API_KEY) {
+    if (env.EMAIL && typeof env.EMAIL.send === "function") {
+      try {
+        const m = /^\s*(.*?)\s*<([^>]+)>\s*$/.exec(from);
+        await env.EMAIL.send({
+          from: m ? { name: m[1] || "First Byte", email: m[2] } : from,
+          to,
+          replyTo: email,
+          subject,
+          text,
+          html,
+        });
+        emailed = true;
+      } catch (e) { console.error("cloudflare email failed", e && e.code, String(e && e.message || e)); }
+    }
+    if (!emailed && env.RESEND_API_KEY) {
       try {
         const res = await fetch("https://api.resend.com/emails", {
           method: "POST",
@@ -122,9 +137,8 @@ ${extras.map(([k, v]) => `<tr><td><strong>${esc(k)}</strong></td><td>${esc(v)}</
         emailed = res.ok;
         if (!res.ok) console.error("resend failed", res.status, (await res.text()).slice(0, 300));
       } catch (e) { console.error("resend error", String(e)); }
-    } else {
-      console.error("RESEND_API_KEY is not set: lead saved to KV only");
     }
+    if (!emailed) console.error("lead email not sent (check the EMAIL binding / Email Service setup): saved to KV only");
 
     if (!emailed && !saved) {
       return respond(request, false, "Couldn’t send your message. Please call us at (713) 578-0634.", 502, v2);

@@ -44,6 +44,12 @@
     "CONTACT_TO": "sean@firstbyte.agency",
     "CONTACT_FROM": "First Byte <noreply@firstbyte.agency>"
   },
+  // Cloudflare Email Service: lead notification emails (replaces Resend, no API key).
+  // Needs firstbyte.agency onboarded under Email Service > Email Sending in the Cloudflare
+  // dashboard, and the CONTACT_TO inbox added as a verified destination address.
+  "send_email": [
+    { "name": "EMAIL" }
+  ],
   "kv_namespaces": [
     {
       "binding": "LEADS_KV",
