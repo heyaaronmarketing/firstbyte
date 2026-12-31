@@ -78,7 +78,7 @@ POSTS = [
         "desc": "How Spotify and podcast ads work for Houston and The Woodlands businesses: the $250 minimum, ZIP targeting, host-read rates, a script template and tracking.",
         "category": "Paid ads",
         "icons": ["Google Analytics", "Google Ads", "Meta"],
-        "art": "b3",
+        "art": "b1",
         "hero": "speech",
         "hero_alt": "Illustration of a speech bubble for Spotify and podcast ads for local businesses in Houston and The Woodlands",
         "related": ["radio-tv-advertising-cost-houston", "streaming-tv-ads-worth-it-small-business", "call-tracking-which-ads-make-phone-ring"],
