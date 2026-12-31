@@ -127,7 +127,7 @@ Launch plan at https://firstbyte.agency/contact/.
 - [Case studies](https://firstbyte.agency/case-studies/): Results for Equinox, Kroger, Celsius, Vital Proteins, Viceroy Los Cabos and more.
 - [Service areas](https://firstbyte.agency/service-areas/): The 20 Greater Houston cities we serve.
 - [About](https://firstbyte.agency/about/): Founder Sean Melton's story and how First Byte works.
-- [Blog](https://firstbyte.agency/blog/): 321 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
+- [Blog](https://firstbyte.agency/blog/): 341 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
 - [Contact](https://firstbyte.agency/contact/): (713) 578-0634, sean@firstbyte.agency.
 ## About
 First Byte is an independent agency in The Woodlands, TX, founded by
@@ -150,23 +150,43 @@ the new generation of AI search engines.
 ## Guides
 - [YouTube for Small Business: Is It Worth It, and What Should You Post?](https://firstbyte.agency/blog/youtube-for-small-business/)
 - [What Is a Good Website Conversion Rate? Benchmarks and How to Raise Yours](https://firstbyte.agency/blog/what-is-a-good-website-conversion-rate/)
+- [Website or Social Media: Which Should a New Business Build First?](https://firstbyte.agency/blog/website-vs-social-media-which-first/)
+- [Waze Ads for Local Businesses: Are They Worth It in Houston?](https://firstbyte.agency/blog/waze-ads-local-business/)
 - [UTM Parameters Explained: How to Track Where Your Customers Come From](https://firstbyte.agency/blog/utm-parameters-explained/)
+- [Spotify and Podcast Ads for Local Businesses: How They Work and What They Cost](https://firstbyte.agency/blog/spotify-podcast-ads-local-business/)
 - [Small Business Marketing Trends for 2027 (and Which Ones to Ignore)](https://firstbyte.agency/blog/small-business-marketing-trends-2027/)
+- [Should You Put Prices on Your Website? Pros, Cons and 4 Ways to Do It](https://firstbyte.agency/blog/should-you-put-prices-on-your-website/)
+- [QR Code Marketing for Small Businesses: Where They Work and How to Track Them](https://firstbyte.agency/blog/qr-code-marketing/)
 - [On-Page SEO Checklist: 20 Things to Fix on Every Page](https://firstbyte.agency/blog/on-page-seo-checklist/)
+- [Meta Pixel and Conversions API Explained for Small Businesses](https://firstbyte.agency/blog/meta-pixel-conversions-api-explained/)
+- [Marketing Automation for Small Businesses: 10 Automations Worth Setting Up](https://firstbyte.agency/blog/marketing-automation-small-business/)
+- [Local Citations: Which Directory Listings Still Matter in 2027](https://firstbyte.agency/blog/local-citations-directory-listings/)
 - [LinkedIn for Business Owners: How to Get Clients Without Ads](https://firstbyte.agency/blog/linkedin-for-business-owners/)
 - [Lead Generation for Service Businesses: Where Good Leads Actually Come From](https://firstbyte.agency/blog/lead-generation-for-service-businesses/)
 - [January Marketing Ideas for Small Businesses (Houston Edition)](https://firstbyte.agency/blog/january-marketing-ideas-small-business/)
 - [How to Write Google Ads That Get Clicks (With Examples)](https://firstbyte.agency/blog/how-to-write-google-ads-that-get-clicks/)
+- [How to Write a Customer Case Study That Wins New Clients](https://firstbyte.agency/blog/how-to-write-a-customer-case-study/)
+- [How to Use Google Trends for Your Business (With Houston Examples)](https://firstbyte.agency/blog/how-to-use-google-trends-for-business/)
 - [How to Respond to Negative Reviews (12 Templates)](https://firstbyte.agency/blog/how-to-respond-to-negative-reviews/)
 - [How to Get Video Testimonials From Customers (Even If They’re Camera-Shy)](https://firstbyte.agency/blog/how-to-get-video-testimonials/)
 - [How to Get Your Business on the First Page of Google](https://firstbyte.agency/blog/how-to-get-on-the-first-page-of-google/)
+- [How to Get More Calls From Your Google Business Profile](https://firstbyte.agency/blog/how-to-get-more-calls-from-google-business-profile/)
+- [How to Create an Offer Customers Can’t Ignore (Without Discounting Yourself Broke)](https://firstbyte.agency/blog/how-to-create-an-irresistible-offer/)
+- [How to Create a Lead Magnet That Brings In Real Leads](https://firstbyte.agency/blog/how-to-create-a-lead-magnet/)
+- [How to Host a Workshop or Class That Brings In Customers](https://firstbyte.agency/blog/host-a-workshop-to-get-customers/)
+- [Hiring a Marketing Coordinator: Job Description, Pay and When an Agency Makes More Sense](https://firstbyte.agency/blog/hiring-a-marketing-coordinator/)
 - [Google Search Console for Beginners: Set It Up and Read It in 20 Minutes](https://firstbyte.agency/blog/google-search-console-for-beginners/)
 - [Google Business Profile Photos: What to Upload and How Often](https://firstbyte.agency/blog/google-business-profile-photos/)
 - [Google Analytics 4 for Beginners: The 5 Reports Small Business Owners Need](https://firstbyte.agency/blog/google-analytics-4-for-beginners/)
 - [Google Ads vs. Facebook Ads: Which Is Better for Your Business?](https://firstbyte.agency/blog/google-ads-vs-facebook-ads/)
+- [Google Ads Match Types Explained (Broad, Phrase, Exact) for 2027](https://firstbyte.agency/blog/google-ads-match-types-explained/)
+- [Free Marketing Tools for Small Businesses (That Are Actually Free)](https://firstbyte.agency/blog/free-marketing-tools-small-business/)
 - [Facebook Ad Examples for Local Businesses (and Why They Work)](https://firstbyte.agency/blog/facebook-ad-examples-local-business/)
 - [Email Subject Lines That Get Opened: 75 Examples for Small Businesses](https://firstbyte.agency/blog/email-subject-lines-that-get-opened/)
 - [How to Map Your Customer Journey (Small Business Version)](https://firstbyte.agency/blog/customer-journey-map-small-business/)
+- [Customer Feedback Surveys for Small Businesses](https://firstbyte.agency/blog/customer-feedback-surveys-small-business/)
+- [Choosing a Business Name: What Helps (and Hurts) Your Marketing and SEO](https://firstbyte.agency/blog/choosing-a-business-name-for-seo/)
+- [Brand Storytelling for Small Businesses: How to Tell Your Story Without the Fluff](https://firstbyte.agency/blog/brand-storytelling-small-business/)
 - [Brand Awareness vs. Lead Generation: Which Should a Small Business Pay For?](https://firstbyte.agency/blog/brand-awareness-vs-lead-generation/)
 - [Why Is My Business Phone Not Ringing? 12 Causes and How to Check Each](https://firstbyte.agency/blog/why-is-my-business-phone-not-ringing/)
 - [Why Did My Facebook Ads Stop Working? How to Diagnose and Fix It](https://firstbyte.agency/blog/why-facebook-ads-stopped-working/)
