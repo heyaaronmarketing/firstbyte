@@ -75,6 +75,14 @@ SRC = {
     "apple": A("https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/", "Apple’s March 2026 announcement"),
     "bing": A("https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research", "Microsoft’s Bing blog"),
     "mbs": A("https://buffer.com/resources/how-to-use-meta-business-suite/", "Buffer’s guide to it"),
+    # google trends post
+    "trendsfaq": A("https://support.google.com/trends/answer/4365533", "Google’s Trends FAQ"),
+    "trendscompare": A("https://support.google.com/trends/answer/4359550", "Google’s help page on comparing terms"),
+    "trendsrelated": A("https://support.google.com/trends/answer/4355000", "Google’s help page"),
+    "trendsregion": A("https://support.google.com/trends/answer/4355212", "Google’s region help page"),
+    "trendsblog": A("https://blog.google/products-and-platforms/products/search/google-trends-explore-with-ai/", "Google’s announcement"),
+    "sej": A("https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/", "Search Engine Journal"),
+    "beryl": A("https://www.texastribune.org/2024/07/08/hurricane-beryl-texas-damage-updates-rain/", "the Texas Tribune"),
 }
 
 L = lambda href, text: f'<a href="{href}">{text}</a>'  # noqa: E731
@@ -485,6 +493,163 @@ POSTS = [
                 "items": ["Sign up with a business email you control", "Turn on two-step verification", "Add a second admin from your team", "Check how to export your data", "Read what pauses at the limit", "Note the paid price at your size", "Write down where the login lives"],
                 "alt": "Checklist for small businesses in Houston and The Woodlands before signing up for free marketing tools",
                 "caption": "The tool is free. Losing access to five years of customer emails is not.",
+            },
+        },
+    },
+
+    # ------------------------------------------------------------------ post 3: Google Trends walkthrough
+    {
+        "slug": "how-to-use-google-trends-for-business",
+        "title": "How to Use Google Trends for Your Business (With Houston Examples)",
+        "seo_title": "How to Use Google Trends for Business (Houston Examples)",
+        "desc": "A hands-on Google Trends walkthrough for Houston businesses: filter to the Houston metro, compare terms, read rising searches and five practical uses.",
+        "category": "SEO",
+        "icons": ["Google", "Google Ads", "Search Console"],
+        "art": "b6",
+        "hero": "growth",
+        "hero_alt": "Illustration of a rising line for using Google Trends for a business in Houston and The Woodlands",
+        "related": ["keyword-research-for-small-business", "seasonal-marketing-greater-houston", "houston-marketing-calendar-2027"],
+        "sections": [
+            (None, f"""<p>Say you run a pool service in Cypress, and every year you start your spring ads the week the phone starts ringing. Which means every year you start a few weeks late. The people who searched first already booked someone else.</p>
+<p>Google Trends would have shown you when that curve starts to climb in the Houston area, for free, in about five minutes.</p>
+<p><b>The short answer:</b> to use Google Trends for your business, go to trends.google.com, open Explore, type your service, set the location to the Houston metro and the time range to five years. The line shows when interest rises and falls. Compare wording options, then check rising searches for new ideas. Use it for timing and wording, not volume.</p>
+<p>Below is the hands-on version, with the menus as they work in December 2026, and five ways a Houston or The Woodlands business can use it. Every chart here is an illustration of a pattern, not real Trends data. Run your own searches; that’s the point.</p>"""),
+
+            ("What Google Trends actually measures", f"""<p>This trips up almost everyone, so it comes first. Google Trends doesn’t count searches. Per {SRC['trendsfaq']}, it takes a sample of Google searches, divides each data point by total searches in that place and time, and scales the result from 0 to 100.</p>
+<p>So 100 means “the highest point of interest for this term, in this place, in this time range.” It doesn’t mean 100 searches, and it doesn’t mean the term is popular. A tiny niche can hit 100. A term with too little volume shows as 0, and low-interest terms get noisy, with small random wobbles.</p>
+<!--fig:scale-->
+<p>Two consequences. You can’t compare a 60 in one chart with a 60 in another chart, because each chart has its own 100. And you can compare the shape of a line against itself across seasons, which is exactly what most local businesses need.</p>"""),
+
+            ("How to use Google Trends, step by step", f"""<p>Google is moving everyone to a redesigned Explore page. It added a Gemini side panel and doubled the rising queries it shows, per {SRC['trendsblog']} in January 2026, and {SRC['sej']} reported in December 2026 that the classic Explore page is being retired, with no date set. The steps below work on the new page; classic users will find the same controls in slightly different spots.</p>
+<!--fig:walk-->
+<h3>1. Search a topic or a term</h3>
+<p>Type your service in the Explore box. Google will often suggest a <b>topic</b> (with a label like “Topic” or a category under it) as well as the plain <b>search term</b>. Per {SRC['trendscompare']}, topics group related searches about the same concept in any language, while terms match the words you typed. Use topics for the big picture. Use exact terms when you’re choosing ad or page wording.</p>
+<h3>2. Set the location to the Houston metro</h3>
+<p>Change the location from United States to Texas, then to the Houston metro. {SRC['trendsregion']} describes the map route: click the United States, click a state, then click a metro area. Google only offers metros for some countries; the U.S. is one of them.</p>
+<h3>3. Pick a time range</h3>
+<p>Past 5 years for seasonality, past 12 months for this year’s pattern, past 90 days or 30 days for something happening now. Per the FAQ, ranges of 30 days or longer use UTC, and short ranges use your local time zone.</p>
+<h3>4. Add comparisons</h3>
+<p>The new Explore page lets you compare up to eight groups of terms, with up to 50 terms in each group; classic Explore allows five groups of up to 25, per {SRC['trendscompare']}. You can also give each line its own location or date range, which is how you put Houston and Dallas on the same chart.</p>
+<h3>5. Read the associated searches</h3>
+<p>Scroll below the chart. What used to be “Related topics” and “Related queries” is now called <b>Associated searches</b>, per {SRC['trendsrelated']}: up to 25 topics and up to 50 queries. <b>Top</b> ranks the most searched. <b>Rising</b> ranks by growth versus the previous period, and <b>Breakout</b> means interest jumped 5,000% or more.</p>
+<h3>6. Use the quick comparisons, carefully</h3>
+<p>The new page shows chips comparing a term’s average interest with the previous period, and for short ranges with the same period a year earlier, per {SRC['sej']}. The Gemini panel can suggest related terms to add. Treat both as prompts to look closer, not conclusions.</p>"""),
+
+            ("How big is the Houston metro in Google Trends?", f"""<p>Bigger than the city. The metro option covers the Houston media market, so searches from The Woodlands, Conroe, Katy, Sugar Land, Pearland and the coast all count toward it. You can’t filter to The Woodlands alone. Below the map, Trends sometimes lists individual cities in the metro when they have enough searches, and smaller ones simply don’t appear.</p>
+<!--fig:metro-->
+<p>That’s fine for timing. Seasonal patterns in Spring and Sugar Land move together, since the heat, the freezes and the school calendars are shared. It’s less useful for questions like “is there more demand in Magnolia than Tomball?” For those, your own call data, Search Console’s query report and Google Ads location reports are better tools. Our post on {L('/blog/houston-growth-corridors-new-customers-2027/', 'Houston’s growth corridors')} covers where new households are actually landing.</p>"""),
+
+            ("5 practical uses for a Houston business", f"""<p>Here are the five we use most, with the settings for each. They’re quick, and every one of them ends with a decision you can act on this month.</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>Use</th><th>Location</th><th>Time range</th><th>What to compare</th><th>Decision it informs</th></tr></thead>
+<tbody>
+<tr><td>1. Time seasonal campaigns</td><td>Houston metro</td><td>Past 5 years</td><td>Your core service, alone</td><td>When to start ads and content</td></tr>
+<tr><td>2. Pick customers’ wording</td><td>Houston metro</td><td>Past 12 months</td><td>3 to 5 ways to say it</td><td>Headlines, page titles, keywords</td></tr>
+<tr><td>3. Spot rising questions</td><td>Houston metro</td><td>Past 30 or 90 days</td><td>Rising associated searches</td><td>Blog posts, FAQs, new ad groups</td></tr>
+<tr><td>4. Size up a new market</td><td>Houston vs. other metros</td><td>Past 5 years</td><td>Same term, different locations</td><td>Expansion order, budget split</td></tr>
+<tr><td>5. Test a trend before you spend</td><td>Houston metro and U.S.</td><td>Past 5 years</td><td>New service vs. established one</td><td>Whether to add a service</td></tr>
+</tbody></table></div>
+<h3>Use 1: Time your seasonal campaigns</h3>
+<p>Search your main service, Houston metro, past five years. Look for the month the line starts climbing each year, not the month it peaks. Your ads and your seasonal page should go live before the climb.</p>
+<!--fig:season-->
+<p>For an HVAC company, the illustrative pattern above is typical of what you’d look for: a winter low, a climb that starts in spring, a summer peak and a fall drop. For a plumber, the same chart often shows short, sharp spikes during freezes. For a gutter or tree company, spikes line up with named storms. Our {L('/blog/seasonal-marketing-greater-houston/', 'guide to Houston’s marketing seasons')} and {L('/blog/houston-marketing-calendar-2027/', '2027 Houston marketing calendar')} put those patterns on a calendar.</p>
+<h3>Use 2: Pick the words your customers actually use</h3>
+<p>Compare three to five ways to say the same thing as exact terms. A med spa might compare “botox,” “tox” and “wrinkle treatment.” A roofer might compare “roof repair,” “roof leak” and “roofer.” The line on top is the phrasing people use most in the Houston area, relatively speaking.</p>
+<!--fig:wording-->
+<p>Then take the winners into Keyword Planner for volume, because Trends won’t give you that. Our {L('/blog/keyword-research-for-small-business/', 'keyword research guide')} picks up from here.</p>
+<h3>Use 3: Spot rising questions before your competitors do</h3>
+<p>Set the range to the past 30 or 90 days and open the Rising tab under associated searches. After a hard freeze or a hurricane, this list fills with the exact problems people are searching for: specific repairs, insurance questions, which stores have generators. After Hurricane Beryl knocked out power to about 2.26 million CenterPoint customers in July 2024, per {SRC['beryl']}, those were precisely the searches a generator installer or tree service would want answers for on their site.</p>
+<p>Turn those rising queries into an FAQ, a blog post or a temporary ad group. Then check again next month, because rising lists change fast. Our {L('/blog/hurricane-season-marketing-playbook-houston-the-woodlands/', 'hurricane season playbook')} covers which pages to build before the next storm.</p>
+<h3>Use 4: Size up a new market</h3>
+<p>Thinking about opening in Austin or San Antonio, or adding a second Houston-area location? Compare the same term across metros, each line with its own location. You’re looking at relative interest, so it won’t tell you market size. It will show whether demand is shaped differently, such as a longer season or a later start, which changes when you’d open and what you’d budget for the first year.</p>
+<h3>Use 5: Test a trend before you spend on it</h3>
+<p>Before you add a new service (cold plunges, a trendy treatment, a new kind of home upgrade), compare it with an established service over five years in the Houston metro. A steady climb over several years is a trend. A single spike that’s already fading is a fad. Check the U.S. line too: if the country is climbing and Houston isn’t yet, you might be early, which can be good or expensive.</p>"""),
+
+            ("What can’t Google Trends tell you?", f"""<p>Search volume, for one. It also can’t tell you whether searchers are buyers, what your competitors rank for or how much a click costs. That’s what Keyword Planner, Search Console and a competitor review are for, and our guide to {L('/blog/how-to-do-a-competitor-analysis/', 'doing a competitor analysis')} covers the last one.</p>
+<!--fig:vskwp-->
+<p>Keyword Planner lives inside Google Ads, and {SRC['kwp']} says you’ll need to finish account setup, including billing, to use it. Search Console shows the actual queries your own site appears for; see {L('/blog/google-search-console-for-beginners/', 'our Search Console guide')}.</p>
+<p>And watch for the classic misreads.</p>
+<!--fig:mistakes-->"""),
+
+            ("How often should a small business check Google Trends?", f"""<p>Twice a year for seasonality, before you plan the spring and fall pushes. Monthly for the rising list, if you publish content or run search ads. And any time something big happens in Houston: a freeze warning, a storm in the Gulf, a new law that affects your customers. Ten minutes on Trends that week tells you what people are asking, while the questions are fresh.</p>
+<p>Save your searches. The URL keeps your settings, so bookmark one chart per service with Houston and five years already set. Next year you’re one click from comparing.</p>
+<p>Trends is the start of a plan, not the plan. Our {L('/services/search-marketing/', 'search marketing team')} turns these patterns into campaign start dates, keyword lists and content calendars for businesses across Houston and The Woodlands. If you’ve spotted a pattern in your own searches and want help deciding what to do with it, <a href="/contact/">get in touch</a> and tell us what you saw; a senior strategist will build a plan around your season.</p>"""),
+        ],
+        "faq": [
+            ("Can Google Trends show data for The Woodlands or Katy specifically?",
+             "Not as a filter. The smallest location you can choose in the United States is a metro, and The Woodlands, Katy, Conroe and Sugar Land all fall inside the Houston metro. Below the map, Trends sometimes lists individual cities when they have enough searches, but smaller suburbs often do not appear. For town-level detail, use Search Console, Google Ads location reports and your own call records."),
+            ("Does Google Trends show actual search volume?",
+             "No. Google Trends samples searches, divides them by total searches in that place and time, and scales the result from 0 to 100, where 100 is the peak interest in that chart. It shows relative interest and shape over time, not counts. For estimated monthly search volume, use Google Ads Keyword Planner, which requires a Google Ads account with billing set up."),
+            ("What does Breakout mean in Google Trends?",
+             "Breakout appears in the Rising list of associated searches when interest in a query grew by 5,000% or more compared with the previous period of the same length. It usually means a new or suddenly popular search, often tied to news, a product launch or an event like a storm. Breakout terms can fade fast, so confirm with a longer time range."),
+            ("How many terms can you compare in Google Trends?",
+             "On the new Explore page, you can compare up to eight groups of terms, with up to 50 terms in each group. The classic Explore page, which Google is retiring, allows five groups of up to 25 terms. Each group can have its own location and time range, which is useful for comparing Houston with another metro on one chart."),
+            ("Is Google Trends free for businesses?",
+             "Yes. Google Trends is free to use, and basic exploring does not require a paid account. Google has been rolling out a redesigned Explore page with Gemini features, and signed-out visitors may be asked to sign in with a Google account. There is no paid tier for the main tool. Its limits are in the data itself: relative interest, not search volume."),
+        ],
+        "figures": {
+            "scale": {
+                "type": "stats",
+                "title": "Reading the Google Trends numbers",
+                "stats": [["0-100", "scale; 100 is the peak in that one chart"], ["8", "groups you can compare on the new Explore page"], ["5,000%", "growth that earns a Breakout label"], ["2x", "rising queries shown since January 2026"]],
+                "note": "Sources: Google Trends Help and Google’s January 2026 blog post",
+                "alt": "Stats explaining the Google Trends scale and features for businesses in Houston and The Woodlands",
+                "caption": "Every chart has its own 100. Compare shapes within a chart, not numbers across charts.",
+            },
+            "walk": {
+                "type": "steps",
+                "title": "Your first Google Trends search",
+                "sub": "About five minutes on trends.google.com",
+                "steps": [["Open Explore", "Type your service. Choose the topic for the big picture or the exact term for wording."], ["Set location", "United States, then Texas, then the Houston metro."], ["Set time", "Past 5 years for seasons; past 90 days for what’s happening now."], ["Compare", "Add other wordings, or the same term in another metro."], ["Scroll down", "Associated searches: Top, Rising and Breakout."], ["Save it", "Bookmark the URL with your settings for next year."]],
+                "alt": "Six steps to use Google Trends for a business in Houston and The Woodlands",
+                "caption": "Bookmarking the chart is the step that turns a one-off look into a habit.",
+            },
+            "metro": {
+                "type": "map",
+                "title": "The Houston metro in Google Trends",
+                "sub": "One bucket covers the city, the suburbs and the coast",
+                "highlight": ["The Woodlands", "Conroe", "Katy", "Sugar Land", "Pearland", "Kingwood", "Cypress", "League City"],
+                "alt": "Map of the Houston metro area in Google Trends, including The Woodlands, Conroe, Katy and Sugar Land",
+                "caption": "You can’t split The Woodlands from Pearland in Trends. Your own call data can.",
+            },
+            "season": {
+                "type": "columns",
+                "title": "What a seasonal pattern looks like",
+                "sub": "Interest in an AC repair term in the Houston metro, by month",
+                "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "values": [22, 24, 35, 50, 72, 90, 100, 96, 70, 45, 28, 22],
+                "highlight": [2, 3],
+                "y_label": "Relative interest",
+                "note": "Illustrative example, not Google Trends data. Run your own search.",
+                "alt": "Illustrative column chart of seasonal search interest for AC repair in Houston and The Woodlands",
+                "caption": "The highlighted months are the climb. That’s when the ads should already be running.",
+            },
+            "wording": {
+                "type": "bars",
+                "title": "Comparing ways to say the same thing",
+                "sub": "Average relative interest over 12 months, Houston metro",
+                "items": [["roof repair", 100, "Highest"], ["roof leak", 70, "Middle"], ["roofer", 55, "Middle"], ["roofing contractor", 25, "Low"]],
+                "highlight": [0],
+                "note": "Illustrative example, not Google Trends data",
+                "alt": "Illustrative bar chart comparing roofing search terms in Google Trends for Houston and The Woodlands",
+                "caption": "Lead with the top phrase in headlines. Keep the others in your page copy.",
+            },
+            "vskwp": {
+                "type": "compare",
+                "title": "Google Trends vs. Keyword Planner",
+                "neutral": True,
+                "left": {"title": "Google Trends", "items": ["Relative interest, 0 to 100", "Five-plus years of seasonality", "Rising and Breakout searches", "Free, no billing setup", "Metro is the smallest area"]},
+                "right": {"title": "Keyword Planner", "items": ["Estimated monthly volume", "Bid estimates for ads", "Keyword ideas from a URL", "Needs Google Ads with billing", "Can target by city or radius"]},
+                "alt": "Comparison of Google Trends and Google Keyword Planner for businesses in Houston and The Woodlands",
+                "caption": "Use Trends to choose when and which words. Use Keyword Planner to see how many.",
+            },
+            "mistakes": {
+                "type": "checklist",
+                "title": "Misreads to avoid",
+                "sub": "Each one leads to a bad budget decision",
+                "items": ["Treating 100 as a search count", "Comparing numbers across two charts", "Reading one-year noise as a trend", "Using all of the U.S. for a local business", "Trusting a Breakout without a longer range", "Forgetting news and storms cause spikes", "Skipping volume checks before you spend"],
+                "alt": "Checklist of common Google Trends mistakes for small businesses in Houston and The Woodlands",
+                "caption": "Most of these come from forgetting that the scale resets for every chart.",
             },
         },
     },

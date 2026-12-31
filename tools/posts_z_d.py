@@ -38,6 +38,8 @@ SRC = {
     "ecfr465": A("https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465", "16 CFR Part 465"),
     "ftcfaq": A("https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking", "the FTC’s Endorsement Guides FAQ"),
     "guides2023": A("https://www.federalregister.gov/documents/2023/07/26/2023-14795/guides-concerning-the-use-of-endorsements-and-testimonials-in-advertising", "the 2023 revised Endorsement Guides"),
+    "titlelink": A("https://developers.google.com/search/docs/appearance/title-link", "Google’s Search Central documentation"),
+    "gbpposts": A("https://support.google.com/business/answer/7342169?hl=en", "Google’s help page on Business Profile posts"),
     # brand story post
     "storybrand": A("https://storybrand.com/", "StoryBrand"),
     "spine": A("https://www.wunc.org/2026-06-23/meet-the-creator-of-the-story-spine-an-8-sentence-tool-to-create-and-analyze-stories", "NPR’s interview with Kenn Adams"),
@@ -78,8 +80,8 @@ POSTS = [
         "related": ["how-to-get-video-testimonials", "social-proof-reviews-testimonials", "b2b-marketing-houston-energy-industrial"],
         "sections": [
             (None, f"""<p>Most case studies lose the sale in the first paragraph, because the first paragraph is about the vendor. “Founded in 2009, Acme Services is a leading provider of…” The buyer you’re trying to win doesn’t care yet. They want to know if somebody like them, with a problem like theirs, came out better.</p>
-<p><b>The short answer:</b> to write a customer case study that wins clients, pick a customer who looks like the buyers you want, get their written permission, interview them for 30 to 45 minutes about the before, the decision and the after, and write it in five parts: the customer, the problem, why they chose you, what you did, and the results in their own words.</p>
-<p>That’s the whole method. The rest of this page is the detail: a template you can copy, the interview questions we’d use, the federal rules on testimonials, and a fully worked example for an invented Houston B2B company so you can see the finished thing.</p>
+<p><b>The short answer:</b> pick a customer who looks like the buyers you want, get written permission, interview them for 30 to 45 minutes about the before, the decision and the after, then write it in five parts: the customer, the problem, why they chose you, what you did, and the results in their own words.</p>
+<p>That’s the whole method. The rest of this page is the detail: a template you can copy, the interview questions we’d use, the federal rules on testimonials, and a fully worked example for an invented B2B company in The Woodlands, so you can see the finished thing before you write your own.</p>
 <!--fig:process-->"""),
 
             ("What should a customer case study include?", f"""<p>Five sections and a headline. Keep the whole thing between 600 and 1,200 words for a web page. Longer than that and the people who most need to read it (a facilities director in Katy reading on a phone between meetings, say) won’t finish.</p>
@@ -95,7 +97,7 @@ POSTS = [
 <tr><td>Next step</td><td>One line on how a reader in the same spot can reach you</td><td>One line</td><td>Three different calls to action</td></tr>
 </tbody></table></div>
 <p>The snapshot box earns its space. Most readers skim it, decide whether the customer resembles them, and only then read the story. If you serve both a 12-person dental office in Tomball and a 400-employee plant on the Ship Channel, say which one this is, up top.</p>
-<p>And write the headline as a result. “How a Conroe property manager cut tenant complaints in half” beats “Case study: Meridian Properties,” both for the reader and for Google, which treats the headline as the page’s title unless you tell it otherwise.</p>"""),
+<p>And write the headline as a result. “How a Conroe property manager cut tenant complaints in half” beats “Case study: Meridian Properties,” both for the reader and for Google, which looks at a page’s main visible headline (along with the title tag and headings) when it writes the clickable title in search results, per {SRC['titlelink']}.</p>"""),
 
             ("Which customer should you pick for a case study?", f"""<p>Not your biggest client. Not your happiest one either, necessarily. Pick the customer who most resembles the next ten customers you want.</p>
 <!--fig:pick-->
@@ -159,7 +161,7 @@ POSTS = [
 <li><b>In the sales follow-up.</b> The email you send after a first meeting, with one case study that matches their situation. Not a link to all of them.</li>
 <li><b>In proposals,</b> as a one-page PDF version of the snapshot and the results.</li>
 <li><b>On LinkedIn,</b> as a post from the owner in their own voice, and later as a retargeting ad to people who visited your site. Our guide to {L('/blog/linkedin-ads-b2b-houston/', 'LinkedIn ads for Houston B2B companies')} has the setup.</li>
-<li><b>As a Google Business Profile update,</b> short, with a photo you have permission to use, linking to the full page.</li>
+<li><b>As a Google Business Profile update,</b> short, with a photo you have permission to use and a “Learn more” button to the full page. Updates can carry a description, photo or video and an action button with a link, per {SRC['gbpposts']}. Buyers searching your name from an office park in The Woodlands or Katy see it right on your profile.</li>
 <li><b>As a video,</b> if the customer is willing. A 60-second clip of the client saying the line from question 21 is worth more than the whole written piece to some buyers. Our post on {L('/blog/how-to-get-video-testimonials/', 'getting video testimonials')} covers the shoot.</li>
 </ul>
 <p>Case studies sit at the top of the proof pile, above star ratings and short testimonials, which we cover in {L('/blog/social-proof-reviews-testimonials/', 'our guide to social proof')}. They take more work, which is why fewer of your competitors have them. For industrial and energy-sector firms around Houston, where deals are slow and committees are big, a good case study often does more than any ad. Our {L('/blog/b2b-marketing-houston-energy-industrial/', 'B2B marketing guide for Houston energy and industrial companies')} goes into that buying process. You can see how we present our own work on the {L('/case-studies/', 'First Byte case studies page')}.</p>
@@ -292,7 +294,7 @@ POSTS = [
 <li><b>Google Ads headline (30 characters max):</b> “Upfront AC Repair Pricing”</li>
 <li><b>Truck wrap:</b> “Quoted first. Every time.”</li>
 </ul>
-<p>Note what’s missing: “passion,” “excellence,” “quality service.” Every HVAC company in Houston says those, which means none of them do anything.</p>"""),
+<p>Note what’s missing: “passion,” “excellence,” “quality service.” Nearly every HVAC company in Houston says those, which is why they do nothing for you.</p>"""),
 
             ("Example 2: a pilates studio in The Woodlands (customer as hero)", f"""<p>Now say you own a reformer pilates studio near Hughes Landing. Your customers are mostly women in their 40s and 50s, many of them nervous about walking into a class full of people who already know the machines.</p>
 <p>The owner’s story here is weaker than the customer’s. So flip it, and fill in the customer-as-hero shape:</p>
@@ -330,7 +332,7 @@ POSTS = [
 <tr><td>Homepage</td><td>A headline and two lines</td><td>Who you help and what changes</td><td>Lead with the customer, not your founding year</td></tr>
 <tr><td>Google Business Profile description</td><td>750 characters</td><td>Who, where, what, and your proof points</td><td>No links; no focus on promotions or prices</td></tr>
 <tr><td>Google search ads</td><td>30-character headlines, 90-character descriptions</td><td>The one-line promise</td><td>Up to 15 headlines and 4 descriptions per ad</td></tr>
-<tr><td>Meta and Instagram ads</td><td>Two to three sentences shown before “more”</td><td>Customer problem and the change</td><td>Hook in the first line</td></tr>
+<tr><td>Meta and Instagram ads</td><td>Short is safer; long text gets cut off</td><td>Customer problem and the change</td><td>Put the hook in the first line</td></tr>
 <tr><td>Instagram bio</td><td>One short line plus a link</td><td>Who you help, where</td><td>Name the town</td></tr>
 <tr><td>Hiring page</td><td>A page</td><td>How you work and what you refuse to do</td><td>Good hires read this closely</td></tr>
 <tr><td>Trucks, signs, uniforms</td><td>Three to six words</td><td>The one line</td><td>Readable at 40 miles an hour</td></tr>
@@ -342,7 +344,7 @@ POSTS = [
 <p>No link, no “20% off this month,” no keyword list. The story is in the second sentence, and the proof follows it. Our guide on {L('/blog/how-to-write-a-business-description/', 'how to write a business description')} has the full template for Google, Apple and Bing. And our post on {L('/blog/website-copy-that-sells/', 'website copy that sells')} covers the About and homepage versions.</p>
 <!--fig:cascade-->"""),
 
-            ("Brand story myths we’d skip", f"""<p><b>“You need a dramatic origin.”</b> You need a reason. Plenty of the best local brands in Houston have origin stories that amount to “I was good at this and saw an opening.” That’s fine. Tell customers what you do differently and prove it.</p>
+            ("Brand story myths we’d skip", f"""<p><b>“You need a dramatic origin.”</b> You need a reason. Plenty of good local businesses in Houston have origin stories that amount to “I was good at this and saw an opening.” That’s fine. Tell customers what you do differently and prove it.</p>
 <p><b>“Your story is your About page.”</b> The About page is where the long version lives. Most customers never click it. The story has to show up in the ad, the Google profile and the first line of the homepage, or most people never meet it.</p>
 <p><b>“Storytelling means emotional ads.”</b> Some of the best brand stories are dry. “The price at the door is the price you pay” has no music and no slow motion. It works because it’s specific and it’s a promise.</p>
 <p><b>“Longer stories build more trust.”</b> Specific stories build trust. One true detail (a 4 a.m. bake, a tablet quote, a private intro session) beats three paragraphs of values.</p>
@@ -404,7 +406,7 @@ POSTS = [
                 "type": "bars",
                 "title": "How much room each channel gives your story",
                 "sub": "Maximum characters per field",
-                "items": [["Google Business Profile description", 750, "750"], ["Search ad description", 90, "90"], ["Search ad headline", 30, "30"]],
+                "items": [["Business Profile description", 750, "750"], ["Search ad description", 90, "90"], ["Search ad headline", 30, "30"]],
                 "highlight": [0],
                 "note": "Sources: Google Business Profile help; Google Ads help on responsive search ads",
                 "alt": "Bar chart of character limits for brand story copy on Google Business Profile and Google Ads for Houston businesses",
@@ -444,8 +446,8 @@ POSTS = [
         "sections": [
             (None, f"""<p>Picture a pool service in Cypress with about 200 weekly accounts. In October, eleven customers cancel. The owner assumes it’s the season. Some of it is. But if anyone had asked, four of them would have said the same thing: the tech changed three times since spring and nobody told them.</p>
 <p>That’s what a feedback survey is for. Not a score to frame on the wall, but the reason behind the cancellations you were about to blame on the weather.</p>
-<p><b>The short answer:</b> a good small-business customer survey has two or three questions: one score (Net Promoter Score or a satisfaction rating), one “why,” and one optional “what should we fix.” Send it within a day or two of the job or purchase, read every answer, call back unhappy customers within a business day, and ask every customer for a public review separately, never only the happy ones.</p>
-<p>Below: a question bank with the standard definitions, timing by business type, free tool options with their real limits, and how feedback feeds your reviews and marketing without breaking Google’s rules.</p>"""),
+<p><b>The short answer:</b> ask two or three questions: one score (Net Promoter Score or a satisfaction rating), one “why,” and an optional “what should we fix.” Send it within a day or two of the job, read every answer, call unhappy customers back within a business day, and ask every customer for a public review separately, never only the happy ones.</p>
+<p>Below: a question bank with the standard definitions, timing by business type, free tool options with their real limits, and how feedback feeds your reviews and marketing without breaking Google’s rules. The examples are set around Houston, but the method works for any local business.</p>"""),
 
             ("What should you ask in a customer feedback survey?", f"""<p>Pick one score question. Add one open question that asks why. Stop there, or add one more question you’ll actually act on. Every extra question costs you responses, and in our experience the third open-ended question is where most people quit.</p>
 <p>The three standard score questions, with their usual wording:</p>
@@ -457,7 +459,7 @@ POSTS = [
 <tr><td>Customer effort (CES)</td><td>“How easy was it to [book, get your question answered, get the problem fixed]?”</td><td>Usually 1 to 5 or 1 to 7, very difficult to very easy</td><td>Friction in a specific process</td></tr>
 </tbody></table></div>
 <p>NPS comes from Fred Reichheld and Bain &amp; Company, introduced in {SRC['hbrnps']}; the wording and scoring above are from {SRC['bain']}. The CSAT wording and scale follow {SRC['csat']}. The effort idea comes from {SRC['hbrces']} that argued reducing customer effort builds more loyalty than trying to delight people; the exact effort wording varies, so the version above is ours.</p>
-<p>Which one? For most local service businesses, use CSAT after each job and NPS once or twice a year to your whole customer list. CSAT tells you about Tuesday’s install in Magnolia. NPS tells you whether people would put their name behind you to a neighbor, which, for a business that lives on referrals, is the number that matters most.</p>
+<p>Which one? For most Houston-area service businesses, use CSAT after each job and NPS once or twice a year to your whole customer list. CSAT tells you about Tuesday’s install in Magnolia. NPS tells you whether people would put their name behind you to a neighbor, which, for a business that lives on referrals, is the number that matters most.</p>
 <!--fig:nps-->"""),
 
             ("Open-ended questions worth asking", f"""<p>The score tells you something moved. The open answer tells you what. Choose one or two from this bank, depending on what you need to learn.</p>
@@ -504,14 +506,14 @@ POSTS = [
 <thead><tr><th>Tool</th><th>Free option</th><th>Good for</th><th>Paid starts at</th></tr></thead>
 <tbody>
 <tr><td>Google Forms</td><td>Free for personal Google accounts; responses can go straight to Google Sheets</td><td>The simplest option if you already use Gmail or Sheets</td><td>Included in Google Workspace plans</td></tr>
-<tr><td>Microsoft Forms</td><td>Sign in with a Microsoft account (Outlook.com, Hotmail) or work account; has a built-in Net Promoter Score question type</td><td>Microsoft 365 shops; easy NPS</td><td>Included in Microsoft 365 plans</td></tr>
+<tr><td>Microsoft Forms</td><td>Sign in with a personal Microsoft account (Outlook.com, Hotmail) or a work account; has a built-in Net Promoter Score question type</td><td>Microsoft 365 shops; easy NPS</td><td>Included in Microsoft 365 plans</td></tr>
 <tr><td>Tally</td><td>Unlimited forms and submissions under fair-use limits</td><td>Nicer-looking forms with logic, at no cost</td><td>Pro, $24/month</td></tr>
 <tr><td>Jotform</td><td>5 forms and 100 submissions a month</td><td>Small volume; lots of templates</td><td>Bronze, $34/month billed yearly</td></tr>
-<tr><td>Typeform</td><td>10 responses a month</td><td>Testing a survey before you pay</td><td>Basic, $28/month billed yearly</td></tr>
+<tr><td>Typeform</td><td>10 responses a month</td><td>Testing a survey before you pay</td><td>Basic plan; check the page, which listed two different prices when we looked</td></tr>
 <tr><td>SurveyMonkey</td><td>Basic plan shows a limited number of responses per survey</td><td>Familiar brand, strong reporting on paid plans</td><td>Team Advantage, $30/user/month, 3-user minimum</td></tr>
 </tbody></table></div>
 <p>Sources: {SRC['gforms']}, {SRC['msforms']}, {SRC['tally']}, {SRC['jotform']}, {SRC['typeform']} and {SRC['smonkey']}.</p>
-<p>Many field-service and booking platforms (Housecall Pro, ServiceTitan, Jobber, Mindbody, most dental practice software) also send post-visit surveys. If yours does, use it: the response lands next to the customer record, which makes the follow-up easier. Wherever responses go, they should end up in one place you look at weekly. A {L('/blog/crm-for-small-business/', 'basic CRM')} is the natural home.</p>"""),
+<p>Many field-service, booking and practice-management platforms have a feedback or review-request feature built in. Check yours before adding another tool. If it has one, use it: the response lands next to the customer record, which makes the follow-up easier. Wherever responses go, they should end up in one place you look at weekly. A {L('/blog/crm-for-small-business/', 'basic CRM')} is the natural home.</p>"""),
 
             ("Can you use a survey to get more Google reviews?", f"""<p>Yes, but not the way a lot of review software used to work. The old trick, called review gating, sends a survey first, then shows the Google review link only to people who scored you a 4 or 5 and routes everyone else to a private complaint form. Don’t do it.</p>
 <p>Google’s own policy is blunt. Merchants may not “discourage or prohibit negative reviews, or selectively solicit positive reviews from customers,” per {SRC['mapspolicy']}. The FTC says the same thing in its own terms: asking only customers you expect to be happy is misleading if it substantially skews how favorable your reviews look, per {SRC['ftcfaq']}. Its rule on reviews and testimonials doesn’t ban gating by name, but {SRC['ftc465qa']} notes the practice can still violate the FTC Act.</p>
