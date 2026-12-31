@@ -428,4 +428,187 @@ POSTS = [
             },
         },
     },
+
+    # ------------------------------------------------------------------ post 3: feedback surveys
+    {
+        "slug": "customer-feedback-surveys-small-business",
+        "title": "Customer Feedback Surveys for Small Businesses: What to Ask and What to Do With the Answers",
+        "seo_title": "Customer Feedback Surveys for Small Businesses",
+        "desc": "What to ask in a small business customer survey (NPS, CSAT, open-ended), when to send it, free tools, and how to use answers without breaking Google’s rules.",
+        "category": "Strategy",
+        "icons": ["Google Business Profile", "Google", "Google Analytics"],
+        "art": "b6",
+        "hero": "stars",
+        "hero_alt": "Illustration of review stars for customer feedback surveys for small businesses in Houston and The Woodlands",
+        "related": ["how-to-get-repeat-customers", "complete-guide-google-reviews", "how-to-respond-to-negative-reviews"],
+        "sections": [
+            (None, f"""<p>Picture a pool service in Cypress with about 200 weekly accounts. In October, eleven customers cancel. The owner assumes it’s the season. Some of it is. But if anyone had asked, four of them would have said the same thing: the tech changed three times since spring and nobody told them.</p>
+<p>That’s what a feedback survey is for. Not a score to frame on the wall, but the reason behind the cancellations you were about to blame on the weather.</p>
+<p><b>The short answer:</b> a good small-business customer survey has two or three questions: one score (Net Promoter Score or a satisfaction rating), one “why,” and one optional “what should we fix.” Send it within a day or two of the job or purchase, read every answer, call back unhappy customers within a business day, and ask every customer for a public review separately, never only the happy ones.</p>
+<p>Below: a question bank with the standard definitions, timing by business type, free tool options with their real limits, and how feedback feeds your reviews and marketing without breaking Google’s rules.</p>"""),
+
+            ("What should you ask in a customer feedback survey?", f"""<p>Pick one score question. Add one open question that asks why. Stop there, or add one more question you’ll actually act on. Every extra question costs you responses, and in our experience the third open-ended question is where most people quit.</p>
+<p>The three standard score questions, with their usual wording:</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>Metric</th><th>Question</th><th>Scale</th><th>What it tells you</th></tr></thead>
+<tbody>
+<tr><td>Net Promoter Score (NPS)</td><td>“How likely are you to recommend us to a friend or colleague?”</td><td>0 to 10</td><td>Loyalty and referral potential overall</td></tr>
+<tr><td>Customer satisfaction (CSAT)</td><td>“How would you rate your overall satisfaction with the service you received?”</td><td>1 to 5, very unsatisfied to very satisfied</td><td>How a specific job, visit or purchase went</td></tr>
+<tr><td>Customer effort (CES)</td><td>“How easy was it to [book, get your question answered, get the problem fixed]?”</td><td>Usually 1 to 5 or 1 to 7, very difficult to very easy</td><td>Friction in a specific process</td></tr>
+</tbody></table></div>
+<p>NPS comes from Fred Reichheld and Bain &amp; Company, introduced in {SRC['hbrnps']}; the wording and scoring above are from {SRC['bain']}. The CSAT wording and scale follow {SRC['csat']}. The effort idea comes from {SRC['hbrces']} that argued reducing customer effort builds more loyalty than trying to delight people; the exact effort wording varies, so the version above is ours.</p>
+<p>Which one? For most local service businesses, use CSAT after each job and NPS once or twice a year to your whole customer list. CSAT tells you about Tuesday’s install in Magnolia. NPS tells you whether people would put their name behind you to a neighbor, which, for a business that lives on referrals, is the number that matters most.</p>
+<!--fig:nps-->"""),
+
+            ("Open-ended questions worth asking", f"""<p>The score tells you something moved. The open answer tells you what. Choose one or two from this bank, depending on what you need to learn.</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>Goal</th><th>Question</th></tr></thead>
+<tbody>
+<tr><td>Understand the score</td><td>What’s the main reason for your score?</td></tr>
+<tr><td>Find fixes</td><td>What’s one thing we could have done better?</td></tr>
+<tr><td>Find what to keep</td><td>What almost made you choose someone else?<br>What made you pick us in the first place?</td></tr>
+<tr><td>Find marketing language</td><td>How would you describe us to a friend?<br>What were you worried about before we started?</td></tr>
+<tr><td>Find where leads come from</td><td>How did you first hear about us?</td></tr>
+<tr><td>Find new services</td><td>Is there anything you wish we also did?</td></tr>
+<tr><td>Check a specific process</td><td>Was anything about scheduling, pricing or the invoice confusing?</td></tr>
+<tr><td>Spot churn early</td><td>Is there anything that would make you stop using us?</td></tr>
+<tr><td>Permission</td><td>May we quote your answer on our website? (yes/no, with name or first name only)</td></tr>
+</tbody></table></div>
+<p>Don’t ask questions you could answer from your own records (“When was your service?”), and don’t ask for a rating on every single thing you do. A 12-row grid of “rate our punctuality, cleanliness, courtesy…” gets you a column of 5s from people clicking through to the end.</p>
+<!--fig:rules-->"""),
+
+            ("How do you calculate NPS and CSAT?", f"""<p>NPS sorts people into three groups: promoters (9 or 10), passives (7 or 8) and detractors (0 to 6). Your score is the percentage of promoters minus the percentage of detractors, per {SRC['bain']}. Passives count in the total but don’t add or subtract. Because it’s one percentage minus another, NPS runs from -100 to +100.</p>
+<p>A worked example with made-up numbers. Say a Pearland dental office gets 50 responses in a quarter: 30 promoters, 12 passives, 8 detractors. That’s 60% promoters and 16% detractors, so the NPS is 44.</p>
+<!--fig:calc-->
+<p>CSAT is simpler: the share of responses that are a 4 or 5 on the 1-to-5 scale, per {SRC['csat']}. If 46 of 50 customers pick 4 or 5, CSAT is 92%.</p>
+<p>Two warnings about the numbers. First, small samples swing hard. With 20 responses, two people changing their minds moves NPS by 10 points. Watch the trend over a few quarters, not the month. Second, don’t compare your score to national benchmarks you find online. Different industries, survey methods and timing make those comparisons close to meaningless for a single Houston business. Compare yourself to yourself.</p>"""),
+
+            ("When should you send a customer feedback survey?", f"""<p>Soon. The best time is when the experience is still fresh and before the customer has a reason to be annoyed by your follow-ups. For most businesses that’s within 24 to 48 hours. Here’s how we’d time it by business type:</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>Business type</th><th>Per-job survey (CSAT)</th><th>Relationship survey (NPS)</th></tr></thead>
+<tbody>
+<tr><td>HVAC, plumbing, electrical</td><td>Same evening or next morning after the job</td><td>Once a year, before maintenance-plan renewals</td></tr>
+<tr><td>Installs and remodels</td><td>At completion, then a short check at 30 to 60 days</td><td>Once a year to past customers</td></tr>
+<tr><td>Restaurants</td><td>QR code on the receipt; for online orders, an email within a few hours</td><td>Twice a year to your email list</td></tr>
+<tr><td>Dental and medical</td><td>Within a day of the visit, through a HIPAA-appropriate tool</td><td>Once a year</td></tr>
+<tr><td>Gyms and studios</td><td>After the first visit and at day 30</td><td>Twice a year to members</td></tr>
+<tr><td>Retail and ecommerce</td><td>A few days after delivery or pickup</td><td>Once or twice a year</td></tr>
+<tr><td>B2B and professional services</td><td>After each milestone or project</td><td>Quarterly or twice a year, by phone for top accounts</td></tr>
+</tbody></table></div>
+<!--fig:timing-->
+<p>Houston adds a few timing quirks. Don’t send surveys during a hurricane, a freeze or a citywide power outage; nobody in Kingwood wants a satisfaction survey while they’re waiting on CenterPoint. HVAC and pool companies should expect fewer and angrier responses during the July and August crunch, when wait times stretch. That isn’t noise. It’s a record of where your capacity broke, and it’s useful when you plan next summer’s hiring.</p>
+<p>Healthcare practices: a survey tied to a patient visit involves patient information, so check the tool and the wording against our post on {L('/blog/hipaa-compliant-marketing-healthcare-houston/', 'HIPAA-compliant marketing')} before you send anything. And if you’re sending by text message, consent rules apply; our guide to {L('/blog/sms-marketing-small-business-texas-rules/', 'SMS marketing rules in Texas')} covers them.</p>"""),
+
+            ("Which survey tool should a small business use?", f"""<p>For a survey of two or three questions, free tools are plenty. The limits below are from each company’s own page as of late December 2026; they change, so check before you commit.</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>Tool</th><th>Free option</th><th>Good for</th><th>Paid starts at</th></tr></thead>
+<tbody>
+<tr><td>Google Forms</td><td>Free for personal Google accounts; responses can go straight to Google Sheets</td><td>The simplest option if you already use Gmail or Sheets</td><td>Included in Google Workspace plans</td></tr>
+<tr><td>Microsoft Forms</td><td>Sign in with a Microsoft account (Outlook.com, Hotmail) or work account; has a built-in Net Promoter Score question type</td><td>Microsoft 365 shops; easy NPS</td><td>Included in Microsoft 365 plans</td></tr>
+<tr><td>Tally</td><td>Unlimited forms and submissions under fair-use limits</td><td>Nicer-looking forms with logic, at no cost</td><td>Pro, $24/month</td></tr>
+<tr><td>Jotform</td><td>5 forms and 100 submissions a month</td><td>Small volume; lots of templates</td><td>Bronze, $34/month billed yearly</td></tr>
+<tr><td>Typeform</td><td>10 responses a month</td><td>Testing a survey before you pay</td><td>Basic, $28/month billed yearly</td></tr>
+<tr><td>SurveyMonkey</td><td>Basic plan shows a limited number of responses per survey</td><td>Familiar brand, strong reporting on paid plans</td><td>Team Advantage, $30/user/month, 3-user minimum</td></tr>
+</tbody></table></div>
+<p>Sources: {SRC['gforms']}, {SRC['msforms']}, {SRC['tally']}, {SRC['jotform']}, {SRC['typeform']} and {SRC['smonkey']}.</p>
+<p>Many field-service and booking platforms (Housecall Pro, ServiceTitan, Jobber, Mindbody, most dental practice software) also send post-visit surveys. If yours does, use it: the response lands next to the customer record, which makes the follow-up easier. Wherever responses go, they should end up in one place you look at weekly. A {L('/blog/crm-for-small-business/', 'basic CRM')} is the natural home.</p>"""),
+
+            ("Can you use a survey to get more Google reviews?", f"""<p>Yes, but not the way a lot of review software used to work. The old trick, called review gating, sends a survey first, then shows the Google review link only to people who scored you a 4 or 5 and routes everyone else to a private complaint form. Don’t do it.</p>
+<p>Google’s own policy is blunt. Merchants may not “discourage or prohibit negative reviews, or selectively solicit positive reviews from customers,” per {SRC['mapspolicy']}. The FTC says the same thing in its own terms: asking only customers you expect to be happy is misleading if it substantially skews how favorable your reviews look, per {SRC['ftcfaq']}. Its rule on reviews and testimonials doesn’t ban gating by name, but {SRC['ftc465qa']} notes the practice can still violate the FTC Act.</p>
+<!--fig:gating-->
+<p>What works, and stays inside the rules:</p>
+<ul>
+<li><b>Ask everyone for a review,</b> on its own, not conditioned on a survey score. Same message to every customer.</li>
+<li><b>Run the survey separately,</b> or put the review link on the thank-you screen for everyone who finishes it, whatever they scored.</li>
+<li><b>Never offer anything for a review.</b> Google treats discounts or free goods in exchange for reviews as fake engagement and strictly prohibits it, per {SRC['gbpreview']}. If you offer a drawing for completing your private survey, keep it completely separate from any review request, and never word it as a reward for a review.</li>
+<li><b>Use Google’s own link.</b> In your Business Profile, choose Read reviews, then Get more reviews, and copy the link or download the QR code. Google notes the QR code can only be generated from a computer browser, per {SRC['gbplink']}.</li>
+</ul>
+<p>The survey still helps your reviews, just legitimately. You catch problems before they become one-star reviews, because the unhappy customer already had a place to be heard and got a call back. Our {L('/blog/complete-guide-google-reviews/', 'complete guide to Google reviews')} covers the ask itself, and {L('/blog/fake-reviews-rule-local-businesses/', 'our post on the FTC’s fake review rule')} covers the federal side in detail.</p>"""),
+
+            ("What should you do with the answers?", f"""<p>Here’s where most surveys die. The responses pile up in a spreadsheet and nobody opens it after March. A simple routine fixes that.</p>
+<!--fig:loop-->
+<p><b>Same day or next business day:</b> call or personally email every detractor or anyone who scored 1 or 2 on CSAT. Not a template. Ask what happened, fix it if you can, and say what you changed. Some of them will update a review they already posted, on their own; don’t ask them to (the FTC flags pressuring unhappy customers to change reviews as potentially misleading). If they’ve already posted publicly, our post on {L('/blog/how-to-respond-to-negative-reviews/', 'responding to negative reviews')} has the wording.</p>
+<p><b>Monthly:</b> read every open answer and tag it with a theme: scheduling, price, communication, quality, a specific staff member. Count the tags. The top theme is your next fix. In the pool-service picture from the top of this post, “tech keeps changing” would have shown up as a theme in May.</p>
+<p><b>Quarterly:</b> look at the trend in your score and decide on one operational change and one marketing change.</p>
+<p>The marketing side is where feedback pays twice:</p>
+<ul>
+<li><b>Ad and website copy.</b> Customers describe you in words you’d never think to use. If five people say “they actually showed up when they said they would,” that line belongs in your Google Ads and on your homepage. Our guide to {L('/blog/how-to-write-google-ads-that-get-clicks/', 'writing Google Ads that get clicks')} shows where it fits.</li>
+<li><b>Testimonials.</b> With the customer’s permission (the yes/no question in the bank above), a strong open answer can go on your site word for word. Don’t edit it into something they didn’t say.</li>
+<li><b>Case studies.</b> Your most detailed promoters are your best case-study candidates. Our guide on {L('/blog/how-to-write-a-customer-case-study/', 'writing a customer case study')} picks up from there.</li>
+<li><b>Lead sources.</b> “How did you first hear about us?” answers are often more honest than your analytics, especially for word of mouth and Nextdoor.</li>
+<li><b>Repeat business.</b> Passives are your best retention list. A 7 or 8 is someone who might leave for a slightly better offer; a check-in call or a maintenance-plan reminder keeps them. Our post on {L('/blog/how-to-get-repeat-customers/', 'getting repeat customers')} has more ways to bring them back.</li>
+</ul>
+<p>All of this flows into {L('/blog/social-proof-reviews-testimonials/', 'the social proof on your site')}: more honest reviews, better testimonials, and copy that sounds like your customers instead of like a marketing agency.</p>"""),
+
+            ("How many responses do you need before the results mean anything?", f"""<p>For spotting problems, one is enough. A single customer in Humble saying the invoice didn’t match the quote is worth a phone call today. For trusting a score, you want enough responses that one or two people don’t swing it. In our experience that means at least 30 to 50 per period before you read much into an NPS or CSAT change, and for many small businesses that means looking quarterly, not monthly.</p>
+<p>If your volume is low (a remodeler in The Woodlands doing 25 jobs a year, say), skip the scores and call every customer at completion with the same three questions. You’ll learn more from 25 conversations than from 25 numbers.</p>
+<p>We help Houston and The Woodlands businesses turn what customers say into ads, landing pages and review programs through our {L('/services/search-marketing/', 'search marketing')} and {L('/services/web-design-seo-pr/', 'web and SEO')} work. If you’ve got feedback piling up and leads that don’t match it, <a href="/contact/">get in touch</a> and tell us what your customers keep saying.</p>"""),
+        ],
+        "faq": [
+            ("What is a good Net Promoter Score for a small business?",
+             "Any positive score means you have more promoters than detractors, and many service businesses aim well above zero. But published benchmarks vary widely by industry, survey method and timing, so they rarely apply cleanly to one local business. The more useful comparison is your own score over time. Track it quarterly, with at least 30 to 50 responses per period, and focus on the reasons behind it."),
+            ("How many questions should a customer satisfaction survey have?",
+             "Two or three for most small businesses: one score question such as a 1-to-5 satisfaction rating or the 0-to-10 recommend question, one open question asking why, and an optional question about what to improve. Short surveys get more responses and more honest answers. Save longer surveys for occasional deep dives with your best customers, ideally by phone."),
+            ("Is review gating against Google’s rules?",
+             "Yes. Google’s Maps content policy says businesses may not discourage negative reviews or selectively solicit positive reviews, which is what review gating does when it only sends happy survey respondents to Google. The FTC has also said selective solicitation can be misleading if it skews how favorable reviews appear. Ask every customer for a review the same way, regardless of their survey answer."),
+            ("Can I offer a discount for filling out a customer survey?",
+             "A small incentive for completing a private feedback survey is generally fine, but keep it completely separate from any review request. Google prohibits offering discounts, free goods or services in exchange for reviews. If a survey incentive and a review link appear together, it can look like payment for a review. When in doubt, skip incentives; short surveys sent at the right time get responses anyway."),
+            ("What is the difference between CSAT and NPS?",
+             "CSAT measures satisfaction with a specific interaction, usually on a 1-to-5 scale, and is reported as the share of 4s and 5s. NPS asks how likely someone is to recommend you on a 0-to-10 scale and subtracts the percentage of detractors from the percentage of promoters. Use CSAT after individual jobs or visits and NPS once or twice a year for the overall relationship."),
+        ],
+        "figures": {
+            "nps": {
+                "type": "stats",
+                "title": "How NPS sorts your customers",
+                "stats": [["9-10", "Promoters: loyal, likely to refer"], ["7-8", "Passives: satisfied, could leave"], ["0-6", "Detractors: unhappy"], ["±100", "Range: % promoters minus % detractors"]],
+                "note": "Source: Bain & Company’s Net Promoter System",
+                "alt": "Net Promoter Score categories for customer feedback surveys at Houston and The Woodlands small businesses",
+                "caption": "Passives count in the total but don’t move the score. They’re still the customers most worth a check-in call.",
+            },
+            "rules": {
+                "type": "checklist",
+                "title": "Survey design rules we follow",
+                "sub": "For a per-job or per-visit survey",
+                "items": ["One score question, not three", "One open “why” question right after it", "Three questions total, at most", "Works on a phone with one thumb", "Sent within 24 to 48 hours", "No questions you can answer from your records", "Says who reads the answers", "Review link shown to everyone or no one"],
+                "alt": "Checklist of customer feedback survey design rules for small businesses in Houston and The Woodlands",
+                "caption": "Short surveys get honest answers. Long ones get a column of 5s.",
+            },
+            "calc": {
+                "type": "columns",
+                "title": "Worked example: calculating NPS",
+                "sub": "50 responses: 30 promoters, 12 passives, 8 detractors",
+                "labels": ["Promoters", "Passives", "Detractors"],
+                "values": [60, 24, 16],
+                "highlight": [0, 2],
+                "y_label": "Percent",
+                "note": "Illustrative example. 60% minus 16% = NPS of 44.",
+                "alt": "Column chart showing how to calculate Net Promoter Score for an invented Pearland dental office near Houston",
+                "caption": "Only the two highlighted bars count. A passive becoming a promoter raises the score as much as a detractor becoming a passive.",
+            },
+            "timing": {
+                "type": "steps",
+                "title": "Feedback sequence after a service call",
+                "sub": "For an HVAC, plumbing or pool company",
+                "steps": [["Job done", "Tech closes the ticket; customer gets a thank-you text or email."], ["Same evening", "Two-question survey: 1-to-5 rating, then “what’s the main reason?”"], ["Next morning", "Owner or manager reviews every 1 or 2 and calls back."], ["Day 2 or 3", "Separate review request, same message to every customer."], ["Monthly", "Tag open answers by theme; fix the top one."]],
+                "alt": "Timeline for sending customer feedback surveys after a service call for Houston and The Woodlands home service companies",
+                "caption": "The review request goes to everyone, on its own schedule, no matter what the survey said.",
+            },
+            "gating": {
+                "type": "compare",
+                "title": "Review gating vs. a clean review flow",
+                "left": {"title": "Review gating", "items": ["Survey first, review link only for 4s and 5s", "Unhappy customers routed to a private form", "Discount offered for leaving a review", "Asking detractors to delete their review", "Breaks Google’s policy"]},
+                "right": {"title": "Clean flow", "items": ["Same review request to every customer", "Survey kept separate, or link shown to all", "No incentives tied to reviews", "Fix the problem, let them decide", "Within Google and FTC guidance"]},
+                "alt": "Comparison of review gating and a compliant customer survey and review process for Houston and The Woodlands businesses",
+                "caption": "Gating used to be a feature of review software. Now it’s a policy violation.",
+            },
+            "loop": {
+                "type": "funnel",
+                "title": "Where survey answers should end up",
+                "stages": [["All responses", "Read weekly"], ["Low scores", "Called back in 1 day"], ["Themes", "Tagged monthly"], ["One fix", "Picked quarterly"], ["Marketing", "Copy, quotes, case studies"]],
+                "note": "Our working routine, not a standard",
+                "alt": "Funnel showing how customer feedback survey answers turn into fixes and marketing for Houston and The Woodlands businesses",
+                "caption": "Every stage narrows. If nothing reaches the bottom, the survey isn’t doing its job.",
+            },
+        },
+    },
 ]
