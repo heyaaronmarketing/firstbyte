@@ -304,6 +304,16 @@ POSTS.append({
 <p>On small business sites, the usual culprits are oversized hero images, a slider, three chat and review widgets, and a page builder loading everything on every page. Our post on {L('/blog/how-fast-should-your-website-load/', 'how fast your website should load')} walks through the fixes in order.</p>
 <p><b>20. Built for a thumb.</b> Buttons big enough to tap, text readable without zooming, no pop-up covering the page the second it loads, and a phone number that dials when tapped. Most of your local searches happen on phones; our {L('/blog/mobile-first-design-houston-service-businesses/', 'mobile-first design guide')} has the details.</p>"""),
 
+        ("How do you check a page against this list in five minutes?", f"""<p>You don’t need paid software for a first pass. Open the page on your phone and on a laptop, and run through these:</p>
+<ul>
+<li><b>Search Google for <code>site:yourdomain.com ac repair</code></b> (swap in your service). Per {SRC['starter']}, if results from your site appear, you’re in the index. Look at the title and snippet Google shows. If it isn’t the title you wrote, item 1 or item 4 needs work.</li>
+<li><b>Right-click and choose View Page Source</b>, then search for <code>&lt;title&gt;</code>, <code>name="description"</code> and <code>&lt;h1</code>. You’ll know in thirty seconds whether items 1, 2 and 4 exist.</li>
+<li><b>Read the first screen on your phone</b> as if you’d never heard of the company. Can you tell what they do, where, and how to call? That’s items 6 and 9.</li>
+<li><b>Run the page through PageSpeed Insights</b> and look at the mobile tab. The field data at the top is what real Houston visitors experienced; the lab score below is a test run.</li>
+<li><b>Paste the URL into Search Console’s URL Inspection</b> to confirm Google has the page and sees the canonical you expect.</li>
+</ul>
+<p>Write the failures down in a simple sheet: page, item number, fix, date fixed. It turns a vague “our SEO is bad” into a list someone can finish, which is most of the battle on a small team in Katy or The Woodlands where the person doing this also answers the phones.</p>"""),
+
         ("Which pages should you fix first?", f"""<p>Not all pages are equal. Fixing 20 items on your privacy policy is a waste of an afternoon. Work in this order:</p>
 <!--fig:order-->
 <p>For most Houston and The Woodlands service businesses, that’s five to ten pages. A focused owner can get through one a week. After each one, note the date (Search Console lets you add an annotation on the Performance chart), then check impressions and clicks for that page four to eight weeks later. Our {L('/blog/google-search-console-for-beginners/', 'Search Console guide for beginners')} shows where to look.</p>
@@ -450,7 +460,7 @@ POSTS.append({
 <ul>
 <li><b>Page with redirect</b> and <b>Alternate page with proper canonical tag</b>: usually nothing to do.</li>
 <li><b>Not found (404)</b>: fine for pages that are truly gone. If the page moved, add a 301 redirect.</li>
-<li><b>Excluded by ‘noindex’ tag</b>: check this one. A theme setting or a “discourage search engines” box left on after a redesign can hide whole sections of a site.</li>
+<li><b>URL marked ‘noindex’</b>: check this one. A theme setting or a “discourage search engines” box left on after a redesign can hide whole sections of a site.</li>
 <li><b>Crawled - currently not indexed</b> and <b>Discovered - currently not indexed</b>: Google knows about the page but hasn’t added it. On a small site, that often means the page is thin or too similar to another one.</li>
 </ul>
 <!--fig:indexing-->
@@ -489,7 +499,7 @@ POSTS.append({
 <p>If the answers keep coming back “no, flat, and yes,” it’s time to fix the site or change approach. Our guide on {L('/blog/how-to-get-on-the-first-page-of-google/', 'how to get on the first page of Google')} lays out the options, and {L('/blog/why-isnt-my-website-showing-up-on-google/', 'why your website isn’t showing up on Google')} covers the indexing problems in more depth. For the wider set of numbers worth tracking, see {L('/blog/measure-marketing-success-metrics/', 'how to measure marketing success')}.</p>"""),
 
         ("When the numbers need a second opinion", f"""<p>Search Console is honest, but it doesn’t explain itself. A 40% drop in clicks can be a lost ranking, a seasonal dip, an AI Overview answering the question on the page, or a redirect that broke during a redesign. Telling those apart is where most owners get stuck, and it’s work our {L('/services/search-marketing/', 'search marketing team')} does every week for clients around Houston and The Woodlands.</p>
-<p>If your Search Console numbers are flat or falling and you can’t tell why, <a href="/contact/">get in touch</a>. Add us as a restricted user, tell us your goals, and a senior strategist will build a plan from what the data says.</p>"""),
+<p>If your Search Console numbers are flat or falling and you can’t tell why, <a href="/contact/">get in touch</a>. Tell us your goals and what you’re seeing, and a senior strategist will build a plan from what the data says.</p>"""),
     ],
     "faq": [
         ("Is Google Search Console free?",
@@ -541,7 +551,7 @@ POSTS.append({
             "type": "bars",
             "title": "Why pages aren’t indexed, small site",
             "sub": "Count of URLs by reason on a typical 60-page site",
-            "items": [["Page with redirect", 22, "22"], ["Alternate with canonical", 14, "14"], ["Excluded by noindex", 9, "9"], ["Crawled, not indexed", 6, "6"], ["Not found (404)", 4, "4"]],
+            "items": [["Page with redirect", 22, "22"], ["Alternate with canonical", 14, "14"], ["URL marked noindex", 9, "9"], ["Crawled, not indexed", 6, "6"], ["Not found (404)", 4, "4"]],
             "highlight": [2, 3],
             "note": "Illustrative example",
             "alt": "Bar chart of illustrative Page indexing reasons in Google Search Console for a small Houston business website",

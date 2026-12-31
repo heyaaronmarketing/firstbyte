@@ -39,6 +39,8 @@ SRC = {
     # Google vs Facebook post
     "gbench": A("https://www.wordstream.com/blog/2026-google-ads-benchmarks", "WordStream and LocaliQ’s 2026 Google Ads benchmarks"),
     "fbench": A("https://www.wordstream.com/blog/facebook-ads-benchmarks-2026", "WordStream and LocaliQ’s 2026 Facebook ads benchmarks"),
+    "metasac": A("https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category", "Meta’s Special Ad Categories documentation"),
+    "gloc": A("https://support.google.com/google-ads/answer/1722038", "Google Ads Help"),
 }
 
 L = lambda href, text: f'<a href="{href}">{text}</a>'  # noqa: E731
@@ -361,6 +363,168 @@ POSTS = [
                 "highlight": ["The Woodlands", "Spring", "Conroe", "Katy", "Cypress", "Kingwood", "Sugar Land"],
                 "alt": "Map of Houston-area towns to use in YouTube video titles for local small businesses, centered on The Woodlands",
                 "caption": "Only name the areas you actually serve. A Katy video from a Conroe company sets up a bad phone call.",
+            },
+        },
+    },
+    # ------------------------------------------------------------------ post 3: Google Ads vs. Facebook Ads
+    {
+        "slug": "google-ads-vs-facebook-ads",
+        "title": "Google Ads vs. Facebook Ads: Which Is Better for Your Business?",
+        "seo_title": "Google Ads vs. Facebook Ads: Which Is Better?",
+        "desc": "Google Ads vs. Facebook Ads, scored on intent, cost, targeting and creative, with 2026 benchmarks and which to start with for your Houston-area business.",
+        "category": "Paid ads",
+        "icons": ["Google Ads", "Meta", "Facebook"],
+        "art": "b4",
+        "hero": "scale",
+        "hero_alt": "Illustration of a balance scale weighing Google Ads against Facebook Ads for Houston and The Woodlands businesses",
+        "related": ["facebook-instagram-ads-local-businesses", "small-business-guide-google-ads-2026", "google-ads-cost-per-click-houston-benchmarks"],
+        "sections": [
+            (None, f"""<p>$66.69 vs. $27.39. That’s the median cost per lead on Google search ads vs. Facebook lead campaigns in the 2026 benchmark reports from WordStream and LocaliQ. On that number alone, Facebook wins easily. It’s also the most misleading number in this post, and we’ll explain why.</p>
+<p><b>The short answer:</b> Google Ads is usually better when people already search for what you sell, like emergency repairs, legal help or a dentist near them, because you pay to show up at the moment of need. Facebook Ads is usually better when people don’t search for it yet, like a new restaurant, an event, a med spa offer or a product they’d buy on impulse. Most local service businesses should start with Google; most businesses that sell with pictures should start with Facebook.</p>
+<!--fig:numbers-->
+<p>Below is a head-to-head scorecard on intent, cost, targeting and creative, followed by a “start with” recommendation by business type. If you’re new to paid ads, our explainer on {L('/blog/what-is-ppc-pay-per-click-advertising/', 'what PPC is')} covers the basics first.</p>"""),
+
+            ("The scorecard", f"""<p>Here’s how the two platforms compare for a typical Houston or The Woodlands small business. “Wins” means “usually better for most local businesses,” not always.</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>Category</th><th>Google Ads (search)</th><th>Facebook and Instagram (Meta)</th><th>Usually wins</th></tr></thead>
+<tbody>
+<tr><td>Buyer intent</td><td>High: the person typed what they want</td><td>Low to medium: the person was scrolling</td><td>Google</td></tr>
+<tr><td>Cost per click</td><td>$5.42 median</td><td>$0.60 traffic, $1.80 lead campaigns</td><td>Facebook</td></tr>
+<tr><td>Cost per lead</td><td>$66.69 median</td><td>$27.39 median (lead campaigns)</td><td>Facebook, on paper</td></tr>
+<tr><td>Lead quality</td><td>Usually higher; they asked for you</td><td>Mixed; instant forms invite casual sign-ups</td><td>Google</td></tr>
+<tr><td>Targeting</td><td>Keywords plus location, schedule, device</td><td>Location, interests, behaviors, lookalikes, your lists</td><td>Depends on the job</td></tr>
+<tr><td>Creative needs</td><td>Text ads, a good landing page</td><td>Photos and video, refreshed often</td><td>Google is easier</td></tr>
+<tr><td>Demand creation</td><td>Can’t create searches that don’t exist</td><td>Can put a new offer in front of people</td><td>Facebook</td></tr>
+<tr><td>Speed to first lead</td><td>Fast if people search for it</td><td>Fast with a strong offer</td><td>Tie</td></tr>
+</tbody></table></div>
+<p>Benchmarks from {SRC['gbench']} (13,474 U.S. search campaigns, April 2025 to March 2026) and {SRC['fbench']} (U.S. traffic and lead campaigns, April 2025 to June 2026). Both use medians.</p>"""),
+
+            ("Round 1: intent", f"""<p>This is the biggest difference and the one that decides most cases.</p>
+<p>On Google, someone in Spring types “water heater leaking” at 7 a.m. They need a plumber today. Your ad appears, they tap call, and you have a job. You didn’t persuade anyone of anything; you just showed up.</p>
+<p>On Facebook, nobody is looking for a plumber. They’re looking at their cousin’s vacation photos. Your ad has to interrupt, interest and convince, all in a thumb’s scroll. That’s harder, and it’s why a Facebook lead often needs more follow-up before it turns into a sale.</p>
+<!--fig:intent-->
+<p>But intent cuts the other way, too. If nobody searches for what you sell, Google has nothing to show you against. A new cryotherapy studio in The Woodlands, a Tex-Mex restaurant opening in Tomball, a holiday market or a new class at a Katy gym all have tiny search volume. Facebook and Instagram can put them in front of thousands of nearby people who would be interested but would never think to search.</p>
+<p>Our rule of thumb: if customers find you in a hurry, start with Google. If customers discover you, start with Meta.</p>"""),
+
+            ("Round 2: cost. Is Facebook cheaper than Google Ads?", f"""<p>Per click and per lead, yes, by a lot. The 2026 medians from WordStream and LocaliQ:</p>
+<ul>
+<li>Google search: 6.64% click-through rate, $5.42 per click, 8.18% conversion rate, $66.69 per lead, per {SRC['gbench']}.</li>
+<li>Facebook lead campaigns: 2.70% click-through rate, $1.80 per click, 8.54% conversion rate, $27.39 per lead. Traffic campaigns averaged $0.60 per click, per {SRC['fbench']}.</li>
+</ul>
+<p>The industry numbers show the same pattern. Home and home improvement ran $90.92 per lead on Google and $42.95 on Facebook lead campaigns. On Google, attorneys and legal services averaged $131.63 per lead, business services $93.69, dentists $72.97 and physicians and surgeons $40.04.</p>
+<!--fig:cpl-->
+<p>So why did we call the cheaper number misleading? Because a lead isn’t a customer. A Google lead from someone who searched “AC repair Conroe” and called you is often ready to book. A Facebook lead from an instant form may be someone who tapped through without reading, typed a wrong number or forgot they did it by the time you call. In accounts we’ve managed, it’s common for Facebook leads to close at a noticeably lower rate than search leads, which can erase the price gap. Our post on {L('/blog/facebook-lead-ads-bad-leads-fix-quality/', 'fixing bad Facebook lead quality')} covers how to narrow that gap.</p>
+<p>Compare cost per customer, not cost per lead. That means tracking each lead from form or call to closed job, which most small businesses don’t do. Our guide on {L('/blog/track-form-submissions-phone-calls-ga4-google-ads/', 'tracking form submissions and phone calls')} walks through the setup, and {L('/blog/understanding-cost-per-lead/', 'understanding cost per lead')} explains the math.</p>
+<!--fig:rates-->
+<p>Houston note: competitive local categories, like personal injury, roofing after a hailstorm and HVAC in July, often run above national medians on Google. Our {L('/blog/google-ads-cost-per-click-houston-benchmarks/', 'Houston Google Ads cost-per-click benchmarks')} post breaks that down.</p>"""),
+
+            ("Round 3: targeting", f"""<p>Google targets what people say. Meta targets who people are and what they do.</p>
+<p>With Google search, your targeting is mostly the keyword list. A roofer might bid on “roof repair The Woodlands,” “roof leak repair near me” and “hail damage roof inspection,” and add negative keywords like “jobs,” “DIY,” “shingles for sale” and “salary” to keep the wrong searchers out. Location settings matter: Google’s default, Presence or Interest, also reaches people who have shown interest in your area, per {SRC['gloc']}. For most local service businesses, we switch it to Presence, which reaches people located or regularly located in your area, so a person in Dallas researching Houston roofers doesn’t eat your budget.</p>
+<p>With Meta, you choose an area and then let the algorithm find people, with optional interests, customer lists and lookalike audiences. It’s powerful for reaching, say, homeowners within 10 miles of your Cypress showroom. Some businesses get less of that power. Housing, employment and credit ads fall under Meta’s Special Ad Categories, which fix the age range at 18 to 65+, remove gender and ZIP code targeting, require a minimum radius around locations and turn off lookalike audiences, per {SRC['metasac']}. Meta also added a financial products and services category for U.S. advertisers. Real estate agents, mortgage lenders, recruiters and some financial advisors should expect broader, less precise audiences on Facebook.</p>
+<!--fig:map-->"""),
+
+            ("Round 4: creative", f"""<p>Google search ads are text. You write headlines and descriptions, and Google mixes them. A good one for a Woodlands HVAC company might read:</p>
+<blockquote>AC Repair in The Woodlands | Same-Day Service Available<br>Licensed techs. Upfront pricing before we start. Call now or book online in 60 seconds.</blockquote>
+<p>What makes or breaks Google is the landing page and the follow-up, not the ad. If the page loads slowly, buries the phone number or sends everyone to the homepage, you pay for clicks that leave. Our post on {L('/blog/google-ads-not-converting-clicks-no-calls/', 'Google Ads clicks that don’t turn into calls')} covers the usual causes.</p>
+<p>Facebook and Instagram run on pictures and video. The ad is the product. You need a steady supply of images and short vertical videos, and they wear out: the same ad shown to the same local audience for weeks will see results slide. A small business on Meta should plan for new creative every few weeks. Phone video works. Real photos of your team, your work and your customers (with permission) usually beat stock.</p>
+<p>A first Facebook ad for a Sugar Land med spa might be a 15-second video of the provider saying: “Most people who come in for their first Botox appointment ask us the same three questions. Here are the answers.” Then the offer and a button. It educates, it shows a face, and it doesn’t look like an ad.</p>
+<!--fig:creative-->"""),
+
+            ("Which should I start with? Our recommendation by business type", f"""<p>If you have budget for one platform, pick by how customers find you. Here’s where we’d start in most cases.</p>
+<p><b>Start with Google Ads:</b> plumbers, electricians, HVAC, roofing, garage door and appliance repair, pest control, locksmiths, towing, personal injury and family law, dentists and urgent care, accountants at tax time, B2B services with clear search terms. Home service businesses should also compare Local Services Ads; see our post on {L('/blog/local-services-ads-vs-google-ads-home-services/', 'Local Services Ads vs. Google Ads')}.</p>
+<p><b>Start with Facebook and Instagram:</b> restaurants and bars, boutiques and ecommerce, med spas and salons with clear offers, fitness studios, events and entertainment, new businesses that nobody knows to search for yet, and real estate listings (within the Special Ad Category rules). Our guide to {L('/blog/facebook-instagram-ads-local-businesses/', 'Facebook and Instagram ads for local businesses')} covers setup.</p>
+<p><b>Either, depending on the offer:</b> remodelers, landscapers, pool builders, chiropractors, gyms, home health and senior care. These have some search demand and benefit from visual proof. Start where your best offer fits, then add the other.</p>
+<!--fig:decide-->
+<p>Budget matters too. Google needs enough budget to get a meaningful number of clicks at Houston prices; with a $5 to $10 click, a very small budget buys only a handful of clicks a day. Facebook can produce something on a smaller budget, but only if the creative is good. Our post on {L('/blog/set-a-marketing-budget-small-business/', 'setting a marketing budget')} has a way to size it, and the {L('/blog/small-business-guide-google-ads-2026/', 'small business guide to Google Ads')} covers account setup.</p>"""),
+
+            ("When to run both", f"""<p>Most businesses that grow past one platform end up using both, because they do different jobs. Google catches people who are ready now. Meta builds familiarity with people who will be ready later, and retargets people who visited your site without calling.</p>
+<p>A typical combination for a Houston service business: Google search for the money keywords, plus a small Meta budget showing reviews, before-and-after photos and team videos to people in your service area and past site visitors. When someone later searches, they recognize your name, and that tends to help clicks and calls. Add the second platform once the first is tracked and profitable, not before. Two half-funded platforms usually do worse than one funded properly.</p>
+<p>Before spending on either, check the basics.</p>
+<!--fig:ready-->
+<p>We run both sides every day through our {L('/services/search-marketing/', 'search marketing')} and {L('/services/paid-social-advertising/', 'paid social')} teams. If you’re torn between Google and Facebook and want a straight recommendation for your business and budget, <a href="/contact/">get in touch</a>; tell us what you sell, where your customers are and what a new customer is worth, and a senior strategist will lay out where we’d put the first dollar.</p>"""),
+        ],
+        "faq": [
+            ("Is Google Ads or Facebook Ads better for a small local business?",
+             "For businesses people search for when they need them, such as plumbers, lawyers, dentists and HVAC companies, Google Ads usually produces better leads because it reaches people at the moment of need. For businesses people discover, such as restaurants, boutiques, events and med spa offers, Facebook and Instagram usually work better. Many local businesses eventually use both for different jobs."),
+            ("Why are Facebook leads cheaper than Google leads?",
+             "Facebook reaches people who were not looking for you, and its instant lead forms make it very easy to submit details without leaving the app. That lowers the cost per lead, with a 2026 median of $27.39 compared with $66.69 on Google search. It also means more low-intent and unreachable leads, so compare the cost per paying customer before deciding which platform is cheaper."),
+            ("How much should I spend on Google Ads vs Facebook Ads to start?",
+             "Start with one platform and fund it well enough to learn. With Google search clicks often costing $5 to $10 in Houston, a very small daily budget buys only a few clicks. Facebook can show results on less, if the creative and offer are strong. Run the first platform for at least a couple of months with tracking in place before adding the second."),
+            ("Can I run Facebook ads for real estate or job postings?",
+             "Yes, but they fall under Meta’s Special Ad Categories for housing and employment. Those ads cannot target by age, gender or ZIP code, must use a minimum radius around locations and cannot use lookalike audiences. Credit and financial products ads have similar limits in the U.S. Expect broader audiences and plan your creative to attract the right people on its own."),
+            ("Should I use Google Ads and Facebook Ads at the same time?",
+             "Once one platform is tracked and profitable, adding the other often helps. Google captures people ready to buy, and Facebook and Instagram build familiarity and retarget people who visited your site. Running both on a small budget from day one usually spreads money too thin to learn anything, so start with the platform that fits how your customers find you."),
+        ],
+        "figures": {
+            "numbers": {
+                "type": "stats",
+                "title": "2026 medians, Google vs. Facebook",
+                "stats": [["$5.42", "Google search cost per click"], ["$1.80", "Facebook lead campaign cost per click"], ["$66.69", "Google search cost per lead"], ["$27.39", "Facebook lead campaign cost per lead"]],
+                "note": "Sources: WordStream and LocaliQ 2026 Google Ads and Facebook ads benchmarks",
+                "alt": "2026 cost per click and cost per lead benchmarks for Google Ads vs. Facebook Ads, relevant to Houston and The Woodlands businesses",
+                "caption": "National medians. Houston’s competitive categories often run higher on Google.",
+            },
+            "intent": {
+                "type": "compare",
+                "title": "Two different moments",
+                "left": {"title": "Facebook and Instagram", "items": ["Person is scrolling, not shopping", "Ad has to interrupt and convince", "Creates demand that didn’t exist", "Great for offers, events, new places", "Leads need more follow-up"]},
+                "right": {"title": "Google search", "items": ["Person typed what they need", "Ad just has to show up and be clear", "Captures demand that already exists", "Great for urgent and high-value services", "Leads are often ready to book"]},
+                "alt": "Comparison of user intent on Google Ads vs. Facebook Ads for small businesses in Houston and The Woodlands",
+                "caption": "For most local service businesses, the right-hand moment is worth paying more for.",
+            },
+            "cpl": {
+                "type": "bars",
+                "title": "Cost per lead by industry",
+                "sub": "2026 medians, Google search unless noted",
+                "items": [["Attorneys and legal", 131.63, "$131.63"], ["Business services", 93.69, "$93.69"], ["Home improvement, Google", 90.92, "$90.92"], ["Dentists", 72.97, "$72.97"], ["All industries, Google", 66.69, "$66.69"], ["Home improvement, Facebook", 42.95, "$42.95"], ["Physicians and surgeons", 40.04, "$40.04"], ["All industries, Facebook", 27.39, "$27.39"]],
+                "highlight": [2, 5],
+                "note": "Sources: WordStream and LocaliQ 2026 benchmarks",
+                "alt": "Bar chart of 2026 cost per lead by industry on Google Ads and Facebook Ads for Houston and The Woodlands businesses",
+                "caption": "Home improvement leads cost about half as much on Facebook. Whether they close as often is the real question.",
+            },
+            "rates": {
+                "type": "columns",
+                "title": "Click and conversion rates",
+                "sub": "2026 medians, percent",
+                "labels": ["Google CTR", "Facebook CTR", "Google CVR", "Facebook CVR"],
+                "values": [6.64, 2.70, 8.18, 8.54],
+                "highlight": [0],
+                "y_label": "Percent",
+                "note": "Facebook figures are lead campaigns. Sources: WordStream and LocaliQ",
+                "alt": "Column chart of click-through and conversion rates for Google Ads and Facebook lead ads, for Houston and The Woodlands advertisers",
+                "caption": "Conversion rates are close. Facebook’s easy instant forms help its number, which is part of why quality varies.",
+            },
+            "map": {
+                "type": "map",
+                "title": "Targeting a service area",
+                "sub": "Google: keywords inside a location. Meta: people inside a radius.",
+                "highlight": ["The Woodlands", "Spring", "Conroe", "Tomball", "Magnolia", "Kingwood"],
+                "alt": "Map of a north Houston service area around The Woodlands for Google Ads and Facebook Ads location targeting",
+                "caption": "Draw the area you actually drive to. A tech stuck on I-45 at 5 p.m. defines your radius better than a round number.",
+            },
+            "creative": {
+                "type": "checklist",
+                "title": "What each platform needs from you",
+                "sub": "Before launch and every month after",
+                "items": ["Google: 10-15 headlines and 4 descriptions", "Google: a fast landing page for each service", "Google: keyword and negative keyword lists", "Google: call and form tracking working", "Meta: 3-5 images or short vertical videos", "Meta: a clear offer people can act on", "Meta: new creative every few weeks", "Both: someone who answers leads within minutes"],
+                "alt": "Checklist of creative and setup needs for Google Ads and Facebook Ads for Houston and The Woodlands businesses",
+                "caption": "Google asks for words and a good page. Meta asks for a steady supply of pictures.",
+            },
+            "decide": {
+                "type": "steps",
+                "title": "Where to put the first dollar",
+                "sub": "A quick decision path",
+                "steps": [["Do people search for it?", "If customers type what you sell into Google, start there."], ["Is it urgent?", "Emergency and same-week jobs: Google, no contest."], ["Does it sell with pictures?", "Food, fashion, spaces, results: Meta first."], ["Is it new to the area?", "No search demand yet: Meta builds it."], ["Special Ad Category?", "Housing, jobs, credit: expect broad Meta targeting."], ["Add the second", "Once the first is tracked and profitable."]],
+                "alt": "Decision steps for choosing Google Ads or Facebook Ads first for a small business in Houston or The Woodlands",
+                "caption": "Most businesses get a clear answer by step three.",
+            },
+            "ready": {
+                "type": "checklist",
+                "title": "Ready to spend on either?",
+                "sub": "Check these first",
+                "items": ["Calls and forms tracked as conversions", "A landing page for the service you’re advertising", "Someone answers the phone during ad hours", "Leads followed up within minutes, not days", "Recent Google reviews people can see", "A way to tell which leads became customers"],
+                "alt": "Checklist of basics to set up before running Google Ads or Facebook Ads for a Houston or The Woodlands business",
+                "caption": "If two or more of these are missing, fix them before choosing a platform.",
             },
         },
     },
