@@ -65,7 +65,7 @@ POSTS = [
 <p>The rest of this page is the setup, with the real character limits, and a week-by-week routine built for a Houston B2B or professional services owner. If you’d rather pay to reach people, our {L('/blog/linkedin-ads-b2b-houston/', 'LinkedIn Ads guide for Houston B2B')} covers the paid side. This one is about the hours, not the budget.</p>"""),
 
             ("Why LinkedIn works for owners, and when it doesn’t", f"""<p>LinkedIn rewards people, not logos. A post from an owner who explains how a Harris County permit delay changed a client’s schedule will reach more of the right people than the same post from a company Page with 140 followers. That’s good news for a small firm, because the owner is the asset the big competitor can’t copy.</p>
-<p>It works best when three things are true: your buyer has a job title (CFO, operations manager, practice administrator, facilities director), a client is worth a few thousand dollars or more, and the sale involves trust. Engineering firms in the Energy Corridor, CPAs in Sugar Land, commercial contractors along the Grand Parkway, IT providers, staffing firms, law firms and consultants fit. Our {L('/blog/b2b-marketing-houston-energy-industrial/', 'B2B marketing guide for Houston energy and industrial companies')} goes deeper on those sectors.</p>
+<p>It works best when three things are true: your buyer has a job title (CFO, operations manager, practice administrator, facilities director), a client is worth a few thousand dollars or more, and the sale involves trust. Engineering firms in the Energy Corridor, CPAs in Sugar Land, commercial contractors along the Grand Parkway, IT providers, staffing firms in The Woodlands, law firms and consultants fit. Our {L('/blog/b2b-marketing-houston-energy-industrial/', 'B2B marketing guide for Houston energy and industrial companies')} goes deeper on those sectors.</p>
 <p>It works poorly for a nail salon, a food truck or a plumber who mostly serves homeowners. Their customers are on LinkedIn too, but they aren’t in buying mode there. If that’s you, your time is better spent on Google Business Profile and reviews.</p>
 <!--fig:map-->"""),
 
@@ -116,6 +116,7 @@ POSTS = [
 <p><b>Tuesday, 15 minutes.</b> Publish in the morning, then stay around for 15 minutes to answer every comment. Early replies help the post reach more people and they’re where conversations start.</p>
 <p><b>Wednesday, 20 minutes.</b> Comment on posts from 8 to 10 people who fit your client profile or refer to people who do. A real comment adds something: a related experience, a question, a respectful disagreement. “Great post!” is invisible.</p>
 <p><b>Thursday, 25 minutes.</b> Send connection requests to people you’ve interacted with, people who viewed your profile and fit, and people met at events. Then follow up with existing connections who engaged with your posts.</p>
+<p>None of this requires being in an office. Plenty of owners in The Woodlands and Spring do Wednesday’s comments from a phone between site visits.</p>
 <p><b>Friday, 20 minutes.</b> Log what happened in your CRM or a spreadsheet: new connections, conversations, calls booked. If you don’t track it, in three months you won’t know whether LinkedIn is worth the time.</p>
 <p>Optional second post on Thursday once the routine sticks. Two strong posts a week beat five weak ones.</p>"""),
 
@@ -437,10 +438,14 @@ POSTS = [
 <!--fig:decide-->
 <p>Budget matters too. Google needs enough budget to get a meaningful number of clicks at Houston prices; with a $5 to $10 click, a very small budget buys only a handful of clicks a day. Facebook can produce something on a smaller budget, but only if the creative is good. Our post on {L('/blog/set-a-marketing-budget-small-business/', 'setting a marketing budget')} has a way to size it, and the {L('/blog/small-business-guide-google-ads-2026/', 'small business guide to Google Ads')} covers account setup.</p>"""),
 
+            ("How to test Google vs. Facebook fairly", f"""<p>If you can’t decide and you have the budget, run a clean test instead of arguing about it. Most tests we see are rigged by accident: Google gets a polished landing page and Meta gets a boosted post, or one runs in March and the other in July.</p>
+<p>Keep these the same on both sides: the offer, the service area, the dates and the person who follows up. Give each platform the same monthly budget, and run for at least eight weeks so you get past the learning period and a few slow weeks. Send Google clicks to a service page and Meta leads to either the same page or an instant form with one qualifying question (“What’s your ZIP code?” or “When do you need this done?”). The question costs you some volume and saves your sales team a lot of dead calls.</p>
+<p>Then judge on three numbers, in this order: cost per customer, average job value and the share of leads you could reach at all. Picture a Pearland remodeler whose Facebook leads cost half as much, but only one in four answers the phone and the jobs are smaller. That remodeler’s cheaper leads may be the more expensive customers. The reverse happens too, and that’s why the test is worth running.</p>
+<p>Write down what you learned. Next spring, when someone pitches you on the other platform, you’ll have your own numbers instead of a national average.</p>"""),
+
             ("When to run both", f"""<p>Most businesses that grow past one platform end up using both, because they do different jobs. Google catches people who are ready now. Meta builds familiarity with people who will be ready later, and retargets people who visited your site without calling.</p>
 <p>A typical combination for a Houston service business: Google search for the money keywords, plus a small Meta budget showing reviews, before-and-after photos and team videos to people in your service area and past site visitors. When someone later searches, they recognize your name, and that tends to help clicks and calls. Add the second platform once the first is tracked and profitable, not before. Two half-funded platforms usually do worse than one funded properly.</p>
-<p>Before spending on either, check the basics.</p>
-<!--fig:ready-->
+<p>Before spending on either, make sure calls and forms are tracked as conversions, someone answers the phone during ad hours and leads get a reply within minutes. If those aren’t in place, neither platform will look good.</p>
 <p>We run both sides every day through our {L('/services/search-marketing/', 'search marketing')} and {L('/services/paid-social-advertising/', 'paid social')} teams. If you’re torn between Google and Facebook and want a straight recommendation for your business and budget, <a href="/contact/">get in touch</a>; tell us what you sell, where your customers are and what a new customer is worth, and a senior strategist will lay out where we’d put the first dollar.</p>"""),
         ],
         "faq": [
@@ -517,14 +522,6 @@ POSTS = [
                 "steps": [["Do people search for it?", "If customers type what you sell into Google, start there."], ["Is it urgent?", "Emergency and same-week jobs: Google, no contest."], ["Does it sell with pictures?", "Food, fashion, spaces, results: Meta first."], ["Is it new to the area?", "No search demand yet: Meta builds it."], ["Special Ad Category?", "Housing, jobs, credit: expect broad Meta targeting."], ["Add the second", "Once the first is tracked and profitable."]],
                 "alt": "Decision steps for choosing Google Ads or Facebook Ads first for a small business in Houston or The Woodlands",
                 "caption": "Most businesses get a clear answer by step three.",
-            },
-            "ready": {
-                "type": "checklist",
-                "title": "Ready to spend on either?",
-                "sub": "Check these first",
-                "items": ["Calls and forms tracked as conversions", "A landing page for the service you’re advertising", "Someone answers the phone during ad hours", "Leads followed up within minutes, not days", "Recent Google reviews people can see", "A way to tell which leads became customers"],
-                "alt": "Checklist of basics to set up before running Google Ads or Facebook Ads for a Houston or The Woodlands business",
-                "caption": "If two or more of these are missing, fix them before choosing a platform.",
             },
         },
     },
