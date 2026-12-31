@@ -1,0 +1,491 @@
+"""Batch 26 (module z_c): three posts for Houston and The Woodlands small businesses: marketing automation recipes,
+free marketing tools (what the free tier really includes), and a hands-on Google Trends walkthrough.
+
+Research, automation post: govregs.com text of 47 CFR 64.1200 (prior express written consent for autodialed or
+prerecorded telemarketing to wireless numbers; 8 a.m. to 9 p.m. rule); Holland & Knight on Bradford v. Sovereign
+Pest Control of TX (5th Cir., Feb. 25, 2026; written consent not required by the statute for calls); National Law
+Review and Manatt on the FCC's revocation order FCC 26-67 (adopted Sept. 30, 2026, published Oct. 26, 2026, effective
+Nov. 25, 2026; replaces the delayed "revoke all" rule; marketing opt-out covers all marketing; exclusive opt-out
+methods allowed if disclosed; seven standardized reply words; 10 business days max); Texas Secretary of State
+telephone solicitation FAQ (consent-based texting not required to register; $200 fee, $10,000 security); National
+Law Review on SB 140 after the November 2025 settlement (cold texting still covered; Chapter 301 hours 9 a.m. to 9
+p.m. Mon-Sat, noon to 9 p.m. Sun); K&L Gates one year after SB 140 (Sept. 2026, order not binding precedent); FTC
+CAN-SPAM compliance guide (postal address, opt-outs honored within 10 business days); Google Business Profile Help
+(review link via Read reviews > Get more reviews; incentives for reviews prohibited); Google Maps user contributed
+content policy (no selective soliciting of positive reviews); Oldroyd, McElheran and Elkington, "The Short Life of
+Online Sales Leads" (HBR, March 2011) and SmartCompany's write-up (2,241 firms audited, 37% replied within an hour,
+42-hour average, nearly 7x qualification within an hour). No tool prices are quoted in this post.
+
+Research, free tools post (official pages checked December 2026): Mailchimp marketing pricing page (Free: 250
+contacts, 500 sends a month or 250 a day, 1 seat, no automation flows, branding stays); MailerLite pricing page (Free:
+250 subscribers, 2,500 emails a month, 2 seats, 3 automations up to 5 steps, 2 landing pages, logo stays); Brevo Help
+Center "What are the limits of the Free plan?" (300 emails a day, 100,000 contacts stored, Brevo sticker, 2,000
+contacts in automations, one user, no landing pages); HubSpot CRM pricing page (free for 2 users, 1,000 contacts,
+2,000 email sends a month with branding, 1 meetings link, 30 landing pages); Buffer pricing page (3 channels, 10
+scheduled posts per channel, 1 user, 30-day insights); Canva Help Center pricing page (Free: 1.6M+ templates, 4.7M+
+elements, 5GB storage; Pro listed at US$144 a year for one person); Calendly pricing page (Free: one event type, one
+calendar, no reminders); Microsoft Clarity home page (free forever, no traffic limits, heatmaps and recordings);
+Google Business Profile page (free); Google Marketing Platform (Analytics free of charge); Google Ads Help on Keyword
+Planner (needs a Google Ads account with billing set up); Apple Newsroom March 2026 on Apple Business (free; replaced
+Business Connect April 14, 2026); Bing blog October 2025 on the new Bing Places for Business. Canva's pricing page
+would not load from here; its help center figures are used. Search Console's page does not state a price, so it is
+described as costing nothing to use without quoting the page.
+
+Research, Google Trends post: Google Trends Help "FAQ about Google Trends data" (sampled, normalized, scaled 0-100;
+low-volume terms show 0; time zones); "Compare Trends search terms" (new Explore: up to 8 groups and 50 terms each;
+classic Explore 5 groups of 25; topics vs terms); "Find related searches" (now called Associated searches; up to 25
+topics and 50 queries; Top vs Rising; Breakout means 5,000%+); "Explore results by region" (metros for some countries;
+pick United States, a state, then a metro); Google Keyword blog, Jan. 14, 2026 (Gemini side panel, up to eight terms
+auto-added, twice as many rising queries); Search Engine Journal, Dec. 7, 2026 (classic Explore being retired with no
+date; quick comparison chips; sub-region and metro maps); Texas Tribune on Hurricane Beryl (about 2.26 million
+CenterPoint outages at peak). All chart values in this post are labeled illustrative; no real Trends index numbers are
+quoted.
+"""
+
+A = lambda url, name: f'<a href="{url}" target="_blank" rel="noopener">{name}</a>'  # noqa: E731
+
+SRC = {
+    # automation post
+    "cfr": A("https://www.govregs.com/regulations/47/64.1200", "47 CFR 64.1200"),
+    "bradford": A("https://www.hklaw.com/en/insights/publications/2026/03/tcpa-reset-fifth-circuit-rejects-prior-express-written-consent-rule", "Holland &amp; Knight’s summary"),
+    "revoke": A("https://natlawreview.com/article/fcc-adopts-overhaul-tcpa-consent-revocation-rules-revoke-all-narrowed-exclusive-opt", "National Law Review"),
+    "manatt": A("https://www.manatt.com/insights/newsletters/client-alert/fcc-replaces-revoke-all-rule-and-permits-callers-to-designate-an-exclusive-revocation-method", "Manatt"),
+    "sos": A("https://www.sos.texas.gov/statdoc/faqs3400.shtml", "Texas Secretary of State’s FAQ"),
+    "nlr140": A("https://natlawreview.com/article/texas-sb-140-after-november-settlement-consent-cold-texting-out", "National Law Review"),
+    "klg": A("https://www.klgates.com/thought-leadership/Litigation-Minute-Text-Message-Marketing-in-Texas-One-Year-After-SB-140-9-14-2026", "K&amp;L Gates"),
+    "canspam": A("https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business", "the FTC’s CAN-SPAM guide"),
+    "revlink": A("https://support.google.com/business/answer/16816815", "Google’s help page"),
+    "revpolicy": A("https://support.google.com/business/answer/3474122", "Google’s review policy"),
+    "gating": A("https://support.google.com/contributionpolicy/answer/7400114", "Google Maps content policy"),
+    "lead": A("https://scholarsarchive.byu.edu/facpub/9711", "“The Short Life of Online Sales Leads”"),
+    "smart": A("https://www.smartcompany.com.au/marketing/20110704-are-you-letting-online-leads-go-cold/", "SmartCompany’s write-up of the study"),
+    # free tools post
+    "mc": A("https://mailchimp.com/pricing/marketing/", "Mailchimp’s pricing page"),
+    "ml": A("https://www.mailerlite.com/pricing", "MailerLite’s pricing page"),
+    "brevo": A("https://help.brevo.com/hc/en-us/articles/208580669", "Brevo’s help center"),
+    "hs": A("https://www.hubspot.com/pricing/crm", "HubSpot’s CRM pricing page"),
+    "buffer": A("https://buffer.com/pricing", "Buffer’s pricing page"),
+    "canva": A("https://www.canva.com/help/canva-pricing/", "Canva’s help center"),
+    "cal": A("https://calendly.com/pricing", "Calendly’s pricing page"),
+    "clarity": A("https://clarity.microsoft.com/", "Microsoft Clarity"),
+    "gbp": A("https://business.google.com/en-all/business-profile/", "Google’s own FAQ"),
+    "ga": A("https://marketingplatform.google.com/about/analytics/", "Google"),
+    "gsc": A("https://search.google.com/search-console/about", "Search Console"),
+    "kwp": A("https://support.google.com/google-ads/answer/7337243", "Google Ads Help"),
+    "apple": A("https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/", "Apple’s March 2026 announcement"),
+    "bing": A("https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research", "Microsoft’s Bing blog"),
+    "mbs": A("https://buffer.com/resources/how-to-use-meta-business-suite/", "Buffer’s guide to it"),
+}
+
+L = lambda href, text: f'<a href="{href}">{text}</a>'  # noqa: E731
+
+SMS = "/blog/sms-marketing-small-business-texas-rules/"
+
+POSTS = [
+    # ------------------------------------------------------------------ post 1: marketing automation recipes
+    {
+        "slug": "marketing-automation-small-business",
+        "title": "Marketing Automation for Small Businesses: 10 Automations Worth Setting Up",
+        "seo_title": "Marketing Automation for Small Business: 10 Recipes",
+        "desc": "Ten marketing automations a Houston small business should set up, written as recipe cards, plus what not to automate and the Texas texting rules.",
+        "category": "Strategy",
+        "icons": ["HubSpot", "Google Business Profile", "Google Analytics"],
+        "art": "b3",
+        "hero": "bolt",
+        "hero_alt": "Illustration of a lightning bolt for marketing automation recipes for small businesses in Houston and The Woodlands",
+        "related": ["speed-to-lead-response-time-follow-up-crm", "sms-marketing-small-business-texas-rules", "crm-for-small-business"],
+        "sections": [
+            (None, f"""<p>Our verdict first: most small businesses need about ten automations, and six of them matter far more than the rest. The software vendors will sell you forty. Forty is how you end up texting a customer a coupon the same afternoon they left you a one-star review.</p>
+<p><b>The short answer:</b> marketing automation for a small business means letting software send the routine messages that tie a lead to a sale and a sale to the next one. Start with an instant reply to web forms, a missed-call text, appointment reminders, a review request after every job and follow-ups on unsigned estimates. Get written consent before any marketing text.</p>
+<p>This post is written as recipe cards. Each one has a trigger (what starts it), an action (what the software does), the kind of tool that handles it and an example message you can adapt. Then there’s a short list of things we’d never hand to a robot, and the federal and Texas rules that apply to automated texts as of December 2026.</p>
+<!--fig:lifecycle-->"""),
+
+            ("Why automate anything? The response-time problem", f"""<p>Because people forget, and the customer doesn’t wait. In 2011, researchers behind {SRC['lead']} audited 2,241 U.S. companies by sending them web inquiries. Only 37% replied within an hour, and the average response time among firms that replied at all was 42 hours, per {SRC['smart']}. In a larger dataset, firms that reached a lead within an hour were nearly seven times as likely to qualify it as firms that waited longer.</p>
+<!--fig:speed-->
+<p>That study is old. In accounts we’ve run around Houston, nothing about it has gotten less true. A homeowner in Spring with a dead AC in August fills out three forms and books whoever answers first. A bride planning a Woodlands wedding emails four venues and tours the two that wrote back that evening. Automation doesn’t replace the person who calls back. It buys that person time and makes sure nobody falls through on a busy day.</p>
+<p>If response time is your biggest leak, our deeper post on {L('/blog/speed-to-lead-response-time-follow-up-crm/', 'speed to lead and follow-up')} covers staffing and call handling. The recipes below are the software side.</p>"""),
+
+            ("The 10 recipes, at a glance", f"""<p>Here’s the whole set before the details. The “consent” column matters most: anything that promotes something by text needs written opt-in first.</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>#</th><th>Automation</th><th>Trigger</th><th>Channel</th><th>Marketing consent needed?</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Instant form reply</td><td>Web form submitted</td><td>Email and text</td><td>Text: only if it promotes anything</td></tr>
+<tr><td>2</td><td>Missed-call text-back</td><td>Unanswered call</td><td>Text</td><td>Keep it to their call, no promos</td></tr>
+<tr><td>3</td><td>New-lead alert to staff</td><td>Form, call or chat</td><td>Internal text or app</td><td>No (it’s your own team)</td></tr>
+<tr><td>4</td><td>Booking confirmation and reminders</td><td>Appointment booked</td><td>Text and email</td><td>No, if purely about the appointment</td></tr>
+<tr><td>5</td><td>“On my way” text</td><td>Tech marked en route</td><td>Text</td><td>No, if purely informational</td></tr>
+<tr><td>6</td><td>Review request</td><td>Job marked complete</td><td>Text or email</td><td>Email: no. Text: get opt-in</td></tr>
+<tr><td>7</td><td>Estimate follow-up</td><td>Quote sent, not signed</td><td>Email, then a call</td><td>Email: CAN-SPAM rules</td></tr>
+<tr><td>8</td><td>Subscriber welcome series</td><td>Joined email list</td><td>Email</td><td>They opted in; honor unsubscribes</td></tr>
+<tr><td>9</td><td>Seasonal maintenance reminder</td><td>Date since last service</td><td>Email and text</td><td>Yes for text</td></tr>
+<tr><td>10</td><td>Win-back offer</td><td>No visit in X months</td><td>Email and text</td><td>Yes for text</td></tr>
+</tbody></table></div>
+<p>“No” in that column means the message is about a transaction the customer started. Once you add a coupon, an upsell or “while we have you,” it’s marketing, and the rules in the last section apply. This isn’t legal advice, and a Texas attorney should look at any text program before it goes live.</p>"""),
+
+            ("Recipes 1 to 3: catch the lead", f"""<h3>Recipe 1: Instant reply to a web form</h3>
+<ul>
+<li><b>Trigger:</b> someone submits your contact or quote form.</li>
+<li><b>Action:</b> within a minute, send an email (and a text, if they checked a consent box) confirming you got it, what happens next and when a human will call.</li>
+<li><b>Tool category:</b> your website form plus a CRM or email platform. Most form builders can do the email part alone.</li>
+</ul>
+<blockquote>Hi [first name], this is [business] in The Woodlands. We got your request about [service] and [name] will call you by [time window]. Need us sooner? Call [phone]. Reply STOP to opt out of texts.</blockquote>
+<p>The promise of a specific time is the point. “We’ll be in touch soon” tells them to keep shopping.</p>
+<h3>Recipe 2: Missed-call text-back</h3>
+<ul>
+<li><b>Trigger:</b> a call to your main line goes unanswered or to voicemail.</li>
+<li><b>Action:</b> one text to the caller’s number within a minute or two.</li>
+<li><b>Tool category:</b> a business phone system or call-tracking platform with text-back built in.</li>
+</ul>
+<blockquote>Sorry we missed you, this is [business]. We’re on a job and will call back within the hour. Reply here with what you need and we’ll get started. Reply STOP to opt out.</blockquote>
+<p>Keep this text about their call. No coupon, no link to your spring special. Calls from landlines can’t receive it, so the callback still has to happen.</p>
+<h3>Recipe 3: New-lead alert to whoever’s on duty</h3>
+<ul>
+<li><b>Trigger:</b> a form, chat, call or Facebook lead form comes in.</li>
+<li><b>Action:</b> text or app alert to the person on call, with name, phone and the service. If nobody marks it handled in 15 minutes, alert a second person.</li>
+<li><b>Tool category:</b> CRM, or an automation connector between your forms and your phones.</li>
+</ul>
+<p>This is the least glamorous recipe and the one we’d build first. A lead sitting in an inbox nobody checks on a Saturday is the most expensive lead you paid for. If you’re still choosing a system, start with our {L('/blog/crm-for-small-business/', 'small business CRM guide')}.</p>"""),
+
+            ("Recipes 4 to 6: keep the job on track", f"""<h3>Recipe 4: Booking confirmation and reminders</h3>
+<ul>
+<li><b>Trigger:</b> an appointment is booked or changed.</li>
+<li><b>Action:</b> confirmation right away, a reminder the day before and another two hours out, with a reply-to-reschedule option.</li>
+<li><b>Tool category:</b> scheduling software, practice-management system or field-service software.</li>
+</ul>
+<blockquote>Reminder: [service] with [business] tomorrow, [day] at [time], at [address]. Reply C to confirm or R to reschedule. Reply STOP to opt out.</blockquote>
+<p>Houston twist: if your customers drive in on I-45, 59/69 or the Grand Parkway, the two-hour reminder is where you mention parking or traffic. During spring break and the rodeo, we’d move the day-before reminder to two days before; no-shows climb when schedules are scrambled.</p>
+<h3>Recipe 5: “On my way”</h3>
+<ul>
+<li><b>Trigger:</b> the tech taps “en route” in your field-service app.</li>
+<li><b>Action:</b> a text with the tech’s name, photo if your software supports it, and a rough arrival window.</li>
+<li><b>Tool category:</b> field-service software.</li>
+</ul>
+<blockquote>[Tech name] from [business] is on the way and should arrive around [time]. If something changes we’ll text you.</blockquote>
+<p>Cheap to set up, and it heads off the “are you still coming?” call that ties up your office.</p>
+<h3>Recipe 6: Review request after every job</h3>
+<ul>
+<li><b>Trigger:</b> job or visit marked complete.</li>
+<li><b>Action:</b> two hours later, send your Google review link. One reminder three days later if they haven’t clicked. Then stop.</li>
+<li><b>Tool category:</b> CRM, review platform or field-service software.</li>
+</ul>
+<blockquote>Thanks for choosing [business] today, [first name]. If [tech name] took good care of you, a Google review helps neighbors in [Spring/Katy/Conroe] find us: [link]</blockquote>
+<p>Get the link in Google Business Profile under <b>Read reviews &gt; Get more reviews</b>, then copy it, per {SRC['revlink']}. Two rules matter here. Google prohibits offering discounts or freebies for reviews, per {SRC['revpolicy']}. And the {SRC['gating']} bars businesses from selectively soliciting positive reviews, so a “were you happy? yes goes to Google, no goes to us” funnel is out. Ask everyone. Our {L('/blog/complete-guide-google-reviews/', 'guide to Google reviews')} has the rest, and {L('/blog/fake-reviews-rule-local-businesses/', 'the FTC’s fake reviews rule')} covers the federal side.</p>
+<!--fig:build-->"""),
+
+            ("Recipes 7 to 10: turn one job into the next", f"""<h3>Recipe 7: Unsigned estimate follow-up</h3>
+<ul>
+<li><b>Trigger:</b> a quote is sent and not accepted.</li>
+<li><b>Action:</b> email on day 2 (“any questions?”), a task for a human to call on day 5, a final email on day 14. Stop the moment they reply or sign.</li>
+<li><b>Tool category:</b> CRM or estimating software.</li>
+</ul>
+<blockquote>Hi [first name], following up on the [project] estimate for your place in [Kingwood]. Happy to walk through options or adjust scope. Reply here or call [name] at [phone].</blockquote>
+<p>Remodelers, pool builders and roofers lose more money here than anywhere else. The homeowner didn’t say no. They got busy, and the contractor who followed up got the job.</p>
+<h3>Recipe 8: Welcome series for new subscribers</h3>
+<ul>
+<li><b>Trigger:</b> someone joins your email list.</li>
+<li><b>Action:</b> three emails over about ten days: who you are, your most useful advice, then an offer.</li>
+<li><b>Tool category:</b> email platform.</li>
+</ul>
+<p>Every marketing email needs your physical postal address and a working unsubscribe that you honor within 10 business days, per {SRC['canspam']}. The basics of building that list are in {L('/blog/email-marketing-basics/', 'our email marketing guide')}.</p>
+<h3>Recipe 9: Seasonal maintenance reminder</h3>
+<ul>
+<li><b>Trigger:</b> months since the last service, or a fixed calendar date.</li>
+<li><b>Action:</b> email (and text, for customers who opted in) inviting them to book.</li>
+<li><b>Tool category:</b> CRM or field-service software.</li>
+</ul>
+<blockquote>[Business]: Houston summer starts early. Book your AC tune-up before the April rush: [link]. Reply STOP to opt out.</blockquote>
+<p>This is where Houston’s weather does the selling. AC tune-ups in March, before the heat. Freeze prep for pipes, pools and irrigation in late November. Generator service and gutter cleaning in May, before hurricane season opens June 1. If you sell recurring maintenance, pair this with a plan; see {L('/blog/maintenance-plan-membership-marketing-home-services/', 'maintenance plan marketing')}.</p>
+<h3>Recipe 10: Win-back offer</h3>
+<ul>
+<li><b>Trigger:</b> a customer hasn’t booked in 6, 9 or 12 months, depending on your cycle.</li>
+<li><b>Action:</b> an email, then a text for those who opted in, with a reason to come back.</li>
+<li><b>Tool category:</b> CRM, email or SMS platform, POS for restaurants and retail.</li>
+</ul>
+<blockquote>[Business] here. It’s been a while, [first name]. Your next [service] is [your price] through [date]: [link]. Reply STOP to opt out.</blockquote>
+<p>This is pure marketing, so it needs written opt-in for text. It’s also the recipe most likely to annoy people, so cap it at one attempt per customer per season. More on keeping customers in {L('/blog/how-to-get-repeat-customers/', 'how to get repeat customers')}.</p>
+<!--fig:priority-->"""),
+
+            ("What should you not automate?", f"""<p>Some messages lose everything when a machine sends them. Our list, and it’s not long:</p>
+<ul>
+<li><b>Replies to negative reviews.</b> A canned “we’re sorry for your experience” under a detailed complaint reads worse than silence. Write each one; our post on {L('/blog/how-to-respond-to-negative-reviews/', 'responding to negative reviews')} shows how.</li>
+<li><b>Complaints and refunds.</b> An auto-reply can say a person will call. The person has to call.</li>
+<li><b>Anything during a storm.</b> When a hurricane or freeze is bearing down on Houston, pause every scheduled promotion. A “summer savings” text landing while half of Pearland has no power makes the news for the wrong reason. Build a pause switch into your hurricane plan.</li>
+<li><b>Quotes on complex jobs.</b> Automated price ranges are fine for simple services. A foundation repair or a custom pool needs a person and a site visit.</li>
+<li><b>Sensitive health details.</b> Clinics can automate reminders, but keep diagnoses and treatment out of texts and marketing tools. Our {L('/blog/hipaa-compliant-marketing-healthcare-houston/', 'HIPAA marketing guide')} covers this.</li>
+<li><b>Condolences, apologies, thank-yous for big referrals.</b> These earn trust only when someone actually wrote them.</li>
+</ul>
+<!--fig:human-->
+<p>A useful test: if the customer would be upset to learn a machine wrote it, a human should write it.</p>"""),
+
+            ("What are the rules for automated marketing texts in Texas?", f"""<p>These are the rules as of December 31, 2026. They changed twice this year, so check again before you launch anything.</p>
+<p><b>Federal consent.</b> The FCC’s rule at {SRC['cfr']} requires prior express written consent for telemarketing calls and texts sent with an autodialer or prerecorded voice to cell phones, and bars telephone solicitations before 8 a.m. or after 9 p.m. local time. In February 2026, the Fifth Circuit (which covers Texas) held in <i>Bradford v. Sovereign Pest Control of TX</i> that the statute itself doesn’t require <i>written</i> consent for those calls, per {SRC['bradford']}. Don’t build on that: carriers still require documented opt-in for business texting, and other courts see it differently.</p>
+<p><b>Opt-outs, new as of November 25, 2026.</b> The FCC’s revised revocation rules took effect Nov. 25, 2026, replacing the old “revoke all” rule that had been delayed to January 2027, per {SRC['revoke']}. A marketing opt-out still stops all your marketing. An opt-out from informational texts, such as appointment reminders, can be treated as covering only that category. You may name exclusive opt-out methods, such as reply words, if you disclose them clearly, and texters must honor all seven standard words (STOP, QUIT, END, REVOKE, OPT OUT, CANCEL, UNSUBSCRIBE), per {SRC['manatt']}. You have no more than 10 business days to honor a request. Your software should do it instantly.</p>
+<p><b>Texas SB 140.</b> Since Sept. 1, 2025, Texas’s telephone solicitation law covers texts. After a November 2025 court order, the {SRC['sos']} says businesses texting people who gave prior consent don’t need to file the registration (which carries a $200 fee and a $10,000 security). {SRC['nlr140']} notes cold texting and purchased lists remain squarely covered, and that Texas Chapter 301 limits solicitation calls to 9 a.m. to 9 p.m. Monday through Saturday and noon to 9 p.m. on Sunday. {SRC['klg']} cautions that the order isn’t binding precedent.</p>
+<!--fig:rules-->
+<p>Our practical setting for automated marketing texts in Houston and The Woodlands: 10 a.m. to 8 p.m. on weekdays and Saturday, after noon on Sunday, in the customer’s time zone. The full setup, including carrier registration, is in our {L(SMS, 'Texas SMS marketing guide')}.</p>"""),
+
+            ("How to set up your first automation this month", f"""<p>Pick one recipe. For most service businesses it’s recipe 3 (the lead alert) or recipe 1 (the instant reply). Write the message in plain words, the way you’d text a neighbor. Set the guardrails: send window, stop conditions, who gets alerted when it fails. Then test it on your own phone, on a weekend, from a number that isn’t in your system.</p>
+<p>What to watch each month:</p>
+<ul>
+<li>Time from lead to first human contact (should drop to minutes).</li>
+<li>Reply rate on each automated text.</li>
+<li>Opt-out rate. Above a few percent on any message, rewrite it or send it less.</li>
+<li>Reviews per month after recipe 6 goes live.</li>
+<li>Estimates closed after recipe 7, compared with the quarter before.</li>
+</ul>
+<p>Connect the forms and calls to your analytics so you know which ads feed the automations; our guide to {L('/blog/track-form-submissions-phone-calls-ga4-google-ads/', 'tracking form submissions and phone calls')} covers that. And if your website form is the weak link, our {L('/services/web-design-seo-pr/', 'web design team')} builds forms that hand off cleanly to a CRM.</p>
+<p>If leads are coming in and slipping away before anyone calls back, <a href="/contact/">get in touch</a> and tell us how they arrive today; a senior strategist will map which of these recipes to build first for your business.</p>"""),
+        ],
+        "faq": [
+            ("What is the easiest marketing automation for a small business to start with?",
+             "An instant reply to your website contact form is the easiest and usually pays off fastest. Most form tools and CRMs can send a confirmation email within a minute that says what happens next and when someone will call. Pair it with an alert to whoever is on duty so a person follows up quickly. Both take an afternoon to set up and need no new software for many businesses."),
+            ("Do I need consent to send automated appointment reminder texts in Texas?",
+             "Appointment reminders that only cover the booking the customer made are informational, not telemarketing, so the strict written-consent rule for marketing texts does not apply in the same way. Keep them free of promotions, identify your business and include an opt-out. Once a reminder includes an offer or upsell, treat it as marketing and get written opt-in first. Confirm details with a Texas attorney."),
+            ("Can I automatically send review requests only to happy customers?",
+             "No. Google’s policy for Maps content says businesses may not selectively solicit positive reviews, so a survey that sends only happy customers to Google and unhappy ones to a private form violates it. Google also prohibits offering discounts or freebies for reviews. Send the same review request to every customer after the job, and handle complaints with a phone call."),
+            ("Is a missed-call text-back legal?",
+             "A single text replying to someone who just called your business, about their call, is generally treated as a response to their inquiry rather than a marketing message. Keep it limited to the call: say you missed them and when you will call back. Do not add coupons or promotions, include an opt-out, and stop if they reply STOP. Anything promotional needs written consent."),
+            ("How much does marketing automation software cost for a small business?",
+             "It depends on what you already have. Many CRMs, scheduling tools and field-service platforms include reminders, review requests and form replies in plans you may already pay for, and several email platforms offer free tiers for small lists. Texting adds per-message carrier fees and registration. Before buying a new tool, check which of the ten recipes your current software can already run."),
+        ],
+        "figures": {
+            "lifecycle": {
+                "type": "funnel",
+                "title": "Where the 10 recipes sit",
+                "stages": [["Inquiry", "Recipes 1-3"], ["Booked", "Recipes 4-5"], ["Job done", "Recipe 6"], ["Quote pending", "Recipe 7"], ["Repeat customer", "Recipes 8-10"]],
+                "alt": "Funnel showing where ten marketing automations fit in a customer lifecycle for Houston and The Woodlands small businesses",
+                "caption": "Most businesses automate the bottom of this funnel first. The money leaks at the top.",
+            },
+            "speed": {
+                "type": "stats",
+                "title": "What slow follow-up looked like in the study",
+                "stats": [["2,241", "U.S. companies sent test web inquiries"], ["37%", "replied within an hour"], ["42 hrs", "average reply time among firms that replied"], ["7x", "more likely to qualify a lead reached within an hour"]],
+                "note": "Source: Oldroyd, McElheran and Elkington, HBR 2011, via SmartCompany",
+                "alt": "Stats on lead response time that make marketing automation worth it for Houston and The Woodlands small businesses",
+                "caption": "Recipes 1 to 3 exist to close this gap. A person still has to call.",
+            },
+            "build": {
+                "type": "steps",
+                "title": "Building any recipe, step by step",
+                "sub": "The same five steps whether it’s a reminder or a review request",
+                "steps": [["Pick the trigger", "One event in one system: form submitted, job closed, quote sent."], ["Write the message", "Plain words, your business name, a clear next step, opt-out on texts."], ["Set guardrails", "Send window, stop rules, storm pause, who hears about failures."], ["Test it", "From an outside phone, on a weekend, with a fake lead."], ["Review monthly", "Reply, opt-out and booking rates. Rewrite what underperforms."]],
+                "alt": "Five steps to build a marketing automation for a small business in Houston and The Woodlands",
+                "caption": "Step three is the one people skip, and it’s the one that keeps you out of trouble.",
+            },
+            "priority": {
+                "type": "bars",
+                "title": "Which recipes to build first",
+                "sub": "Our rough impact-for-effort score, out of 10, for a typical service business",
+                "items": [["3. New-lead alert", 10, "10"], ["1. Instant form reply", 9, "9"], ["6. Review request", 9, "9"], ["7. Estimate follow-up", 8, "8"], ["4. Reminders", 8, "8"], ["2. Missed-call text", 7, "7"], ["9. Seasonal reminder", 6, "6"], ["10. Win-back", 4, "4"]],
+                "highlight": [0, 1, 2],
+                "note": "Illustrative example based on our experience, not a benchmark",
+                "alt": "Bar chart ranking marketing automations by impact for Houston and The Woodlands service businesses",
+                "caption": "Restaurants and retail would rank recipes 8 and 10 higher. Contractors, recipe 7.",
+            },
+            "human": {
+                "type": "compare",
+                "title": "Automate it, or keep a person on it",
+                "neutral": True,
+                "left": {"title": "Let software send it", "items": ["Form confirmations", "Appointment reminders", "Tech on-the-way texts", "Review requests to everyone", "Seasonal maintenance nudges"]},
+                "right": {"title": "A person writes it", "items": ["Replies to bad reviews", "Complaints and refunds", "Messages during a storm", "Quotes on complex jobs", "Thank-yous for big referrals"]},
+                "alt": "Comparison of messages to automate and messages to keep human for small businesses in Houston and The Woodlands",
+                "caption": "Both columns matter. The right one is where customers decide if they trust you.",
+            },
+            "rules": {
+                "type": "checklist",
+                "title": "Before any automated marketing text goes out",
+                "sub": "Federal and Texas rules as of December 2026. Not legal advice.",
+                "items": ["Written opt-in on file, separate from purchase", "Business name in every message", "Opt-out words disclosed and honored instantly", "All seven standard opt-out words work", "Sent 10 a.m. to 8 p.m.; Sundays after noon", "No purchased or scraped lists, ever", "Number registered with carriers (10DLC or toll-free)", "Storm pause switch ready for hurricane season"],
+                "alt": "Checklist of TCPA and Texas SB 140 rules for automated marketing texts sent by Houston and The Woodlands businesses",
+                "caption": f"Opt-out rules per {SRC['revoke']}; Texas registration per the {SRC['sos']}.",
+            },
+        },
+    },
+
+    # ------------------------------------------------------------------ post 2: free marketing tools directory
+    {
+        "slug": "free-marketing-tools-small-business",
+        "title": "Free Marketing Tools for Small Businesses (That Are Actually Free)",
+        "seo_title": "Free Marketing Tools for Small Business (Actually Free)",
+        "desc": "A directory of free marketing tools for small businesses, with what each free tier really includes, checked on official pricing pages in December 2026.",
+        "category": "Strategy",
+        "icons": ["Google Business Profile", "Google Analytics", "Search Console"],
+        "art": "b2",
+        "hero": "tools",
+        "hero_alt": "Illustration of tools for free marketing tools for small businesses in Houston and The Woodlands",
+        "related": ["how-to-market-a-small-business-with-no-money", "google-analytics-4-for-beginners", "apple-business-connect-bing-places-houston"],
+        "sections": [
+            (None, f"""<p>The myth: “free” marketing tools are trials in disguise, and you’ll be paying by March. Some are. But a handful of the most useful tools a small business can have cost nothing at any size, because the companies behind them want your business information on their platforms or want you to buy ads later. Those are the ones to set up first.</p>
+<p><b>The short answer:</b> the marketing tools that are truly free for a small business are Google Business Profile, Apple Business, Bing Places, Google Analytics, Search Console, Microsoft Clarity and Google Trends. Email, CRM, design and scheduling tools have free tiers with real limits. Brevo, MailerLite, HubSpot, Canva and Buffer have the most usable ones.</p>
+<p>We checked every free tier below on the company’s own pricing or help page in December 2026, and we list the catch for each. Free plans change without much warning, so check the page before you build your business around one.</p>"""),
+
+            ("How we decided what counts as “actually free”", f"""<p>A tool made this list if a Houston or The Woodlands business with one location could use it for a year without paying and still get real work done. We left out free trials, “free” plans that can’t send, publish or export anything, and tools that need a credit card to see basic features (with one exception, flagged below).</p>
+<p>We sorted them by job, in the order a customer meets your business: they find you, visit your site, get in touch, hear from you again and, ideally, come back.</p>
+<!--fig:stack-->
+<p>If your budget is literally zero this year, pair this list with our post on {L('/blog/how-to-market-a-small-business-with-no-money/', 'marketing a small business with no money')}, which covers the tactics. This page is the toolbox.</p>"""),
+
+            ("Getting found: listings that cost nothing", f"""<h3>Google Business Profile</h3>
+<p><b>Free tier:</b> all of it. Per {SRC['gbp']}, “creating a Business Profile and listing your business on Google is free.” Hours, photos, services, posts, reviews, messages and performance data are included.</p>
+<p><b>The catch:</b> none in price. The cost is upkeep, and scam callers who claim you must pay to “verify” or “keep” your listing. You never have to. For most local businesses around Houston, this is the most valuable free marketing asset there is; our post on {L('/blog/google-business-profile-number-one-asset/', 'why your Business Profile matters most')} explains why.</p>
+<h3>Apple Business (formerly Apple Business Connect)</h3>
+<p><b>Free tier:</b> your Apple Maps place card, photos, hours and actions. Apple Business replaced Business Connect on April 14, 2026, and the core platform is free, per {SRC['apple']}.</p>
+<p><b>The catch:</b> verification can take days, and Apple Maps ads inside it are paid and optional. Skip those at first. iPhone users in Sugar Land and The Woodlands use Apple Maps whether you’ve claimed your listing or not.</p>
+<h3>Bing Places for Business</h3>
+<p><b>Free tier:</b> your listing on Bing and Bing Maps, with an import from Google to save time. Microsoft rebuilt it in October 2025, per {SRC['bing']}.</p>
+<p><b>The catch:</b> smaller audience. It still feeds Microsoft’s search and AI answers, and setup takes under an hour if your Google profile is clean. Our {L('/blog/apple-business-connect-bing-places-houston/', 'Apple Business and Bing Places guide')} walks through both.</p>"""),
+
+            ("Measuring: what’s working on your website", f"""<h3>Google Analytics 4</h3>
+<p><b>Free tier:</b> the standard version. {SRC['ga']} describes it as offering the tools “free of charge.” The paid version, Analytics 360, is built for enterprises with huge traffic.</p>
+<p><b>The catch:</b> it’s free and confusing. Out of the box it won’t tell you which visits turned into calls or form fills until you set up key events. Our {L('/blog/google-analytics-4-for-beginners/', 'GA4 for beginners guide')} covers the setup that matters.</p>
+<h3>Google Search Console</h3>
+<p><b>Free tier:</b> everything. {SRC['gsc']} shows which searches your site appears for, how often people click and which pages Google has trouble indexing. Google doesn’t charge for it.</p>
+<p><b>The catch:</b> it only reports organic Google search, and it takes a few days to collect data after you verify. Start with our {L('/blog/google-search-console-for-beginners/', 'Search Console guide')}.</p>
+<h3>Microsoft Clarity</h3>
+<p><b>Free tier:</b> heatmaps and session recordings, “free forever” with “no limits on traffic,” per {SRC['clarity']}.</p>
+<p><b>The catch:</b> recordings capture real visitors, so update your privacy policy and make sure form fields with sensitive data are masked. Medical and dental practices should talk to their compliance person before turning it on. For everyone else, watching ten recordings of people trying to book on your phone layout is the cheapest usability test there is.</p>"""),
+
+            ("Research: what people search for", f"""<h3>Google Trends</h3>
+<p><b>Free tier:</b> all of it, no account needed for basic use. It shows relative interest over time and by place, down to the Houston metro.</p>
+<p><b>The catch:</b> it shows shape, not volume. A 100 is the peak for your chosen term, place and time, not a number of searches. We wrote a full walkthrough: {L('/blog/how-to-use-google-trends-for-business/', 'how to use Google Trends for your business')}.</p>
+<h3>Google Ads Keyword Planner</h3>
+<p><b>Free tier:</b> keyword ideas and search volume estimates. Using it doesn’t cost anything.</p>
+<p><b>The catch, and the exception to our rule:</b> it lives inside Google Ads, and {SRC['kwp']} says you must complete account setup with billing information to reach basic features. You don’t have to run a campaign. Just don’t leave a test campaign switched on. Our {L('/blog/keyword-research-for-small-business/', 'keyword research guide')} shows how to use it without spending.</p>"""),
+
+            ("Email: the free tiers compared", f"""<p>This is where “free” varies most. All three of the big free plans keep their logo in your emails, and all three pause sending if you go over.</p>
+<!--fig:emailcap-->
+<h3>Brevo</h3>
+<p><b>Free tier:</b> up to 300 emails a day and up to 100,000 stored contacts, with no time limit, per {SRC['brevo']}. Automations can include up to 2,000 unique contacts.</p>
+<p><b>The catch:</b> the daily cap. A campaign to 1,000 people goes to 300 on the scheduled day and the rest have to be requeued over the following days. One user only, no landing pages, and a “Sent with Brevo” sticker that can’t be removed.</p>
+<h3>MailerLite</h3>
+<p><b>Free tier:</b> 250 subscribers, 2,500 emails a month, two user seats, three automations of up to five steps, two landing pages and three signup forms, per {SRC['ml']}.</p>
+<p><b>The catch:</b> go over 250 active subscribers and sending pauses, campaigns and automations both. The MailerLite logo stays.</p>
+<h3>Mailchimp</h3>
+<p><b>Free tier:</b> 250 contacts, 500 sends a month (250 a day), one seat and one audience, per {SRC['mc']}.</p>
+<p><b>The catch:</b> no automation flows on the free plan, limited templates, branding stays and email support ends after 30 days. It’s the best-known name and, as of December 2026, the thinnest of these free plans.</p>
+<!--fig:limits-->
+<p>Whichever you pick, every marketing email still needs your postal address and a working unsubscribe. The basics are in {L('/blog/email-marketing-basics/', 'our email marketing guide')}.</p>"""),
+
+            ("CRM, forms and booking", f"""<h3>HubSpot free CRM</h3>
+<p><b>Free tier:</b> up to two users, 1,000 contacts, 2,000 marketing email sends a month with HubSpot branding, one personal meetings link, live chat with branding and up to 30 landing pages, per {SRC['hs']}.</p>
+<p><b>The catch:</b> the contact and record caps are low for a business with years of customers, and the jump to paid plans is steep once you want automation. It’s a strong place to start tracking leads; our {L('/blog/crm-for-small-business/', 'CRM guide for small businesses')} compares it with the alternatives.</p>
+<h3>Calendly</h3>
+<p><b>Free tier:</b> one event type, one connected calendar, one-on-one scheduling and a customizable booking page, per {SRC['cal']}.</p>
+<p><b>The catch:</b> automated reminders are on paid plans, and one event type means one kind of appointment. Fine for a consultant doing free consultations in The Woodlands; too thin for a salon.</p>"""),
+
+            ("Design and social media", f"""<h3>Canva Free</h3>
+<p><b>Free tier:</b> more than 1.6 million templates, more than 4.7 million photos, videos, graphics and audio files, and 5GB of storage, per {SRC['canva']}.</p>
+<p><b>The catch:</b> the best templates and features sit behind Pro, listed at US$144 a year for one person when we checked. The bigger catch is sameness. Your Houston competitors are using the same top templates, so change fonts, colors and photos until it looks like you. Our {L('/services/creative-branding/', 'creative and branding team')} can give you a brand kit to build from.</p>
+<h3>Buffer</h3>
+<p><b>Free tier:</b> three social channels, 10 scheduled posts per channel at a time (slots refill as posts publish), one user and 30 days of insights, per {SRC['buffer']}.</p>
+<p><b>The catch:</b> ten queued posts per channel means scheduling about two weeks ahead at a normal pace, not a month.</p>
+<h3>Meta Business Suite</h3>
+<p><b>Free tier:</b> scheduling and inbox for your Facebook Page, Instagram account and WhatsApp Business. It’s free to use, per {SRC['mbs']}.</p>
+<p><b>The catch:</b> it only covers Meta’s apps, and it will keep suggesting you boost posts. Boosting is rarely the best use of an ad dollar; we explain why in {L('/blog/facebook-instagram-ads-local-businesses/', 'our guide to Facebook and Instagram ads')}.</p>"""),
+
+            ("The full directory", f"""<p>Everything above, in one table. Free-tier details are from each company’s official page in December 2026.</p>
+<div class="tbl bp-tbl"><table>
+<thead><tr><th>Category</th><th>Tool</th><th>What the free tier includes</th><th>The catch</th></tr></thead>
+<tbody>
+<tr><td>Listings</td><td>Google Business Profile</td><td>Everything</td><td>Upkeep; scam “verification” calls</td></tr>
+<tr><td>Listings</td><td>Apple Business</td><td>Maps place card, photos, hours, actions</td><td>Slow verification; Maps ads are paid</td></tr>
+<tr><td>Listings</td><td>Bing Places</td><td>Bing and Bing Maps listing, Google import</td><td>Smaller audience</td></tr>
+<tr><td>Measurement</td><td>Google Analytics 4</td><td>Standard version</td><td>Needs key events set up to be useful</td></tr>
+<tr><td>Measurement</td><td>Search Console</td><td>Everything</td><td>Organic Google search only</td></tr>
+<tr><td>Measurement</td><td>Microsoft Clarity</td><td>Heatmaps, recordings, no traffic cap</td><td>Privacy policy and masking</td></tr>
+<tr><td>Research</td><td>Google Trends</td><td>Everything</td><td>Relative interest, not volume</td></tr>
+<tr><td>Research</td><td>Keyword Planner</td><td>Ideas and volume estimates</td><td>Needs a Google Ads account with billing</td></tr>
+<tr><td>Email</td><td>Brevo</td><td>300 emails a day, 100,000 contacts</td><td>Daily cap, one user, sticker</td></tr>
+<tr><td>Email</td><td>MailerLite</td><td>250 subscribers, 2,500 emails a month</td><td>Sending pauses past 250</td></tr>
+<tr><td>Email</td><td>Mailchimp</td><td>250 contacts, 500 sends a month</td><td>No automation flows</td></tr>
+<tr><td>CRM</td><td>HubSpot</td><td>2 users, 1,000 contacts, 2,000 sends a month</td><td>Low caps; steep paid jump</td></tr>
+<tr><td>Booking</td><td>Calendly</td><td>One event type, one calendar</td><td>No reminders on free</td></tr>
+<tr><td>Design</td><td>Canva</td><td>1.6M+ templates, 5GB storage</td><td>Best assets are Pro; sameness</td></tr>
+<tr><td>Social</td><td>Buffer</td><td>3 channels, 10 queued posts each</td><td>About two weeks of queue</td></tr>
+<tr><td>Social</td><td>Meta Business Suite</td><td>Scheduling and inbox for Meta apps</td><td>Meta apps only; boost nudges</td></tr>
+</tbody></table></div>"""),
+
+            ("“Free” tools we’d skip", f"""<p>A few kinds of free offers cost more than they save.</p>
+<ul>
+<li><b>Free website builders on a subdomain.</b> A site at yourbusiness.somebuilder.com with the builder’s ads on it tells customers you’re temporary. A domain costs a few dollars a month. Pay for that, even if nothing else.</li>
+<li><b>“Free” listing management.</b> Services that offer to push your info to dozens of directories for free often hold the listings hostage when you stop paying for something else. Google, Apple and Bing are the three that matter most, and you can manage them yourself.</li>
+<li><b>Free SEO audits from strangers.</b> An unsolicited email with a “free report” showing 87 errors is a sales pitch built from a template. Search Console tells you what Google actually sees.</li>
+<li><b>Free trials that need a card and auto-renew.</b> Fine if you set a calendar reminder. Not fine if you forget, and most of us forget.</li>
+</ul>
+<p>One Houston-specific habit makes the free listings worth even more. When a hurricane or a freeze shuts you down for a day, update special hours on Google, Apple and Bing the same afternoon. Customers in Kingwood or Pearland checking whether you’re open will see it on whichever map their phone opens, and it costs nothing.</p>"""),
+
+            ("Which free marketing tools should a small business set up first?", f"""<p>The listings and the measurement tools, in that order. They cost nothing, they don’t expire, and everything else works better once they’re in place. Email and CRM come next, once you have a reason to collect contacts.</p>
+<!--fig:order-->
+<p>Spread it over a month. A Conroe plumber or a Tomball boutique can do all of it in a few evenings, but rushing the listings is how you end up with three different phone numbers across Google, Apple and Bing. Use the exact same name, address and phone everywhere, and tag your website links with UTM parameters so you can tell the traffic apart later (see {L('/blog/utm-parameters-explained/', 'UTM parameters explained')}).</p>"""),
+
+            ("When does free stop being free?", f"""<p>Usually at one of three moments: your list passes the contact cap, you need a second person to log in, or you want automation. That’s the point to compare paid plans, not before.</p>
+<!--fig:freepaid-->
+<p>Before you sign up for any free tool, run through this list. It takes two minutes and saves the day you need to leave.</p>
+<!--fig:before-->
+<p>The tools are the easy part. Most businesses we talk to in Houston and The Woodlands already have half of these set up and none of them connected: a Business Profile nobody updates, an Analytics account nobody opens, an email list that hasn’t heard from them since 2024. If that sounds familiar and you’d rather have a plan than another login, <a href="/contact/">get in touch</a> and tell us what you’re working with; a senior strategist will lay out which free tools to keep and where paid spend would actually move the needle.</p>"""),
+        ],
+        "faq": [
+            ("What is the best free email marketing tool for a small business in 2027?",
+             "It depends on list size. Brevo’s free plan stores up to 100,000 contacts but caps sending at 300 emails a day. MailerLite allows 250 subscribers and 2,500 emails a month with basic automations. Mailchimp’s free plan allows 250 contacts and 500 sends a month without automation flows. For a small list that needs a welcome series, MailerLite is the most complete; for a larger list, Brevo."),
+            ("Is Google Business Profile really free?",
+             "Yes. Google says creating a Business Profile and listing your business on Google is free, and there is no paid tier for the listing itself. Calls claiming you must pay to verify, keep or rank your listing are scams. You can pay for Google Ads or Local Services Ads separately, but your profile, posts, photos, reviews and performance data cost nothing to use."),
+            ("Do I need a credit card to use Google Keyword Planner?",
+             "In practice, yes. Keyword Planner lives inside Google Ads, and Google’s help page says you must complete account setup, including billing information, to access basic features such as keyword ideas. You do not have to run a campaign or spend money. Pause or remove any draft campaign Google creates during setup so nothing starts spending by accident."),
+            ("Is Canva free for commercial use by a small business?",
+             "Canva Free includes more than 1.6 million templates and millions of photos, graphics and audio files you can use in business designs, subject to Canva’s content license. Pro elements are marked and require a paid plan. Read the license for anything you plan to trademark, such as a logo, since stock elements generally cannot be registered as your exclusive mark."),
+            ("Are free marketing tools safe for customer data?",
+             "Reputable free tools from Google, Microsoft, HubSpot and the major email platforms use the same security as their paid plans, but you are still responsible for what you collect. Use your business email as the owner login, turn on two-step verification, keep a current export of your contacts and avoid putting sensitive health or financial details into marketing tools."),
+        ],
+        "figures": {
+            "stack": {
+                "type": "funnel",
+                "title": "Where each free tool does its job",
+                "stages": [["Found", "Google, Apple, Bing listings"], ["Visit", "Analytics, Clarity"], ["Get in touch", "HubSpot, Calendly"], ["Hear from you", "Brevo, MailerLite"], ["Come back", "Email plus social"]],
+                "alt": "Funnel of free marketing tools by customer stage for small businesses in Houston and The Woodlands",
+                "caption": "Fill the top first. Email tools do nothing for a business nobody can find.",
+            },
+            "emailcap": {
+                "type": "bars",
+                "title": "How much each free email plan can send",
+                "sub": "Maximum emails in a 30-day month on the free tier, December 2026",
+                "items": [["Brevo (300 a day)", 9000, "~9,000"], ["MailerLite", 2500, "2,500"], ["HubSpot", 2000, "2,000"], ["Mailchimp", 500, "500"]],
+                "highlight": [0],
+                "note": "Sources: official pricing and help pages. Brevo figure is 300 a day times 30, our math.",
+                "alt": "Bar chart comparing free email marketing plan send limits for small businesses in Houston and The Woodlands",
+                "caption": "Brevo sends the most but caps each day. MailerLite gives the most per month without a daily cap.",
+            },
+            "limits": {
+                "type": "stats",
+                "title": "The numbers that end a free plan",
+                "stats": [["250", "contacts on Mailchimp and MailerLite Free"], ["300/day", "Brevo’s daily send cap"], ["1,000", "contacts in HubSpot’s free CRM"], ["2", "users on HubSpot Free; 1 on Brevo"]],
+                "note": "Sources: Mailchimp, MailerLite, Brevo and HubSpot pages, December 2026",
+                "alt": "Stats on free marketing tool limits for small businesses in Houston and The Woodlands",
+                "caption": "Know which cap you’ll hit first. For most local businesses, it’s contacts.",
+            },
+            "order": {
+                "type": "steps",
+                "title": "A free marketing stack in four weeks",
+                "sub": "One evening or two per week",
+                "steps": [["Week 1", "Claim and fill out Google Business Profile, Apple Business and Bing Places."], ["Week 2", "Install Analytics and Clarity; verify Search Console; mark calls and forms as key events."], ["Week 3", "Set up HubSpot free CRM and a contact form that feeds it."], ["Week 4", "Pick an email tool, import customers who opted in, send one useful email."]],
+                "alt": "Four-week setup plan for free marketing tools for a small business in Houston and The Woodlands",
+                "caption": "Same name, address and phone on every listing, or the map pack gets confused.",
+            },
+            "freepaid": {
+                "type": "compare",
+                "title": "Staying free vs. paying for a plan",
+                "neutral": True,
+                "left": {"title": "Stay on free tiers", "items": ["Under 250 to 1,000 contacts", "One person runs marketing", "Occasional newsletters", "Manual follow-up is manageable", "Budget is better spent on ads"]},
+                "right": {"title": "Time to pay", "items": ["List outgrew the contact cap", "Two or more people need logins", "Welcome and win-back automation", "Logo-free, branded emails matter", "Reminders and texts to cut no-shows"]},
+                "alt": "Comparison of when to stay on free marketing tools and when to pay for small businesses in Houston and The Woodlands",
+                "caption": "Neither column is wrong. Pay when a limit costs you customers, not before.",
+            },
+            "before": {
+                "type": "checklist",
+                "title": "Before you sign up for any free tool",
+                "sub": "Two minutes now saves a mess later",
+                "items": ["Sign up with a business email you control", "Turn on two-step verification", "Add a second admin from your team", "Check how to export your data", "Read what pauses at the limit", "Note the paid price at your size", "Write down where the login lives"],
+                "alt": "Checklist for small businesses in Houston and The Woodlands before signing up for free marketing tools",
+                "caption": "The tool is free. Losing access to five years of customer emails is not.",
+            },
+        },
+    },
+]
