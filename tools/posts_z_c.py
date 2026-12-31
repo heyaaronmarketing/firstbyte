@@ -161,7 +161,7 @@ POSTS = [
 <li><b>Tool category:</b> scheduling software, practice-management system or field-service software.</li>
 </ul>
 <blockquote>Reminder: [service] with [business] tomorrow, [day] at [time], at [address]. Reply C to confirm or R to reschedule. Reply STOP to opt out.</blockquote>
-<p>Houston twist: if your customers drive in on I-45, 59/69 or the Grand Parkway, the two-hour reminder is where you mention parking or traffic. During spring break and the rodeo, we’d move the day-before reminder to two days before; no-shows climb when schedules are scrambled.</p>
+<p>Houston twist: if your customers drive into The Woodlands or Houston on I-45, 59/69 or the Grand Parkway, the two-hour reminder is where you mention parking or traffic. During spring break and the rodeo, we’d move the day-before reminder to two days before; no-shows climb when schedules are scrambled.</p>
 <h3>Recipe 5: “On my way”</h3>
 <ul>
 <li><b>Trigger:</b> the tech taps “en route” in your field-service app.</li>
@@ -419,7 +419,7 @@ POSTS = [
 <li><b>Free SEO audits from strangers.</b> An unsolicited email with a “free report” showing 87 errors is a sales pitch built from a template. Search Console tells you what Google actually sees.</li>
 <li><b>Free trials that need a card and auto-renew.</b> Fine if you set a calendar reminder. Not fine if you forget, and most of us forget.</li>
 </ul>
-<p>One Houston-specific habit makes the free listings worth even more. When a hurricane or a freeze shuts you down for a day, update special hours on Google, Apple and Bing the same afternoon. Customers in Kingwood or Pearland checking whether you’re open will see it on whichever map their phone opens, and it costs nothing.</p>"""),
+<p>One Houston-specific habit makes the free listings worth even more. When a hurricane or a freeze shuts you down for a day, update special hours on Google, Apple and Bing the same afternoon. Customers in Kingwood or Pearland checking if you’re open will see it on whichever map their phone opens, and it costs nothing.</p>"""),
 
             ("Which free marketing tools should a small business set up first?", f"""<p>The listings and the measurement tools, in that order. They cost nothing, they don’t expire, and everything else works better once they’re in place. Email and CRM come next, once you have a reason to collect contacts.</p>
 <!--fig:order-->
@@ -439,7 +439,7 @@ POSTS = [
             ("Do I need a credit card to use Google Keyword Planner?",
              "In practice, yes. Keyword Planner lives inside Google Ads, and Google’s help page says you must complete account setup, including billing information, to access basic features such as keyword ideas. You do not have to run a campaign or spend money. Pause or remove any draft campaign Google creates during setup so nothing starts spending by accident."),
             ("Is Canva free for commercial use by a small business?",
-             "Canva Free includes more than 1.6 million templates and millions of photos, graphics and audio files you can use in business designs, subject to Canva’s content license. Pro elements are marked and require a paid plan. Read the license for anything you plan to trademark, such as a logo, since stock elements generally cannot be registered as your exclusive mark."),
+             "Canva Free includes more than 1.6 million templates and millions of photos, graphics and audio files you can use in business designs, subject to Canva’s content license. Pro elements are marked and require a paid plan. If you plan to trademark a logo, read Canva’s license first and talk to an attorney, because a logo built from shared template elements may be hard to protect as yours alone."),
             ("Are free marketing tools safe for customer data?",
              "Reputable free tools from Google, Microsoft, HubSpot and the major email platforms use the same security as their paid plans, but you are still responsible for what you collect. Use your business email as the owner login, turn on two-step verification, keep a current export of your contacts and avoid putting sensitive health or financial details into marketing tools."),
         ],
@@ -532,8 +532,16 @@ POSTS = [
 <p>The new Explore page lets you compare up to eight groups of terms, with up to 50 terms in each group; classic Explore allows five groups of up to 25, per {SRC['trendscompare']}. You can also give each line its own location or date range, which is how you put Houston and Dallas on the same chart.</p>
 <h3>5. Read the associated searches</h3>
 <p>Scroll below the chart. What used to be “Related topics” and “Related queries” is now called <b>Associated searches</b>, per {SRC['trendsrelated']}: up to 25 topics and up to 50 queries. <b>Top</b> ranks the most searched. <b>Rising</b> ranks by growth versus the previous period, and <b>Breakout</b> means interest jumped 5,000% or more.</p>
-<h3>6. Use the quick comparisons, carefully</h3>
+<h3>6. Narrow by category or search type when a word means two things</h3>
+<p>Some words are ambiguous. “Pool” covers swimming pools and billiards; “Rockets” covers the team and actual rockets, which in Houston matters. The category filter narrows results to one subject, such as Home &amp; Garden for the pool company. Trends also lets you switch from web search to YouTube, Google Shopping, News or Image search (classic Explore has it as a dropdown under the search box). YouTube is worth a look if you’re deciding what how-to videos to make, since people search there differently than on Google.</p>
+<h3>7. Use the quick comparisons, carefully</h3>
 <p>The new page shows chips comparing a term’s average interest with the previous period, and for short ranges with the same period a year earlier, per {SRC['sej']}. The Gemini panel can suggest related terms to add. Treat both as prompts to look closer, not conclusions.</p>"""),
+
+            ("A worked example: a med spa in The Woodlands", f"""<p>Here’s how the steps fit together, as a hypothetical. Say you own a med spa near Market Street and you’re planning next year’s promotions.</p>
+<p>First, you search the topic for your main injectable treatment, Houston metro, past five years. The line is fairly steady, with modest bumps before the holidays and in spring, ahead of wedding and graduation season. That tells you not to cut your ad budget in summer, and to have your spring offer live by early March rather than April.</p>
+<p>Second, you compare three exact terms your clients use. One wording clearly sits on top in the Houston area, so it goes in your Google Ads headlines and your service page title.</p>
+<p>Third, you open Rising for the past 90 days and spot a treatment name you don’t offer yet climbing fast. Before adding it, you run use 5 below: five years, Houston versus the U.S. If it’s been climbing steadily for two years, it’s worth a conversation with your medical director. If it appeared last month, you write a blog post explaining it and wait.</p>
+<p>Total time: about twenty minutes. None of it required a number of searches, only the shape of the lines. Our {L('/blog/med-spa-marketing-the-woodlands-houston/', 'med spa marketing guide')} covers what to do with those decisions.</p>"""),
 
             ("How big is the Houston metro in Google Trends?", f"""<p>Bigger than the city. The metro option covers the Houston media market, so searches from The Woodlands, Conroe, Katy, Sugar Land, Pearland and the coast all count toward it. You can’t filter to The Woodlands alone. Below the map, Trends sometimes lists individual cities in the metro when they have enough searches, and smaller ones simply don’t appear.</p>
 <!--fig:metro-->
