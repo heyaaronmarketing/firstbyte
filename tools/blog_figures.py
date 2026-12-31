@@ -184,9 +184,13 @@ def compare(s):
         out.append(f'<text x="{x + 22}" y="{y0 + 38}" fill="{CYAN if good else SOFT}" font-family="{DISPLAY}" font-size="18" font-weight="600">{e(side["title"])}</text>')
         for it in side["items"]:
             lines = wrap(it, int((colw - 66) / 7.8))
-            mark = (f'<path d="M{x + 22} {y - 4} l4 4 l7 -8" fill="none" stroke="{CYAN}" stroke-width="2.2" stroke-linecap="round"/>' if good else
-                    f'<path d="M{x + 23} {y - 9} l8 8 M{x + 31} {y - 9} l-8 8" stroke="{MUTED}" stroke-width="2" stroke-linecap="round"/>')
-            out.append(mark + tspans(lines, x + 44, y, 18, fill=INK if good else SOFT, font_family=FONT, font_size=14))
+            if good:
+                mark = f'<path d="M{x + 22} {y - 4} l4 4 l7 -8" fill="none" stroke="{CYAN}" stroke-width="2.2" stroke-linecap="round"/>'
+            elif s.get("neutral"):  # two options with pros of their own: a plain dot instead of a cross
+                mark = f'<circle cx="{x + 27}" cy="{y - 5}" r="3.5" fill="{SOFT}"/>'
+            else:
+                mark = f'<path d="M{x + 23} {y - 9} l8 8 M{x + 31} {y - 9} l-8 8" stroke="{MUTED}" stroke-width="2" stroke-linecap="round"/>'
+            out.append(mark + tspans(lines, x + 44, y, 18, fill=INK if (good or s.get("neutral")) else SOFT, font_family=FONT, font_size=14))
             y += 18 * len(lines) + 16
         return out, y + 6
 

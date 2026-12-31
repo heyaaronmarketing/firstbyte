@@ -105,7 +105,7 @@ POSTS = [
         "desc": "Sixteen 2026 marketing changes, each with a verified source, who it matters for and a verdict: act now, watch or ignore. Written for Houston small businesses.",
         "category": "Strategy",
         "icons": ["Google Ads", "Meta", "Google Business Profile"],
-        "art": "b2",
+        "art": "b3",
         "hero": "growth",
         "hero_alt": "Illustration of a growth chart for small business marketing trends in 2027 for Houston and The Woodlands",
         "related": ["marketing-plan-2027-small-business-houston", "ai-overviews-local-search-houston", "show-up-in-chatgpt-ai-search-aeo"],

@@ -127,7 +127,7 @@ Launch plan at https://firstbyte.agency/contact/.
 - [Case studies](https://firstbyte.agency/case-studies/): Results for Equinox, Kroger, Celsius, Vital Proteins, Viceroy Los Cabos and more.
 - [Service areas](https://firstbyte.agency/service-areas/): The 20 Greater Houston cities we serve.
 - [About](https://firstbyte.agency/about/): Founder Sean Melton's story and how First Byte works.
-- [Blog](https://firstbyte.agency/blog/): 301 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
+- [Blog](https://firstbyte.agency/blog/): 321 guides on local SEO, Google Ads, social ads and industry marketing. RSS: https://firstbyte.agency/blog/feed.xml
 - [Contact](https://firstbyte.agency/contact/): (713) 578-0634, sean@firstbyte.agency.
 ## About
 First Byte is an independent agency in The Woodlands, TX, founded by
@@ -148,6 +148,26 @@ the new generation of AI search engines.
 - [Vital Proteins: Launched with 1,200 creators. Kept the flywheel spinning.](https://firstbyte.agency/case-studies/vital-proteins/)
 
 ## Guides
+- [YouTube for Small Business: Is It Worth It, and What Should You Post?](https://firstbyte.agency/blog/youtube-for-small-business/)
+- [What Is a Good Website Conversion Rate? Benchmarks and How to Raise Yours](https://firstbyte.agency/blog/what-is-a-good-website-conversion-rate/)
+- [UTM Parameters Explained: How to Track Where Your Customers Come From](https://firstbyte.agency/blog/utm-parameters-explained/)
+- [Small Business Marketing Trends for 2027 (and Which Ones to Ignore)](https://firstbyte.agency/blog/small-business-marketing-trends-2027/)
+- [On-Page SEO Checklist: 20 Things to Fix on Every Page](https://firstbyte.agency/blog/on-page-seo-checklist/)
+- [LinkedIn for Business Owners: How to Get Clients Without Ads](https://firstbyte.agency/blog/linkedin-for-business-owners/)
+- [Lead Generation for Service Businesses: Where Good Leads Actually Come From](https://firstbyte.agency/blog/lead-generation-for-service-businesses/)
+- [January Marketing Ideas for Small Businesses (Houston Edition)](https://firstbyte.agency/blog/january-marketing-ideas-small-business/)
+- [How to Write Google Ads That Get Clicks (With Examples)](https://firstbyte.agency/blog/how-to-write-google-ads-that-get-clicks/)
+- [How to Respond to Negative Reviews (12 Templates)](https://firstbyte.agency/blog/how-to-respond-to-negative-reviews/)
+- [How to Get Video Testimonials From Customers (Even If They’re Camera-Shy)](https://firstbyte.agency/blog/how-to-get-video-testimonials/)
+- [How to Get Your Business on the First Page of Google](https://firstbyte.agency/blog/how-to-get-on-the-first-page-of-google/)
+- [Google Search Console for Beginners: Set It Up and Read It in 20 Minutes](https://firstbyte.agency/blog/google-search-console-for-beginners/)
+- [Google Business Profile Photos: What to Upload and How Often](https://firstbyte.agency/blog/google-business-profile-photos/)
+- [Google Analytics 4 for Beginners: The 5 Reports Small Business Owners Need](https://firstbyte.agency/blog/google-analytics-4-for-beginners/)
+- [Google Ads vs. Facebook Ads: Which Is Better for Your Business?](https://firstbyte.agency/blog/google-ads-vs-facebook-ads/)
+- [Facebook Ad Examples for Local Businesses (and Why They Work)](https://firstbyte.agency/blog/facebook-ad-examples-local-business/)
+- [Email Subject Lines That Get Opened: 75 Examples for Small Businesses](https://firstbyte.agency/blog/email-subject-lines-that-get-opened/)
+- [How to Map Your Customer Journey (Small Business Version)](https://firstbyte.agency/blog/customer-journey-map-small-business/)
+- [Brand Awareness vs. Lead Generation: Which Should a Small Business Pay For?](https://firstbyte.agency/blog/brand-awareness-vs-lead-generation/)
 - [Why Is My Business Phone Not Ringing? 12 Causes and How to Check Each](https://firstbyte.agency/blog/why-is-my-business-phone-not-ringing/)
 - [Why Did My Facebook Ads Stop Working? How to Diagnose and Fix It](https://firstbyte.agency/blog/why-facebook-ads-stopped-working/)
 - [What to Expect in the First 90 Days With a Marketing Agency](https://firstbyte.agency/blog/what-to-expect-first-90-days-marketing-agency/)

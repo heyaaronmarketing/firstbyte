@@ -182,7 +182,7 @@ P1 = {
             "caption": "New-build areas along the Grand Parkway suit mail and new-mover lists. Search ads cover the whole radius.",
         },
         "ownrent": {
-            "type": "compare",
+            "type": "compare", "neutral": True,
             "title": "Rented leads vs. owned leads",
             "left": {"title": "Rented sources", "items": ["Fast to start", "Stop the day you stop paying", "Platform sets the rules and prices", "Shared or competitive leads", "Easy to measure"]},
             "right": {"title": "Owned sources", "items": ["Slow to start", "Keep working after you stop pushing", "You keep the list and the reviews", "Customers who already trust you", "Need a habit to measure"]},
@@ -220,7 +220,7 @@ P2 = {
     "desc": "Brand awareness or lead generation? Both sides argued fairly, what the research shows, and our verdict by stage for Houston and The Woodlands businesses.",
     "category": "Strategy",
     "icons": ["Meta", "YouTube", "Google Ads"],
-    "art": "b4",
+    "art": "b3",
     "hero": "billboard",
     "hero_alt": "Illustration of a billboard for brand awareness versus lead generation for Houston and The Woodlands small businesses",
     "related": ["what-is-a-brand-really", "set-a-marketing-budget-small-business", "streaming-tv-ads-worth-it-small-business"],
@@ -308,7 +308,7 @@ P2 = {
     ],
     "figures": {
         "sides": {
-            "type": "compare",
+            "type": "compare", "neutral": True,
             "title": "Each side, at its strongest",
             "left": {"title": "Pay for leads", "items": ["Every dollar is traceable", "Pays this month’s payroll", "Works at small budgets", "Captures demand that exists", "Ceiling once you show everywhere"]},
             "right": {"title": "Pay for awareness", "items": ["Reaches the 95% not buying yet", "Linked to faster long-term growth", "Lowers lead costs over time", "Wins the shortlist before search", "Slow, and hard to measure"]},
@@ -380,7 +380,7 @@ P3 = {
     "desc": "A worked customer journey map for one hypothetical Houston customer, from first search to repeat visit, plus a blank template your small business can fill in.",
     "category": "Strategy",
     "icons": ["Google Business Profile", "Google", "Instagram"],
-    "art": "b3",
+    "art": "b4",
     "hero": "pins",
     "hero_alt": "Illustration of map pins for a small business customer journey map in Houston and The Woodlands",
     "related": ["how-to-get-repeat-customers", "new-mover-marketing-the-woodlands-houston", "clicks-to-customers-conversion-funnel"],
